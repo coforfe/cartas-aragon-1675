@@ -1,0 +1,37 @@
+# Mss/2043, imagen 138. Signos tal como se ven; margen = solución de la época. «|» no se usa. [..] = tapado por el pliegue.
+# Convenio: r = u baja; oo = ocho tumbado; o- = o con raya; + = cruz; a+ = a con lazo; número 4 = «9» o «2» con raya al pie.
+# formato: folio,línea | signos | lectura esperada según el margen (ortografía de la cifra)
+135v,1 | 35 20 cu o- 27 gan r 16 25 13 a+ 10 20 16 a to 15 16 | mucho se [gan?] va publicando ya
+135v,2 | ca ye a 18 r 19 a+ 16 19 + 36 19 a 19 a+ 16 a ta yu | valenzuela esta en el andalu
+135v,3 | 20 10 16 20 o- 34 281 32 ti 20 19 15 6 a+ 19 12 r 19 | cia como VE me dice y plegue
+135v,4 | 16 ti o- + go te a 36 a 36 6 23 19 26 16 a+ o- + te 26 | a dios no den tanta priesa a los de sa
+135v,5 | 38 + 37 ca a 45 yo + te 26 20 o- 34 te a 24 y 16 27 | tistevan que los desacomoden por ase
+135v,6 | 36 y 19 29 o oo o- 19 a+ 31 a to te + te yu 19 12 o- | tar esotro el mando desde luego
+135v,7 | 15 19 ge de 20 39 19 + cu 19 go 19 + 37 16 a+ 12 o- | y en efecto es bueno este algo
+135v,8 | 11 o- + 24 oo 45 30 + 10 a 14 yu 19 a 20 10 16 | jos porque sus influencia
+135v,9 | go 25 19 te a 27 y 16 20 16 ta 10 a + 36 a | no pueden ser a cada instan
+135v,10 | 18 2 r 10 18 16 45 y oo 16 ti o- + 45 27 16 | quiza querra dios que sea
+135v,11 | oo 10 a 20 10 23 o- 21 oo 16 45 21 oo 19 19 a yo | rincipio para que pare en lo
+135v,12 | 45 32 oo 19 20 19 15 32 ti ga 20 19 yi 27 cu 16 | que merece y medinaceli se ha
+135v,13 | oo ti to 33 27 oo 16 13 a+ 19 32 a 37 15 20 o- a | rdido miserablemente y con
+135v,14 | + 38 31 20 10 o- a 19 a 19 a+ 11 r 10 20 10 o- | stimacion en el juicio
+135v,15 | 39 to + 25 19 + go cu 16 26 ci to 20 o- a 27 oo ca | todos pues no ha savido conserva
+135v,16 | 27 16 20 10 16 r go gi o- o oo o- ya to 15 19 a+ | se acia uno ni otro lado y el
+135v,17 | 38 34 ti + 21 oo 16 37 27 y 16 19 a+ 16 21 oo 36 y | timo disparate sera el apartar
+136r,1 | 28 go 19 + 22 oo 16 oo 16 45 ye cu 19 20 cu 19 a 45 | sino esperar a que le echen que
+136r,2 | 37 a 7 oo 16 16 oo 36 ti di 20 r a+ 36 7 910 16 y 39 | tendra arta dificultad . arto
+136r,3 | 27 y 16 45 ya 37 oo gu oo 16 te a+ oo 19 15 25 19 ta | sera que la ternura del rey pueda
+136r,4 | 16 a+ 12 o- 20 o- a 30 31 7 oo 19 19 a ya oo 19 + | algo con su madre en la res
+136r,5 | 38 40 20 10 o- a te oo 16 34 + 16 ya 20 o- oo 37 310 | titucion de ramos a la corte .
+136r,6 | 28 go yo cu 16 20 19 24 oo 45 27 te 11 19 te r 19 y | sino lo hace porque se deje de ver
+136r,7 | r ga 10 a 23 19 ta 7 36 a 20 o- go 20 10 ta | una inpiedad tan conocida
+136r,8 | 15 20 o- a 38 gu 16 ta 910 35 10 ci 19 a cu 10 | y continuada . mui vien hi
+136r,9 | 18 o- 281 19 a 20 r a 6 yi oo 20 o- a 19 a+ | zo VE en cunplir con el
+136r,10 | 27 go~ oo to a 11 r 16 a 24 oo 32 ti o- te ce ya + | señor don juan por medio de velas
+136r,11 | 20 o- 24 oo go cu 16 20 19 oo 35 15 o- oo 19 a | co por no hacer mayor en
+136r,12 | 22 go~ du 19 oo 16 te 45 27 21 12 16 oo 16 te ya | peño fuera de que se pagara de la
+136r,13 | 16 37 a 20 10 o- a 45 281 cu 16 37 gi to 20 o- a | atencion que VE ha tenido con
+136r,14 | to a ti 19 12 o- 20 o- 34 22 oo 29 ga 36 a | don diego como persona tan
+136r,15 | 30 15 16 910 ya + 38 31 19 + yo 45 21 26 | suya . lastima es lo que pasa
+136r,16 | 19 a 10 36 yi 16 15 37 oo 10 13 ye 20 o- a | en italia y terible con
+136r,17 | 12 o- 11 16 2 r 16 a to 27 20 o- a 28 te oo 16 | goja quando se considera
