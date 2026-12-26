@@ -16,8 +16,7 @@ for k in "1234":
 C = {k: (R/f"resultados/copia_en_claro_papel{k}.txt").read_text(encoding="utf8").split("\n", 1)[1] for k in "1234"}
 r = dict(signos=n, sin_valor=sin)
 def sim(a, b): return 2*sum(x.size for x in difflib.SequenceMatcher(None, a, b, False).get_matching_blocks())/(len(a)+len(b))
-for k in "1234":  # la copia del papel 2 sigue en el f. 32v, no descargado: se compara hasta donde llega
+for k in "1234":
     a, c = limpia(tx[k]).replace("sennor", "").replace("senor", ""), limpia(C[k]).replace("senor", "")
-    if k == "2": a = a[:a.index("osunaelalmirante") + 16]
     r[f"papel{k}"] = dict(su_copia=round(sim(a, c), 3), mejor_copia_ajena=round(max(sim(a, limpia(C[q])) for q in "1234" if q != k), 3))
 print("\n".join(out)); print(r); (R/"resultados/edicion_v2.json").write_text(json.dumps(r, ensure_ascii=False, indent=1))

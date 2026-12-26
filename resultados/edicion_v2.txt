@@ -33,7 +33,7 @@
 30r,6 pueshauiendoordenadoatalara
 30r,7 ymedellinqueleasistamosdesde
 30r,8 seisaunquenonostoquelagu
-30r,9 ardasepartaconnotabledespe
+30r,9 ardaseportaconnotabledespe
 30r,10 goydesuconstanciapendeel
 30r,11 todoquieregovernaryli
 30r,12 vertadysavetodaslasmaldades
@@ -76,7 +76,7 @@
 31r,16 consunuevavenida . nosepuede
 31r,17 masquesetravajamuchoy
 31v,1 estarasecretoytiran
-31v,2 osunaelalmiranteyal
+31v,2 osunaelalmiranteyalh
 31v,3 querquesusmedidasquehandea
 31v,4 brarsepordondeuinoe
 31v,5 rayo . 
@@ -110,10 +110,10 @@
 50v,9 icacioncomodeuia
 50v,10 ntodoycontodos . 
 50v,11 dedonjuanysusopera
-50v,12 onesseloqueVEmporquenihsc
-50v,13 adondiegodeuelascono
-50v,14 elaminiconvieneyVEmhar
-50v,15 muyviensinluzclara
+50v,12 onesseloqueVEmporquenihsco
+50v,13 adondiegodeuelasco
+50v,14 elaminiconvieneyVEmhara
+50v,15 muyviensinluzclara . 
 51r,1 nomoverseyentodoyelarz
 51r,2 ovispadohapuestoaVEmnue
 51r,3 stroseñorparaquelesirva

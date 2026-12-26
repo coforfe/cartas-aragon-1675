@@ -1,4 +1,4 @@
-# Tercer papel, ff. 50r-51v (imágenes 52, 53 y 54 izq.). Transcrito antes de leer en el visor el f. 48r, salvo 50v,13-15: faltaban por un recorte corto, se echaron en falta al ver el f. 48r y se copiaron después. Finales de línea de los vueltos, en el pliegue.
+# Tercer papel, ff. 50r-51v (imágenes 52, 53 y 54 izq.). Transcrito antes de leer en el visor el f. 48r, salvo 50v,13-15: faltaban por un recorte corto, se echaron en falta al ver el f. 48r y se copiaron después. Al final de 50v,13 asoma el rabo de un signo con g- (ni o no) que tapa el pliegue. Finales de línea de los vueltos, en el pliegue.
 50r,1 | 27 go~ oo te a+ 16 cu o- a oo oo 16 45 278 32 cu
 50r,2 | 16 20 19 19 + 39 15 20 10 19 oo 39 te 27 16 oo 16
 50r,3 | 33 26 a+ r 7 37 a 12 o- a+ 16 ce a ti 39 27 16
@@ -24,10 +24,10 @@
 50v,9 | 10 20 16 20 10 o- a 20 o- 34 te r 10 16
 50v,10 | a 39 to 15 20 o- a 39 to + 910
 50v,11 | te to a+ xe a 11 r 16 a 15 30 + o- 22 oo 16
-50v,12 | o- ge + 27 a+ o- 45 278 24 oo 45 gi cu + 20
-50v,13 | 16 to a ti 19 12 o- te r 19 a+ 16 + 20 o- go
-50v,14 | 19 a+ 16 33 gi 20 o- a ci 19 ge 15 278 cu 16 oo
-50v,15 | 35 15 ci 19 a 28 a a+ r 18 20 a+ 16 oo 16
+50v,12 | o- ge + 27 a+ o- 45 278 24 oo 45 gi cu + 20 o-
+50v,13 | 16 to a ti 19 12 o- te r 19 a+ 16 + 20 o-
+50v,14 | 19 a+ 16 33 gi 20 o- a ci 19 ge 15 278 cu 16 oo 16
+50v,15 | 35 15 ci 19 a 28 a a+ r 18 20 a+ 16 oo 16 910
 51r,1 | go 34 ce oo 27 15 19 a 39 to 15 19 a+ 16 oo 18
 51r,2 | o- ci + 21 to cu 16 25 19 + 39 16 278 gu 19
 51r,3 | + o oo o- 27 go~ oo 21 oo 16 45 a+ 19 28 oo ca

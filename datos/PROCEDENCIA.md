@@ -23,7 +23,7 @@ Extraídas sin cambios en `derivados/imgN.jpeg`.
 | 31 | 28v / 29r | Primer papel (final, con líneas al margen) / en claro, respuesta del cardenal al conde de Medellín | 2390 × 1773 | `4ce8f0405b4da4a24d629f485f81c23e9fac488ce3fea7149e5f88342820ea2e` |
 | 32 | 29v / 30r | Segundo papel en cifra (principio) | 2361 × 1785 | `2ece4489cfb95bf0a10c71782fbb84af61d7107219ca51a8194bb6ac0a012759` |
 | 33 | 30v / 31r | Segundo papel | 2361 × 1785 | `13c40b456dc43c24846aa158dcded495dc8ff8ae23f47de027cba986624305d3` |
-| 34 | 31v / 33r (el número se ve mal) | Segundo papel (final, con líneas al margen) / en claro, carta del conde de Medellín al cardenal | 2361 × 1785 | `2a3687b3b79954a4511790b49e2c277f07075a870516d805ffabc880dd8ee612` |
+| 34 | 31v / 32r | Segundo papel (final, con líneas al margen) / en claro, carta del conde de Medellín al cardenal | 2361 × 1785 | `2a3687b3b79954a4511790b49e2c277f07075a870516d805ffabc880dd8ee612` |
 | 52 | 49v / 50r | Tercer papel en cifra (principio) | 2357 × 1773 | `950fce9e9a22879f80aca2fe7208826df8e46cafa380142af9787298c1c12747` |
 | 53 | 50v / 51r | Final del tercer papel / cifra | 2357 × 1773 | `f4011d50f23bd3fc8464872fe31fbef94cf0beaa647c1ab4eb176aa0af33f2b1` |
 | 54 | 51v / 52r | Cifra, con líneas al margen / cuarto papel (principio) | 2341 × 1773 | `d93ed61f4229f26505dbeecc21cde122863089653b44fdfe81711f275c2489a2` |
@@ -33,3 +33,7 @@ Extraídas sin cambios en `derivados/imgN.jpeg`.
 
 **Comprobado:** cada página del PDF trae una fotografía y un rótulo pequeño de la BNE; no hay repetidas; la imagen descargada de las dos maneras es idéntica byte a byte.
 **Inferido:** los folios de la izquierda, por la foliación de los rectos.
+
+### Páginas consultadas en el visor, sin descargar
+
+Imagen 35 (f. 32v), 50 (f. 48r), 51 (f. 49r) y 56 (ff. 53v-54r). De las tres primeras se transcribió la copia en claro (`resultados/copia_en_claro_papel*.txt`).

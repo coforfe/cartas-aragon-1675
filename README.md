@@ -1,0 +1,231 @@
+# The Cardinal of Aragón's cipher, about 1675: a reproducible study
+
+**English** · [Español](README.es.md)
+
+> **Status: the key has been reconstructed and tested, and the four papers can be read in full.** They were not lost texts: the same volume keeps a clear copy of each, made at the time. We read them before seeing it, and it agrees. The work still needs review by an expert. [Here is the reading](lectura_cartas_aragon_1675.en.md).
+
+**Go to:** [What they say](#what-the-papers-say-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What next](#what-next) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
+
+## Executive summary
+
+*Last updated: 26 December 2026.*
+
+The Biblioteca Nacional de España holds a volume of letters of Pascual de Aragón, cardinal and archbishop of Toledo, from 1675 to 1677 (Mss/2043). Many are in cipher. This study reconstructs the key and uses it to read four papers exchanged between the cardinal and the Count of Medellín.
+
+This is a historical and linguistic study. “Cipher”, “key” and “decipher” refer only to these seventeenth-century texts.
+
+![Above, a sheet written in numbers and signs; below, the same letter in ordinary Spanish](docs/img/cifra_y_copia.jpg)
+
+*Above, the first paper in cipher (f. 28r). Below, its copy of the period (f. 29r). The boxes mark the same opening: “I have seen what Your Excellency tells me, and I have…”. Photos: Biblioteca Nacional de España, Mss/2043, CC BY 4.0; cropped, with the marks added.*
+
+### What we know
+
+- **What they are about.** The court of the young Charles II. The cardinal prepares his arrival in Madrid; Medellín tells him that the King is firm, and that the tutor and the confessor must be kept happy. In the other two papers Valenzuela is already triumphing, and the bishops are being asked for money.
+- **The system.** One sign for each letter or each syllable, with the words run together.
+- **The key works on text that was not used to make it.** On a page set aside it got 98.9 % of the letters right (test 1).
+- **The four papers agree with their copies:** between 0.97 and 0.99 out of 1. Against the copy of another paper, never more than 0.27.
+- **In some places the cipher corrects the copy.** Where the copy says «los demas no haura dos» (there will not be two), the cipher says «los demás nonbrados» (the others named). [Full list](lectura_cartas_aragon_1675.en.md#what-the-cipher-says-and-the-copy-does-not).
+
+### What we do not know
+
+- **What the “ferrión” is** that the third paper mentions.
+- **The exact dates.** The papers carry none; the first two seem to be from late October 1675 (inferred).
+- **How much of the volume has no clear copy.** We have not gone through all of it.
+
+### Earlier work
+
+Brice Dudout studied this cipher before us. In November 2026 they published on Cyphersolver a partial key and a reading in part of another page of the volume ([their notes](https://github.com/dbourdeau/cyphersolver/tree/main/targets/aragon1676)). Before making our key we had seen some 45 loose values in those notes. Ours was drawn from a different letter, sign by sign, and we did not open theirs until ours was closed; but it is not fully independent. We have found no published modern reading of these four papers, though we have not exhausted the search.
+
+It is a sister project of the London letters of [1687](https://github.com/coforfe/carta-londres-1687) and [1624](https://github.com/coforfe/carta-londres-1624), the 1575 letters from [Paris](https://github.com/coforfe/carta-paris-1575) and the [Duke of Gandía](https://github.com/coforfe/carta-gandia-1575), the one from [Rome of 1573](https://github.com/coforfe/carta-roma-1573), the [letters of Charles V of 1530](https://github.com/coforfe/cartas-carlosv-1530) and the one from [Laxenburg of 1632](https://github.com/coforfe/carta-laxenburg-1632).
+
+## What the papers say, in Spanish and English
+
+Punctuation, capitals and word division are ours. “[ ]” is what the fold hides or the paper lacks, completed from the clear copy. Read by a Claude model, without expert review.
+
+<!-- texto -->
+| Spanish | English |
+|:---|:---|
+| **Papel 1. El cardenal al conde de Medellín (ff. 28r-28v)** | **Paper 1. The cardinal to the Count of Medellín (ff. 28r-28v)** |
+| He visto lo que V. E. me dice, y yo he ovedecido a V. E. con hever [haver] dicho ayer como iva a Madrid. Estaré aý el día de Todos Santos, y el irme derecho a poner a los pies del Rey no será posible, como V. E. me insinúa, menos que conponiéndome primero en Madrid; y confieso a V. E. todo lo que deseáramos. | I have seen what Your Excellency tells me, and I have obeyed you by saying yesterday that I was going to Madrid. I shall be there on All Saints' Day. To go straight to the King's feet, as Your Excellency suggests, will not be possible unless I first make myself ready in Madrid; and I confess to Your Excellency all that we would wish. |
+| Y el confesor será mui vien para después, pero no para que se salga luego con esto, porque escandalizara el mundo; y aora lo que importa es que se vea no se tira más que al servicio del Rey y causa pública. Y ya he dicho a V. E. todo consiste en que el Rey esté firme y esté V. E. [en] que todos han de espiarme qua[n]to haga. | The confessor will do very well for later, but not to come out with this at once, because it would scandalise the world; what matters now is that people see that we aim at nothing but the King's service and the public good. I have already told Your Excellency that everything depends on the King standing firm; and be aware that everyone will spy on whatever I do. |
+| Y en lo que está pendi[e]nte no puedo decir a V. E. lo que e[n]tiendo, porque no es mater[i]a [pa]ra un papel. | And on the matter still pending I cannot tell Your Excellency what I think, because it is not a subject for a paper. |
+| **Papel 2. El conde de Medellín al cardenal (ff. 30r-31v)** | **Paper 2. The Count of Medellín to the cardinal (ff. 30r-31v)** |
+| No es dudable que sin estar en la presencia de las cosas no es fácil tomar punto fijo. El Rey, asta la hora presente, está firme, y con un recato que aun se pasa; pues haviendo ordenado a Talara y Medellín que le asistamos desde [las] seis, aunque no nos toque la guarda, se porta con notable despego. Y de su constancia pende el todo. Quiere governar y livertad, y save todas las maldades que se han dicho. | There is no doubt that without being on the spot it is not easy to settle on anything. The King, up to this moment, is firm, and with a reserve that even goes too far; for although he has ordered Talara and Medellín to attend him from six o'clock, even when we are not on duty, he behaves with marked coldness. And everything hangs on his constancy. He wants to govern, and he wants freedom, and he knows all the wicked things that have been said. |
+| Estará V. Em. en los varios [barrios] y prevendrá lo conveniente. Por no dejar a don Pedro Fernández un hora, he propuesto al despacho [a] V. Em. y a mí, asta que juntos los do[s] de acuerdo se resolviere [qu]ien conviniere; y conocie[ndo] lo que conviene apartarle, di[ce]n que tres o quatro días no i[mpo]rta. Ya he dicho la guera [que] harán don Pedro y Medinace[li] al Rey. | Your Eminence will be in the quarters [of the town] and will arrange what is needed. So as not to leave don Pedro Fernández there one hour more, I have proposed Your Eminence and myself for the conduct of business, until the two of us together agree on the right person. They recognise that he ought to be removed, but say that three or four days do not matter. I have already told of the war that don Pedro and Medinaceli will wage on the King. |
+| Que recivi la ca[rta] de V. Em., y ya la tienen para [da]rla mañana. Con licenc[ia] de V. Em., he de asistir a que el ma[es]tro del Rey tenga lla[ve de] entrada, y su hijo, que lo qu[ie]re así el maestro, que no se mu[eve] naide sin su interés; y al [c]onfesor del Rey, plaza de [in]quisición y unos tres mil ducados de pensión, porque no le han dado nada en lo que ha que confiesa. | I received Your Eminence's letter, and they already have it to hand over tomorrow. With Your Eminence's leave, I must see to it that the King's tutor is given a key of entry, and his son too, for so the tutor wants it, since nobody moves without his own interest; and for the King's confessor, a seat in the Inquisition and some three thousand ducats of pension, because they have given him nothing in all the time he has been confessor. |
+| Y el maestro me avisi [avisa] se le querían quitar, o lo intentavan, y ponerle teatino; y a V. Em. digo no lo conseguirán si V. Em. irá antes de entrar en su casa a vesar la mano, o al otro día, que sería mi sentir. No se ha podido preguntar, por mostrarle la autoridad que tiene la dignidad. Avisarélo que se respondiere, y no dudo se concur[r]irá en casa de V. Em. con su nueva venida. | The tutor also warns me that they wanted, or were trying, to take him from the King and give him a Theatine; and I tell Your Eminence that they will not manage it if you go to kiss the King's hand before going to your own house, or the day after, which would be my advice. It has not been possible to ask, so as to show him the authority your rank carries. I shall report whatever is answered, and I do not doubt that people will gather at Your Eminence's house when you arrive. |
+| No se puede más, que se travaja mucho y estará secreto; y tiran[do] Osuna, el Almirante y Albu[r]querque sus medidas, que han de a[som]brarse por donde vino e[l] rayo. | No more can be done: we are working hard and it will be kept secret; and Osuna, the Admiral and Alburquerque are laying their plans, and will be astounded at where the lightning came from. |
+| **Papel 3. El conde de Medellín al cardenal (ff. 50r-51v)** | **Paper 3. The Count of Medellín to the cardinal (ff. 50r-51v)** |
+| Señor: De la honrra que V. Em. me hace estoy cierto. Deseara mi salud: téngola, vendito sea Dios, para servir a V. Em. Y es cierto que el tienpo es travajoso, y que si Dios no hace grandes milagros no podrá esperarse mejoría en nada de lo que pasa. | Sir: I am sure of the honour Your Eminence does me. You will be wishing me good health: I have it, God be praised, to serve Your Eminence. It is certain that these are hard times, and that unless God works great miracles no improvement can be hoped for in anything that is happening. |
+| Yo no dudo que con el natural del Rey que se ha visto no hay que obrar en lo humano. Dios sí que puede mudar, y yo no me fiara deste modo de obrar teniendo entendimiento. | I do not doubt that, with the King's nature as we have seen it, there is nothing to be done by human means. God can indeed change things, and, having any sense, I would not trust this way of acting. |
+| Yo diría mal si dige a V. Em. no se [ac]ordavan de su persona, [por]que todos le quieren y [le] buscarán; que al punto [de] V. Em. interviniendo yo no po[día] faltarle la veneració[n] y colocación jus[ta, y] a este intento obró mi [apl]icación como devía [e]n todo y con todos. | I would be speaking wrongly if I told Your Eminence that they did not remember you, for everyone loves you and will seek you out; and in the matter [of] Your Eminence, with me taking part, neither respect nor a fitting place could be wanting, and to that end I applied myself as I ought, in everything and with everyone. |
+| De don Juan y sus opera[ci]ones sé lo que V. Em., porque ni busco a don Diego de Velasco, [ni] él a mí, ni conviene; y V. Em. hará muy vien, sin luz clara, no moverse. | Of don Juan and his doings I know what Your Eminence knows, because I do not seek out don Diego de Velasco, nor does he seek me, nor is it advisable; and Your Eminence will do very well, without clear light, not to move. |
+| Y en todo y el arzovispado ha puesto a V. Em. Nuestro Señor para que le sirva y agrade; y que triunfen y se lleven los puestos, sea muy enorahena [enhorabuena]. El Rey lo padece; que lo haga el público es lástima, y los pobres, que pagarán lo que triunfa Valenzuela. | In everything, and in the archbishopric, Our Lord has placed Your Eminence so that you may serve and please Him; and if others triumph and carry off the posts, much good may it do them. The King suffers for it; that the public should do so is a pity, and the poor, who will pay for Valenzuela's triumphs. |
+| Los demás nonbrados que dicen havía (tres cédulas de la presidencia de Flandes paradas): el duque de Osuna, Condestable y Monterey, y el ferrión deste. Nue[s]tro Señor nos tenga de su [ma]no, y Valenzuela tr[i]unfando en la cavall[e]riza y enprendien[do] obras. | The others they say were named (three warrants for the presidency of Flanders held up): the Duke of Osuna, the Constable and Monterrey, and this one's “ferrión” [?]. May Our Lord hold us in His hand, with Valenzuela triumphing in the royal stables and undertaking building works. |
+| **Papel 4. El cardenal al conde de Medellín (ff. 52r-52v)** | **Paper 4. The cardinal to the Count of Medellín (ff. 52r-52v)** |
+| Señor: A mí me sucede lo que a V. E., que no sé nada del señor don Juan. Una carta en respuesta de la mía tuve aquí de don Diego de Velasco, en que me decía me mandava Su Alteza le encomendase a Dios. | Sir: The same happens to me as to Your Excellency: I know nothing of the lord don Juan. I had a letter here from don Diego de Velasco, in answer to mine, in which he told me that His Highness bade me commend him to God. |
+| Confieso a V. E. me tiene fuera de mí lo que pasa, y me lastima arto. A los ovispos nos piden un donativo. Mire V. E. el tienpo que pasa y lo que se ve. Yo responderé el martes como devo a mi dignidad. | I confess to Your Excellency that what is happening has me beside myself, and hurts me greatly. They are asking us bishops for a donation. Consider, Your Excellency, the times we are in and what we see. I shall answer on Tuesday as I owe to my rank. |
+| Cierto que Osuna deve arto a V. E., pero los tienpos no son para esperimentar, [si]no lo que V. E. acredita; y [el] Rey es lástima cómo e[stá]. Juzgo no deve de tener c[ora]zón, pues acia mí me [ha] hecho más novedad lo que [ha] pasado después que salí. | Osuna certainly owes Your Excellency a great deal, but these are not times for experiments, only for what Your Excellency vouches for; and it is a pity to see how the King is. I judge that he must have no heart, for what has struck me most is what has happened since I left. |
+| [Es c]osa vergonzosa l[o que] pasa en todo, y que Osuna [deve] de quererse le pague [lo] que ha gastado. | What goes on in everything is a shameful thing, and Osuna must want to be paid back what he has spent. |
+
+<!-- /texto -->
+
+With the doubts, the differences from the copy and who is who: [reading in English](lectura_cartas_aragon_1675.en.md) · [in Spanish](lectura_cartas_aragon_1675.md).
+
+<!-- clave -->
+## The key and the cipher system
+
+**What system it is.** A **syllabary with letters**. Each sign stands for a letter or for a syllable of consonant and vowel. There is no list of words: only “que” and the forms of address “V. E.” (Your Excellency) and “V. Em.” (Your Eminence) have a sign of their own. The words run on, with no gaps. Some three-figure numbers mean nothing.
+
+**What the key is.** It is a table of equivalences, not a secret word. We have **reconstructed** it from a letter in the same volume that carries its solution, of the period, in the margin (ff. 135v-136r). We have not found it written down.
+
+![Chart with a photo of each sign and, below in red, what it stands for](docs/img/cartilla.jpg)
+
+*One example of the most used signs. Photos: Biblioteca Nacional de España, Mss/2043, ff. 28r and 50r, CC BY 4.0; cropped and enlarged.*
+
+**1. The syllables.** The table goes by rows, with the vowels in order. The numbers run on; the written syllables change their consonant: “ta” is written and “da” is read.
+
+| | a | e | i | o | u |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| **p** | `21` | `22` | `23` | `24` | `25` |
+| **s** | `26` | `27` | `28` | `29` | `30` |
+| **m** | `31` | `32` | `33` | `34` | `35` |
+| **t** | `36` | `37` | `38` | `39` | `40` |
+| **n** | `ga` | `ge` | `gi` | `go` | `gu` |
+| **ñ** | `ga~` |  |  | `go~` |  |
+| **l** | `ya` | `ye` | `yi` | `yo` | `yu` |
+| **d** | `ta` | `te` | `ti` | `to` | `tu` |
+| **v, b** | `ca` | `ce` | `ci` | `co` | `cu` |
+| **f** | `da` | `de` | `di` | `do`\* | `du` |
+
+\* Does not occur in the texts we have read: supplied by the rule of the row (inferred).
+
+**2. The letters.** From the letters and the four papers we have copied 3,437 signs.
+
+| Letter | What the sign looks like | Times |
+|:---:|:---|:---:|
+| **a** | the number 16 | 298 |
+| **b, v** | the number 13 | 17 |
+| **c, ç** | the number 20 | 142 |
+| **d** | the number 7 | 20 |
+| **e** | the number 19 | 289 |
+| **f** | the number 14 | 2 |
+| **g** | the number 12 | 37 |
+| **h; also bu** | cu | 56 |
+| **i** | the number 10 | 102 |
+| **j** | the number 11 | 16 |
+| **l** | an a with a loop | 178 |
+| **m** | the number 9 | 1 |
+| **n** | an a | 224 |
+| **o** | an o crossed by a line | 195 |
+| **p** | the number 6 | 14 |
+| **q** | the number 2 | 11 |
+| **r** | a figure 8 on its side, ∞ | 264 |
+| **r** | a y with a thick tail | 19 |
+| **s** | a cross | 174 |
+| **t** | a small o | 20 |
+| **u, v** | a low, flat u | 74 |
+| **y** | the number 15 | 92 |
+| **z** | the number 18 | 18 |
+
+**3. The rest.**
+
+| Sign | Stands for | Times |
+|:---:|:---|:---:|
+| `45` | que | 90 |
+| `281` | V. E. (Your Excellency) | 16 |
+| `278` | V. Em. (Your Eminence) | 14 |
+| `910` | end of a sentence, like a full stop | 25 |
+| `310`, `316`, `328`, `355`, `391`, `610`, `691`, `810`, `861`, `881`, `890`, `891` | nothing | 23 |
+
+![Three lines of cipher with the value below each sign](docs/img/linea.jpg)
+
+*Folio 28r: “I have seen what Your Excellency tells me, and I have obeyed you by saying yesterday that I was going to Madrid”. In red, the value of each sign. Photo: Biblioteca Nacional de España, Mss/2043, CC BY 4.0; cropped, with the values added.*
+
+**How certain it is.** The table was closed with one page and worked on the next. Three values were added later, with the papers in view: `9` (m), which occurs only once, `278`, and the “bu” of `cu`.
+
+<!-- /clave -->
+
+## Recent changes and conclusions
+
+*Latest first. Earlier sections are kept below, as they were written.*
+
+---
+
+### Test 1 and reading of the four papers · 26 December 2026
+
+![Three lines of cipher with their value below](docs/img/linea.jpg)
+
+*The beginning of the first paper (f. 28r). Photo: Biblioteca Nacional de España, Mss/2043, CC BY 4.0; cropped, with the values added.*
+
+**In one sentence:** the key comes from a letter with its solution in the margin, works on another page, and reads four papers that turned out to have their copy too.
+
+- **The key was drawn from one page** (ff. 135v-136r) and closed before the next one was copied.
+- **It works there:** only 3 signs of 248 without a value, and 0.989 agreement with the solution in the margin. Of 1,000 random tables, the best reaches 0.329.
+- **We believed the four papers had no solution.** We copied and read them; afterwards, in the library's viewer, their copies turned up a few leaves away.
+- **That serves as a second check:** the reading and the copy say the same, and where they do not, one can argue about which is right.
+
+**What cannot be claimed.** That these papers were unknown, or that we are the first to read this cipher.
+
+## All the tests, in order
+
+| No. | Question | Result |
+|:---:|:---|:---|
+| 1 | Does the closed key read a page set aside (ff. 136v-137r)? | **Yes.** Signs with a value, 98.8 % (95 % was required); agreement with the solution in the margin, 0.989 (0.90 was required; the best of 1,000 random tables, 0.329) |
+
+The comparison of the four papers with their copies had no sealed prediction: it is a check made afterwards.
+
+## What next
+
+1. Review of the reading by an expert in palaeography or in the period.
+2. Go through the volume and note which cipher letters have no clear copy: this key could read them.
+3. Look for these papers in studies of don Juan José de Austria and Valenzuela.
+
+## Limits
+
+- A single transcription, with no second reader.
+- Three lines of f. 50v were copied after seeing the clear copy: a badly made crop had left them out. Two signs of the second paper were also corrected afterwards.
+- The copies on ff. 32v, 48r and 49r were read in the viewer, without downloading the photos.
+- The prediction was saved in the history before the result, but that history was made on the author's computer.
+
+## Where to read the results
+
+| File | Content |
+|:---|:---|
+| [`lectura_cartas_aragon_1675.en.md`](lectura_cartas_aragon_1675.en.md) | **Reading** in English, with doubts and notes |
+| [`lectura_cartas_aragon_1675.md`](lectura_cartas_aragon_1675.md) | The same reading, in Spanish |
+| [`informe_cartas_aragon_1675.md`](informe_cartas_aragon_1675.md) | Work log: tests and decisions (in Spanish) |
+| [`resultados/edicion_v2.txt`](resultados/edicion_v2.txt) | What the key gives, line by line |
+| `resultados/transcripcion_v1_papel1.txt` to `…papel4.txt` | The signs of the four papers |
+| `resultados/copia_en_claro_papel1.txt` to `…papel4.txt` | The copies of the period |
+| [`resultados/transcripcion_v1_trabajo.txt`](resultados/transcripcion_v1_trabajo.txt) | The page the key comes from, with its margin |
+| [`resultados/prediccion_1.md`](resultados/prediccion_1.md) | What was expected of test 1, written beforehand |
+| [`analisis/tabla_1675.py`](analisis/tabla_1675.py) | The closed key used in the test |
+| [`analisis/tabla_1675_v2.py`](analisis/tabla_1675_v2.py) | What was added later |
+| [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md) | Origin of the photos: URL, date, licence and SHA-256 |
+
+## How to reproduce it
+
+You need Python 3.11, and Pillow for the figures. The photos are not included: download them following [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md).
+
+```bash
+python3 -I analisis/verificar_resultados.py . comprobar
+python3 -I analisis/prueba_reserva.py .
+python3 -I analisis/edicion.py .
+python3 -I analisis/generar_textos.py .
+```
+
+The first command compares hashes; the second repeats test 1; the third reads the four papers and compares them with their copies; the fourth checks the reading against the key, letter by letter. The transcription was made by a model looking at the images, so no script can repeat it.
+
+## Credits
+
+- Photographs: Biblioteca Nacional de España, *Correspondencia de Pascual de Aragón, Cardenal arzobispo de Toledo con su hermano don Pedro de Aragón*, Mss/2043 ([record](https://bnedigital.bne.es/bd/es/card?id=c2534ea7-8a02-47d4-bfb1-7e12fcc71fae)), CC BY 4.0.
+- First modern work we know of on this cipher: Brice Dudout, on [Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/aragon1676), CC BY 4.0.
+
+The analyses were written and run with the help of Claude (Anthropic) as a programming assistant.
+
+## Licence
+
+- **Code** (`analisis/`): [MIT](LICENSE).
+- **Reports, texts, figures and results:** [CC BY 4.0](LICENSE-CC-BY-4.0.md).
+- **Photographs:** Biblioteca Nacional de España, CC BY 4.0.
