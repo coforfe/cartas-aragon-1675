@@ -1,0 +1,61 @@
+# Segundo papel, ff. 30r-31v (imágenes 32, 33 y 34 izq.). Transcrito y leído ANTES de mirar de cerca la carta en claro de enfrente.
+# «xe» = signo pequeño escrito encima o al lado de otro. Los finales de línea del 30v y 31v entran en el pliegue.
+30r,1 | go 19 + tu ta 13 a+ 19 45 28 a 19 + 36 oo 19 a a+ 16
+30r,2 | 6 oo 19 27 a 20 10 16 te a+ 16 + 20 o- 26 + go 19 + da
+30r,3 | 20 10 a+ 39 31 oo 25 a 39 di 11 o- 910 19 a+ oo 19 15
+30r,4 | 16 + 36 a+ 16 cu o- oo 16 6 oo 19 27 a 37 19 + 36 di oo 32
+30r,5 | 15 20 o- a r a oo 19 20 16 39 45 16 r a 27 21 26
+30r,6 | 25 19 + cu 16 r 10 19 a to o- oo te ga to 16 36 a+ 16 oo 16
+30r,7 | 15 32 te a+ a+ 10 a 45 a+ 19 16 28 + 36 34 + te + te
+30r,8 | 861 27 10 + 16 r a 45 go go + 39 45 a+ 16 810 12 r
+30r,9 | 16 oo ta 27 21 oo 36 20 o- a go 36 13 a+ 19 te + 22
+30r,10 | 12 o- 15 te 30 20 o- a + 36 a 20 10 16 22 a te 19 a+
+30r,11 | 39 to 391 2 r 10 19 oo 19 12 o- ce oo ga oo 15 a+ 10
+30r,12 | ce oo 36 7 15 26 ce 39 ta + a+ 16 + 31 a+ ta te +
+30r,13 | 45 27 cu 16 a ti 20 cu o- 391 19 + 36 oo 16 328 278
+30r,14 | 19 a a+ o- + ca oo 10 o- + 15 6 oo 19 ce a 7 oo 16 a+
+30r,15 | o- 20 o- a ce gi 19 a 37 910 24 oo go te 11 16 oo 16
+30r,16 | to a 22 7 oo o- de oo ga a te 18 r a cu o- oo 16
+30v,1 | cu 19 6 oo o- 25 19 + 39 16 a+ te + 21 20 cu o-
+30v,2 | 278 15 16 33 16 + 36 45 11 r a 39 + a+ o- + to
+30v,3 | te 16 20 r 19 oo to 27 oo 19 29 a+ r 10 19 oo 19
+30v,4 | 10 19 a 20 o- a ci gi 19 oo 19 15 20 o- go 20 10 19
+30v,5 | a+ o- 45 20 o- a ci 19 ge 16 21 oo 36 oo a+ 19 ti
+30v,6 | a 45 o oo 19 + o- 2 r 16 o oo o- ti 16 + go 10
+30v,7 | oo 36 15 16 cu 19 ti 20 cu o- a+ 16 12 r 19 oo 16
+30v,8 | cu 16 oo 16 a to a 22 7 oo o- 15 32 ti ga 20 19
+30v,9 | 16 a+ oo 19 15 45 xe oo 19 20 10 ci a+ 16 20 16
+30v,10 | te 278 15 15 16 a+ 16 38 19 ge a 21 891 oo 16
+30v,11 | oo a+ 16 31 ga~ ga 910 20 o- a a+ 10 20 19 a 20
+30v,12 | te 278 cu 19 te 16 28 + 38 oo 16 45 19 a+ 31
+30v,13 | o oo o- te a+ oo 19 15 37 + xe a 12 16 a+ a+ 16
+30v,14 | 19 a o oo 16 ta 15 30 cu 10 11 o- 45 a+ o- 2 r
+30v,15 | oo 19 16 28 19 a+ 31 19 + o oo o- 45 go 27 35
+30v,16 | ga 10 te 28 a 30 10 a 37 oo 19 + 15 a+ xe 16 a+
+30v,17 | o- a de 29 oo te a+ oo 19 15 6 a+ 16 18 16 te
+31r,1 | 2 r 10 28 20 10 o- a 15 r go + o oo 19 + 33 a+
+31r,2 | tu 20 16 to + te 22 a 28 o- a 24 oo 45 go a+ 19
+31r,3 | cu 16 a ta to ga ta 19 a a+ o- 45 cu 16 45 20 o- a
+31r,4 | di 19 26 15 19 a+ 31 19 + o oo o- 32 16 ci 28 27 a+ 19
+31r,5 | 45 oo 10 16 a 2 r 10 36 oo o- a+ o- 10 a 37 a 36
+31r,6 | ca a 15 go xe 24 ge oo a+ 19 37 16 38 go 15 16 278 ti
+31r,7 | 12 o- go a+ o- 20 o- a 27 12 610 r 10 oo 16 a
+31r,8 | 28 278 10 oo 16 16 a 37 + te 19 a o oo 16 oo 19 a
+31r,9 | 30 20 16 26 16 ce 26 oo a+ 16 810 31 go o- 16 a+ o-
+31r,10 | o oo o- ti 16 45 27 oo 10 16 33 881 27 a 38 oo 910
+31r,11 | go 27 cu 16 24 ti to 6 oo 19 12 r a 36 oo 24 oo 34
+31r,12 | + oo xe o oo 16 oo a+ 19 a+ 16 16 r 39 oo 10 ta 7 45
+31r,13 | 38 19 ge a+ 16 ti 12 gi ta 7 910 16 r 10 26 oo 19 a+ o-
+31r,14 | 45 27 oo 19 + 24 a ti 19 oo 19 15 go tu to 27 20
+31r,15 | o- a 20 r oo 10 oo 16 890 19 a 20 16 26 te 278
+31r,16 | 20 o- a 30 gu 19 ca ce gi ta 910 go 27 25 19 te
+31r,17 | 31 + 45 27 o oo 16 ca 11 16 35 20 cu o- 15
+31v,1 | 19 + 36 oo 16 27 20 oo 19 39 15 38 oo 16 a
+31v,2 | o- 30 ga 19 a+ 16 a+ 33 oo 16 a 37 15 16 a+
+31v,3 | 45 oo 45 30 + 32 ti ta + 45 cu 16 a te 16
+31v,4 | 13 oo 16 oo 27 24 oo to a te r 10 go 19
+31v,5 | oo 16 15 o- 910
+31v,m1 | 20 16 oo 36 te a+ 27 go oo 20 o-
+31v,m2 | a te te 32 te a+ a+ 10 a 21 oo
+31v,m3 | 16 19 a+ 20 16 oo te ga a+ 33
+31v,m4 | go~ oo
