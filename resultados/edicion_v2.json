@@ -1,0 +1,22 @@
+{
+ "signos": 2601,
+ "sin_valor": [
+  "[ga~]"
+ ],
+ "papel1": {
+  "su_copia": 0.986,
+  "mejor_copia_ajena": 0.25
+ },
+ "papel2": {
+  "su_copia": 0.971,
+  "mejor_copia_ajena": 0.21
+ },
+ "papel3": {
+  "su_copia": 0.97,
+  "mejor_copia_ajena": 0.226
+ },
+ "papel4": {
+  "su_copia": 0.974,
+  "mejor_copia_ajena": 0.268
+ }
+}
