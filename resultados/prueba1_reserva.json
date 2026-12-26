@@ -1,0 +1,15 @@
+{
+ "signos": 248,
+ "sin_valor": [
+  "391",
+  "691",
+  "391"
+ ],
+ "con_valor": 0.9879032258064516,
+ "coincidencia": 0.9885,
+ "lineas_identicas": 10,
+ "lineas": 14,
+ "azar_media": 0.2442,
+ "azar_max": 0.329,
+ "superan": 0
+}
