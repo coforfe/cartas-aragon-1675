@@ -2,13 +2,13 @@
 
 [English](README.md) · **Español**
 
-> **Estado: la clave está reconstruida y comprobada, y los cuatro papeles se leen enteros.** No eran textos perdidos: el mismo tomo guarda una copia en claro de cada uno, hecha en la época. Los leímos antes de verla, y coincide. Falta que lo revise una persona experta. [Aquí está la lectura](lectura_cartas_aragon_1675.md).
+> **Estado: la clave está reconstruida y comprobada, y los cuatro papeles se leen enteros; una quinta carta también, y una sexta en parte.** No eran textos perdidos: el mismo tomo guarda una copia en claro de cada uno, hecha en la época. Los leímos antes de verla, y coincide. Falta que lo revise una persona experta. [Aquí está la lectura](lectura_cartas_aragon_1675.md).
 
 **Ir a:** [Qué dicen](#qué-dicen-los-papeles-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
 ## Resumen ejecutivo
 
-*Última actualización: 26 de diciembre de 2026.*
+*Última actualización: 27 de diciembre de 2026.*
 
 La Biblioteca Nacional de España guarda un tomo de cartas de Pascual de Aragón, cardenal y arzobispo de Toledo, de 1675 a 1677 (Mss/2043). Muchas están en cifra. Este estudio reconstruye la clave y lee con ella cuatro papeles que se cruzaron el cardenal y el conde de Medellín.
 
@@ -24,6 +24,7 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 - **El sistema.** Un signo por cada letra o por cada sílaba, con las palabras seguidas.
 - **La clave funciona en texto que no se usó para hacerla.** En una página apartada acertó el 98,9 % de las letras (prueba 1).
 - **Los cuatro papeles coinciden con sus copias:** entre 0,97 y 0,99 sobre 1. Con la copia de otro papel, nunca más de 0,27.
+- **Una quinta carta (ff. 72r-73v) coincide con su copia en el 93,7 % de las letras**, leída con la clave sin cambiarla (27 de diciembre).
 - **La cifra corrige a la copia en algunos sitios.** Donde la copia dice «los demas no haura dos», la cifra dice «los demás nonbrados». [Lista completa](lectura_cartas_aragon_1675.md#lo-que-la-cifra-dice-y-la-copia-no).
 
 ### Lo que no sabemos
@@ -96,46 +97,46 @@ Con las dudas, las diferencias con la copia y quién es quién: [lectura en espa
 | **l** | `ya` | `ye` | `yi` | `yo` | `yu` |
 | **d** | `ta` | `te` | `ti` | `to` | `tu` |
 | **v, b** | `ca` | `ce` | `ci` | `co` | `cu` |
-| **f** | `da` | `de` | `di` | `do`\* | `du` |
+| **f** | `da` | `de` | `di` | `do` | `du` |
 
 \* No sale en los textos leídos: la pone la regla de la fila (inferido).
 
-**2. Las letras.** Entre las dos cartas y los cuatro papeles hemos copiado 3.437 signos.
+**2. Las letras.** Entre las dos cartas, los seis papeles y la página 496 hemos copiado 5.012 signos.
 
 | Letra | Cómo es el signo | Veces |
 |:---:|:---|:---:|
-| **a** | el número 16 | 298 |
-| **b, v** | el número 13 | 17 |
-| **c, ç** | el número 20 | 142 |
+| **a** | el número 16 | 452 |
+| **b, v** | el número 13 | 25 |
+| **c, ç** | el número 20 | 217 |
 | **d** | el número 7 | 20 |
-| **e** | el número 19 | 289 |
+| **e** | el número 19 | 405 |
 | **f** | el número 14 | 2 |
-| **g** | el número 12 | 37 |
-| **h; también bu** | cu | 56 |
-| **i** | el número 10 | 102 |
-| **j** | el número 11 | 16 |
-| **l** | una a con lazo | 178 |
+| **g** | el número 12 | 61 |
+| **h; también bu** | cu | 81 |
+| **i** | el número 10 | 144 |
+| **j** | el número 11 | 29 |
+| **l** | una a con lazo | 277 |
 | **m** | el número 9 | 1 |
-| **n** | una a | 224 |
-| **o** | una o cruzada por una raya | 195 |
-| **p** | el número 6 | 14 |
-| **q** | el número 2 | 11 |
-| **r** | un ocho tumbado, ∞ | 264 |
+| **n** | una a | 325 |
+| **o** | una o cruzada por una raya | 292 |
+| **p** | el número 6 | 21 |
+| **q** | el número 2 | 16 |
+| **r** | un ocho tumbado, ∞ | 373 |
 | **r** | una y con la cola gruesa | 19 |
-| **s** | una cruz | 174 |
-| **t** | una o pequeña | 20 |
-| **u, v** | una u baja y tendida | 74 |
-| **y** | el número 15 | 92 |
-| **z** | el número 18 | 18 |
+| **s** | una cruz | 248 |
+| **t** | una o pequeña | 25 |
+| **u, v** | una u baja y tendida | 102 |
+| **y** | el número 15 | 128 |
+| **z** | el número 18 | 29 |
 
 **3. Los demás.**
 
 | Signo | Vale | Veces |
 |:---:|:---|:---:|
-| `45` | que | 90 |
-| `281` | V. E. (vuestra excelencia) | 16 |
-| `278` | V. Em. (vuestra eminencia) | 14 |
-| `910` | fin de frase, como un punto | 25 |
+| `45` | que | 126 |
+| `281` | V. E. (vuestra excelencia) | 17 |
+| `278` | V. Em. (vuestra eminencia) | 23 |
+| `910` | fin de frase, como un punto | 31 |
 | `310`, `316`, `328`, `355`, `391`, `610`, `691`, `810`, `861`, `881`, `890`, `891` | nada | 23 |
 
 ![Tres renglones en cifra y, debajo de cada signo, su valor](docs/img/linea.jpg)
@@ -149,6 +150,23 @@ Con las dudas, las diferencias con la copia y quién es quién: [lectura en espa
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Dos cartas más y la página 496 · 27 de diciembre de 2026
+
+![Arriba, tres renglones de signos; debajo, la misma carta en castellano corriente](docs/img/f72_y_copia.jpg)
+
+*Arriba, el principio de la carta en cifra del conde de Medellín (f. 72r). Debajo, su copia de la época (f. 75r): «Justamente se lastima V. Em. del estado de las cosas…». Fotos: Biblioteca Nacional de España, Mss/2043, CC BY 4.0; recortadas y con los rótulos añadidos.*
+
+**En una frase:** la misma clave, sin tocarla, lee otra carta entera y la mitad de una tercera, y mejora la lectura que había de la página 496.
+
+- **Papel 5 (ff. 72r-73v), del conde de Medellín al cardenal.** Copiamos los signos antes de ver su copia en claro (f. 75r). **Coincide el 93,7 % de las letras**; con las copias de otros papeles, entre 0,21 y 0,30. Habla de la carta de don Juan a Zaragoza, de los papeles del duque de Medinaceli y de su «retiro de palacio».
+- **La cifra dice algo que la copia calla:** el papel de don Juan iba «sin sobrescrito ni nema»; la copia solo dice «sin sobreescripto».
+- **Papel 6 (f. 660r), del «duque de Sogor[be]» al cardenal: se lee en parte.** No tiene copia. Le piden que venga a Madrid «siquiera por tres o cuatro días». Lo que parecía cifra en los ff. 659r y 660v es tinta del 660r vista al trasluz.
+- **La página 496 (ff. 492v-493r).** Frente a la lectura de la época que lleva al lado, la nuestra coincide en el f. 493r el 90 % y la que había en Cyphersolver, el 77 %. No fue una prueba ciega, porque la columna en claro se veía mientras copiábamos.
+
+**Lo que no se puede afirmar.** Quién es el duque, ni el texto de los renglones 8 a 11 del f. 660r.
 
 ---
 
@@ -180,6 +198,7 @@ La comparación de los cuatro papeles con sus copias no llevaba predicción sell
 1. Que una persona experta en paleografía o en la época revise la lectura.
 2. Recorrer el tomo y anotar qué cartas en cifra no tienen copia en claro: con esta clave se podrían leer.
 3. Buscar estos papeles en los estudios sobre don Juan José de Austria y Valenzuela.
+4. Buscar una copia en claro del f. 660r y mirar el f. 75v, donde sigue la copia del papel 5.
 
 ## Límites
 
@@ -198,6 +217,9 @@ La comparación de los cuatro papeles con sus copias no llevaba predicción sell
 | [`resultados/edicion_v2.txt`](resultados/edicion_v2.txt) | Lo que da la clave, línea a línea |
 | `resultados/transcripcion_v1_papel1.txt` a `…papel4.txt` | Los signos de los cuatro papeles |
 | `resultados/copia_en_claro_papel1.txt` a `…papel4.txt` | Las copias de la época |
+| `resultados/transcripcion_v1_f72_74.txt`, `…_f660.txt`, `…_img496.txt` | Los signos de la segunda tanda (papeles 5 y 6, imagen 496) |
+| `resultados/copia_en_claro_f75r.txt`, `resultados/margen_img496.txt` | Sus textos en claro de la época |
+| `resultados/cotejo_f72_74.json`, `resultados/cotejo_img496.json` | Las comparaciones |
 | [`resultados/transcripcion_v1_trabajo.txt`](resultados/transcripcion_v1_trabajo.txt) | La página de la que sale la clave, con su margen |
 | [`resultados/prediccion_1.md`](resultados/prediccion_1.md) | Lo que se esperaba de la prueba 1, escrito antes |
 | [`analisis/tabla_1675.py`](analisis/tabla_1675.py) | La clave cerrada con que se hizo la prueba |
@@ -213,9 +235,11 @@ python3 -I analisis/verificar_resultados.py . comprobar
 python3 -I analisis/prueba_reserva.py .
 python3 -I analisis/edicion.py .
 python3 -I analisis/generar_textos.py .
+python3 -I analisis/cotejar_f72_74.py .
+python3 -I analisis/cotejar_img496.py .
 ```
 
-La primera orden compara huellas; la segunda repite la prueba 1; la tercera lee los cuatro papeles y los compara con sus copias; la cuarta coteja la lectura con la clave, letra a letra. La transcripción la hizo un modelo mirando las imágenes, así que no se repite con un script.
+La primera orden compara huellas; la segunda repite la prueba 1; la tercera lee los cuatro papeles y los compara con sus copias; la cuarta coteja la lectura con la clave, letra a letra. Las dos últimas comparan la segunda tanda con sus textos en claro; a la última se le puede dar como segundo argumento la lectura de Cyphersolver (las líneas de letras de su `targets/aragon1676/decryption.txt`). La transcripción la hizo un modelo mirando las imágenes, así que no se repite con un script.
 
 ## Créditos
 

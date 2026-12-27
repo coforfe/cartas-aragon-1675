@@ -1,0 +1,24 @@
+# Imagen 496 (ff. 492v-493r). Transcrito el 2026-12-27 con la clave de 1675 a la vista de la foto, sin mirar la lectura de Cyphersolver.
+# Tinta muy clara y mucha transparencia del folio siguiente: la transcripción es peor que la de los ff. 72-74. «?» = forma dudosa; «…» = no se ve.
+# Al margen izquierdo del 492v y en la columna izquierda del 493r hay texto en claro de otra mano, renglón a renglón con la cifra: inferido, la lectura de la época.
+492v,1 | + 22 a 28 o- a te 16 oo 31? + 20? o- …
+492v,2 | 28 19 27 22? 20? 16 ga? 19 a 11? go + te
+492v,3 | 326 26 a 38 … 37? 15 6 oo o- 24? oo 20?
+492v,4 | ga 2? to 27 19 a 39 to 910
+492v,5 | oo 16 oo 16 cu 16 28 to ga oo 19 29
+492v,6 | 10 o- a te 20 16 oo 23? o- 15 20 10 19 …
+493r,1 | ge? 27? a 12 o- ya? + 38 …
+493r,2 | go 27 19 a ci 16 a ya? + o- oo …
+493r,3 | 19 281 2 r 16 a+ 27 cu 16 a+ a+ 16 oo 16? …
+493r,4 | 32 a+ 12 16 oo 15 19 a+ …
+493r,5 | oo 16 oo o- 19 + 32 te a+ a+ 10 a 16 15? 15 2? 20 o-
+493r,6 | a di 19 29 45 2 r 16 a 39 32 go + 20 o- oo
+493r,7 | 19 + 24? a te a 20 6 19? 20 o- a 19 a+
+493r,8 | 19 + 19 a+ 32 11 o- oo 19 + 36 to 37 32?
+493r,9 | 16 32 ti ga 45 19 a+ go 20 o- a 37 a 36 oo 27
+493r,10 | ye? 11 r 18 12 o- ye? + 38 19 ge 19 a 19 +
+493r,11 | 37 19 + 36 to 15 ya? + 10? o- a de oo 19 a 20
+493r,12 | 10 16 + te o- oo o- 22 26 15 19 a+ go? 27 45
+493r,13 | 19 de? 20 32 to? 25 19 te? a 6 oo ce? tu 20 6 …
+493r,14 | 35? ca ye a 18 r 19 ya 27 te ce te cu 16 a+
+493r,15 | ya? oo 35 15 19 a 20 16 + 38 a+ ya to 16 r a

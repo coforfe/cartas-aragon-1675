@@ -1,0 +1,22 @@
+# F. 660r (imagen 663 dcha.). Transcrito el 2026-12-27. Mismas convenciones que transcripcion_v1_papel1.txt; «?» = forma dudosa.
+# Comprobado: es la única página cifrada de las imágenes 662-664. El f. 659r enseña, sin invertir y muy tenue, los mismos signos en los mismos sitios
+# (tinta del 660r calcada en el 659v al cerrar el libro y vista al trasluz); el f. 660v es el 660r visto al trasluz, invertido.
+# En esta mano no se distinguen bien ga/ya, ge/ye, gi/yi (sílaba con trazo hacia abajo): se escribe la forma más parecida y se marca «?».
+660r,1 | a+ 27 go~ oo tu 45? te 29 12 o- oo
+660r,2 | 16 a+ 20 16 oo te ga a+ 33 27 go~ oo
+660r,3 | go 45? 25 19 to oo 19 + 24 a te oo 16 278 19 a go
+660r,4 | 45 39 20 16 16 ya? 11 o- oo ga ta te 16 oo 16 12
+660r,5 | o- a 19 + 45 yu? 19 12 o- 45 o- 15 cu 16 13 ya?
+660r,6 | oo 19 a 19 a+ ya? ti 45 a 36 16 278 19 a ya?
+660r,7 | do oo 31 45 32 22 oo 33 38 16 19 a+ 28 ye? a
+660r,8 | 20 10 o- te 19 a 39 a 20 19 + 16 gi? ti 19 a
+660r,9 | to cu 16 ci 16 19 a 33 a ti to 19 a+ 45 278 27
+660r,10 | oo 10 16 r go te go? + 45 du 19 27 a 16 19
+660r,11 | a+ ga? ce? o- 15 go 19 + 36 25 13 yi? 20 16 16 r
+660r,12 | a 45 cu 16 15 o- oo te a te 10 oo 6 oo 19 ci gi?
+660r,13 | 19 a to go 45 39 20 16 16 20 oo 10 16 to + xe
+660r,14 | 22 oo 30 16 to 32 45 16 + 36 45 278 19 + 37
+660r,15 | 16 20 16 go 27 25 13 yi? 20 16 oo 16 21 oo 16 yo?
+660r,16 | 2 r 16 a+ 27 10 a + 36 19 a 45 ce a 12 16
+660r,17 | 278 28 2 r 10 19 oo 16 24 oo o oo 19 + o-
+660r,18 | 2 a? 16 o oo o- ti 16 + xe

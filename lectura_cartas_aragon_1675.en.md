@@ -1,6 +1,6 @@
 # Four cipher papers of the Cardinal of Aragón and the Count of Medellín, about 1675: reading
 
-Biblioteca Nacional de España, Mss/2043, ff. 28r-28v, 30r-31v, 50r-51v and 52r-52v. Reading of 26 December 2026. It still needs review by an expert. [En español](lectura_cartas_aragon_1675.md).
+Biblioteca Nacional de España, Mss/2043, ff. 28r-28v, 30r-31v, 50r-51v and 52r-52v. Reading of 26 December 2026; papers 5 and 6, of 27 December 2026. It still needs review by an expert. [En español](lectura_cartas_aragon_1675.md).
 
 ## In a few words
 
@@ -58,6 +58,39 @@ Osuna certainly owes Your Excellency a great deal, but these are not times for e
 What goes on in everything is a shameful thing, and Osuna must want to be paid back what he has spent.
 
 <!-- /texto -->
+
+## Second round: two more letters and one page checked again (27 December 2026)
+
+Read with the same key (table v2), unchanged. `[ ]`: what the key does not give, or gives wrongly, filled from the clear copy; `[?]`: unknown. The English is a close translation of our Spanish reading.
+
+### Paper 5. The Count of Medellín to the cardinal (ff. 72r-73v)
+
+It has a clear copy of the time on f. 75r, headed «Copia de carta del S.r Conde de Medellín al Cardenal mi señor». F. 74v carries the same heading, written sideways and in cipher. We copied the signs before looking at the copy.
+
+> Sir. Your Eminence rightly laments the [state] of things, and thanks be to God Your Eminence finds your side protected in the true tribunal, as you are pleased to tell me. I have neither heard of nor seen the letter that Don Juan wrote to Zaragoza, nor the copy that goes round the world, and I have heard many people have read it; and when I asked Don Diego de Velasco, he says he has heard no such thing, nor that it is His Highness's. And so that Your Eminence may see how far I keep away from such things, I send you the copies of the papers I had from the Duke of Medinaceli and the one I answered him, and with it the draft to Don Diego, returning to him one that he had given me from Don Juan for the King, with no address and no seal string, and with a single [o] out of courtesy only, though there was room for six; and [not] having been able to excuse myself, since His Highness told me by word of mouth that he entrusted it to me, and being prevented in the council, from which I had to go straight to the ceremony, I returned the letter and wrote him the general one, the paper of which I kept a copy. And Ramos told me what I let Your Eminence know. Blessed be God for everything, and I am in fine relief, seeing the mercies God has done me in what he has spared me with my retirement from the palace; may God give light and good judgement to those in the Council of State of the Duke of Medinaceli. The letter they wanted me to carry was him taking leave of Italy, and saying that he was going to the Charterhouse of Zaragoza to commend the King to God, and that to obey God he disobeyed the appearance of the King's orders. Neither Don Juan nor Velasco consults me about their decisions; on the contrary, I once told the King's confessor that he should not give himself up. God has done me [great good in] everything, [may I know how to ac]knowledge it in the fetters with which he has kept me from being bound by oath…
+
+- **93.7% of the letters agree with the copy** (1,190 of 1,270), over the 63 lines that the copy covers. The same reading against the copies of papers 1 to 4 gives 0.21 to 0.30.
+- **What fails is ours, not the key's:** almost all are similar signs that we confused when copying (`12` for `19`, `10` for `to`, `20` for `tu`) and a few skipped signs.
+- **The cipher says something the copy leaves out:** Don Juan's paper went "with no address and no seal string" (*sin sobrescrito ni nema*); the copy has only "with no address".
+- The copy goes on to f. 75v, which we have not downloaded; the last two cipher lines ("kept me from being bound by oath") are not checked.
+
+### Paper 6. Letter of the "Duke of Sogor[be]" to the cardinal (f. 660r)
+
+It is the only cipher page between ff. 659 and 661. What shows on f. 659r is the ink of f. 660r, set off on f. 659v when the book was closed and seen through the leaf; f. 660v is f. 660r seen through the leaf. We have found no clear copy.
+
+> From the Duke of Sogor[be] to the Cardinal my lord. I [?] cannot answer Your Eminence about the journey to Aragon; it is that as soon as I heard it spoken of [?] to Your Eminence in the way that the silence of that time allowed me, to nobody [?] … that Your Eminence would be one of us who would go … And it is not announced, although there is an order to start preparing what concerns the servants. I am persuaded that until Your Eminence is here it will not be announced, and to that end they press for Your Eminence to come, even if only for three or four days.
+
+- **Read in part**, with no copy to check it against. Half of line 6 and lines 8 to 11 do not make a sure sentence.
+- In this hand the syllables `ga`/`ya`, `ge`/`ye` and `gi`/`yi` (na/la, ne/le, ni/li) look very much alike. We read them by the sense; the transcription marks it.
+- Who the duke is cannot be settled with what we have (NOT VERIFIED).
+
+### The page of image 496 (ff. 492v-493r), again
+
+Cyphersolver had this page read at 86% (Brice Dudout, November 2026) and asked us to transcribe it with our key. Beside the cipher there is clear text in another hand, line by line: the decipherment of the time.
+
+- **90% of the letters of our reading agree with the clear column of f. 493r**; Cyphersolver's reading, measured the same way, gives 77%. On f. 492v, in very pale ink, both stay at about 68%.
+- **It is not a blind test:** the clear column showed in the same crops we used to copy the cipher.
+- It reads, for example: "from there the orders are not sent to Your Excellency, where Melgar will be, and the clear one is Medellín, and I confess that the less they answer… I fear Medina… the meetings of Oropesa… Valenzuela must be very entrenched still".
 
 ## What the cipher says and the copy does not
 

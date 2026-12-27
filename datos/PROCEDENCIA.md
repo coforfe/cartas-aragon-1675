@@ -37,3 +37,33 @@ Extraídas sin cambios en `derivados/imgN.jpeg`.
 ### Páginas consultadas en el visor, sin descargar
 
 Imagen 35 (f. 32v), 50 (f. 48r), 51 (f. 49r) y 56 (ff. 53v-54r). De las tres primeras se transcribió la copia en claro (`resultados/copia_en_claro_papel*.txt`).
+
+## Segunda descarga (2026-12-27)
+
+Con permiso de la persona usuaria («Sí, las 20»; de esa lista se han bajado solo estas nueve, hasta la 665), con el botón «Descargar» del visor, «PDF de esta página», de una en una.
+
+| Archivo | Bytes | SHA-256 |
+|:---|:---:|:---|
+| `raw/bne_mss2043_img74.pdf` | 216.012 | `168d1d255b28f6737e12c27dffb905195b7cbf39bc6bc0740c555418b1e3d0dd` |
+| `raw/bne_mss2043_img75.pdf` | 235.452 | `6970b53fe7cde837c26748abefe1682c1f233a8d17752ee90fb692767fb26b7a` |
+| `raw/bne_mss2043_img76.pdf` | 209.304 | `393dc7090c151d73c291dc4bbf49f53f439c00fc5e43fea94d9558ceb0432cdc` |
+| `raw/bne_mss2043_img77.pdf` | 251.231 | `5e862dc3c15a0582b94b9444aaf808454bdf5612c65eb2026be041f4f2a1fb1f` |
+| `raw/bne_mss2043_img496.pdf` | 222.244 | `7180d412950983686ac9931fb91388c8fde204e5f3fb6cb3db87c1f6688a4316` |
+| `raw/bne_mss2043_img662.pdf` | 155.512 | `022243073b8d6de326cae937078d82c478bbbd29aab53bc42b1da401e8d3505c` |
+| `raw/bne_mss2043_img663.pdf` | 185.765 | `ea6a272c2e93aa1f0f3610c20700b45cacb316682b403d1d8a2930bd817afd54` |
+| `raw/bne_mss2043_img664.pdf` | 156.281 | `e1dd064edee7705f8ef6c875df4783d0f056ea5434c0617cc8062534c84a0a90` |
+| `raw/bne_mss2043_img665.pdf` | 222.967 | `4c13e4ed90e0da4df032f5e2a68c0afda7bd29f44ce1cb30e75f5c5359bc9559` |
+
+| Imagen | Folios (izq. / dcha.) | Contenido | Dimensiones (px) | SHA-256 |
+|:---:|:---:|:---|:---:|:---|
+| 74 | 71v / 72r | En claro / cifra (f. 72r) | 2329 × 1765 | `13a592405add295e6ece5c85c2cecf02626bdf25af5d443b027354df8b21a9b5` |
+| 75 | 72v / 73r | Cifra en las dos páginas | 2329 × 1765 | `7a939722f2df34ec1d483221ee09a3d2502a4f3b78a0d069288194f8b267c3f9` |
+| 76 | 73v / 74r | Cifra / copia en claro con columnas de signos al margen | 2337 × 1765 | `06e98ffa2de744429c44d571f4a1111f8488ae85b2fc045cd7b706e63347aae8` |
+| 77 | 74v / 75r | Final de la cifra / «Copia de carta…» en claro | 2337 × 1765 | `a9d1f304c42f82da46bb8451389c0446380f9e2e91ac663236fbbce41115f046` |
+| 496 | 492v / 493r | Cifra con notas en claro al margen (la que pidió revisar Cyphersolver) | 2232 × 1757 | `1ebdd57cc17cf6cdb646b340bc2ad30aaeed0398b2d715479ffbfc07a13e2398` |
+| 662 | 658v / 659r | En blanco / cifra | 2329 × 1769 | `93022049296a2b31a2b87881e48f4abd8e0058ed365f653322d34e253f0651fd` |
+| 663 | 659v / 660r | Cifra / cifra | 2329 × 1769 | `7bd5924825f313e674109c4e6c1a2f9bf6ec724c2359deaad61a865e7db6b7fe` |
+| 664 | 660v / 661r | Cifra / en blanco o muy tenue | 2329 × 1769 | `2985bf387e3c8a9497902bec6331a3b9637face6256cc1962fd000c18666d6d4` |
+| 665 | 661v / 662r | Vacía / carta en claro | 2353 × 1777 | `3b60b03e90bf834ca69773ac7830264d4900df1cbccacef409e8f17b7b3fe16a` |
+
+**Comprobado:** ninguna repetida (el programa compara cada una con las ya guardadas); folios de los rectos leídos en la foto: 72, 73, 74, 75, 493, 659, 660, 661, 662. **Inferido:** los vueltos, por los rectos. El inventario decía «658, 660»: corresponde a los ff. 659-661 de la foliación estampada.

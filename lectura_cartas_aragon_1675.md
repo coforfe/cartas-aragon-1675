@@ -1,6 +1,6 @@
 # Cuatro papeles en cifra del cardenal de Aragón y el conde de Medellín, hacia 1675: lectura
 
-Biblioteca Nacional de España, Mss/2043, ff. 28r-28v, 30r-31v, 50r-51v y 52r-52v. Lectura del 2026-12-26. Falta que la revise una persona experta. [In English](lectura_cartas_aragon_1675.en.md).
+Biblioteca Nacional de España, Mss/2043, ff. 28r-28v, 30r-31v, 50r-51v y 52r-52v. Lectura del 2026-12-26; papeles 5 y 6, del 2026-12-27. Falta que la revise una persona experta. [In English](lectura_cartas_aragon_1675.en.md).
 
 ## En pocas palabras
 
@@ -59,6 +59,39 @@ Cierto que Osuna deve arto a V. E., pero los tienpos no son para esperimentar, [
 [Es c]osa vergonzosa l[o que] pasa en todo, y que Osuna [deve] de quererse le pague [lo] que ha gastado.
 
 <!-- /texto -->
+
+## Segunda tanda: dos cartas más y una página revisada (27 de diciembre de 2026)
+
+Leídas con la misma clave (tabla v2), sin cambiarla. `[ ]`: lo que la clave no da o da mal y se completa con la copia en claro; `[?]`: no se sabe.
+
+### Papel 5. El conde de Medellín al cardenal (ff. 72r-73v)
+
+Tiene copia en claro de la época en el f. 75r, con el título «Copia de carta del S.r Conde de Medellín al Cardenal mi señor». El f. 74v lleva ese mismo título escrito de lado y en cifra. Copiamos los signos antes de mirar la copia.
+
+> Señor. [J]ustamente se lastima V. Em. del [estado] de las cosas, y gracias a Dios V. Em. se halla resguardado su partido en el tribunal verdadero, como se sirve decirme. Yo no he sabido ni visto la carta que el señor don Juan escribió a Zaragoza, ni la co[p]ia que corre en el mundo, y he oído a muchos la han leído; y preguntando a don Diego de Velasco, dice no ha sabido tal co[s]a ni que se[a] de Su Alteza. Y porque V. Em. vea lo abstraído que me hallo de semejantes cosas, le en[vío l]as copias de los pape[les] que [tu]ve del duque de Medina[celi] y el que le respondí, y con el minuta a don Diego, volviéndole una que me había dado [de] don Juan para el Rey, sin sobrescrito ni nema, y con una [o] solo por cortesía, siendo capaz de seis; y [no] habiéndome podido escusar, por decirme de palabra Su Alteza me lo encargaba a mí, y teniendo el impedimento en el consejo, de donde había al salir pasar a la función, volviéndole la carta y la genérica le escribí el papel que me quedé con copia. Y Ramos me dijo lo que yo avisé a V. Em. Bendito sea Dios por todo, y yo estoy con lindo des[a]hogo, viendo las misericordias que Dios me ha hecho de lo que me ha librado con mi retiro de palacio, que con el Consejo de Estado del duque de Medinaceli les dé Dios luz y acierto. La carta que querían llevase yo era despidiéndose de Italia, y que iba a la Car[tu]ja de Zaragoza a encomendar a Dios al Rey, y que por obedecer a Dios desobedecía a las apariencias de órdenes del Rey. Don Juan ni Velasco no consultan conmigo sus resoluciones; antes, al confesor del Rey le dije una vez no se entregase. Todo Dios me ha hecho [gran bien, quiera se lo sepa re]conocer en los grillos con que me ha apartado de ser obligado con juramento…
+
+- **Con la copia coincide el 93,7 % de las letras** (1.190 de 1.270), en los 63 renglones que la copia cubre. La misma lectura frente a las copias de los papeles 1 a 4 da entre 0,21 y 0,30.
+- **Lo que falla es nuestro, no de la clave:** casi todo son signos parecidos que confundimos al copiar (`12` por `19`, `10` por `to`, `20` por `tu`) y algún signo saltado.
+- **La cifra dice algo que la copia calla:** el papel de don Juan iba «sin sobrescrito ni nema»; la copia pone solo «sin sobreescripto».
+- La copia sigue en el f. 75v, que no hemos descargado; los dos últimos renglones de la cifra («apartado de ser obligado con juramento») quedan sin cotejar.
+
+### Papel 6. Carta del «duque de Sogor[be]» al cardenal (f. 660r)
+
+Es la única página en cifra entre los ff. 659 y 661. Lo que se ve en el f. 659r es la tinta del 660r, calcada en el 659v al cerrar el libro y vista al trasluz; el f. 660v es el 660r al trasluz. No le hemos encontrado copia en claro.
+
+> [De]l señor duque de Sogor[be] al cardenal mi señor. No [?] puedo responder a V. Em. en [lo] que toca a la jornada de Aragón; es que luego que oí hablar en ella [?] a V. Em. en la forma que me permitía el silencio de entonces, a nadie [?] … que V. Em. sería uno de nos que fuesen … Y no está publicada, aunque hay orden de ir previniendo [lo] que toca a criados. Persuádome que hasta que V. Em. esté acá no se publicará, para lo cual se insta en que venga V. Em. siquiera por tres o cuatro días.
+
+- **Leída en parte**, sin copia con la que comprobarla. La mitad del renglón 6 y los renglones 8 a 11 no forman frase segura.
+- En esta mano se parecen mucho las sílabas `ga`/`ya`, `ge`/`ye` y `gi`/`yi` (na/la, ne/le, ni/li). Las hemos leído por el sentido: va marcado en la transcripción.
+- Quién es el duque no se puede asegurar con lo que hay (NO VERIFICADO).
+
+### La página de la imagen 496 (ff. 492v-493r), otra vez
+
+Cyphersolver tenía esta página leída al 86 % (Brice Dudout, noviembre de 2026) y nos pidió transcribirla con nuestra clave. Al lado de la cifra hay texto en claro de otra mano, renglón a renglón: es la lectura de la época.
+
+- **Con la columna en claro del f. 493r coincide el 90 % de las letras** de nuestra lectura; la lectura de Cyphersolver, medida igual, da el 77 %. En el f. 492v, de tinta muy clara, las dos se quedan en torno al 68 %.
+- **No es una prueba ciega:** la columna en claro se veía en los mismos recortes con los que copiamos la cifra.
+- Se lee, por ejemplo: «de ahí no se envían las órdenes al V. E. qual se hallará Melgar, y el claro es Medellín, y yo confieso que cuanto menos corresponden… temo a Medina… las conferencias de Oropesa… Valenzuela se debe de hallar muy encastillado aún».
 
 ## Lo que la cifra dice y la copia no
 

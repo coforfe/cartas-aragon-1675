@@ -46,7 +46,7 @@ def clave(e):
 
 {AST + t(" No sale en los textos leídos: la pone la regla de la fila (inferido).", " Does not occur in the texts we have read: supplied by the rule of the row (inferred).")}
 
-**{t("2. Las letras.", "2. The letters.")}** {t(f"Entre las dos cartas y los cuatro papeles hemos copiado {mil} signos.", f"From the letters and the four papers we have copied {mil} signs.")}
+**{t("2. Las letras.", "2. The letters.")}** {t(f"Entre las dos cartas, los seis papeles y la página 496 hemos copiado {mil} signos.", f"From the letters, the six papers and page 496 we have copied {mil} signs.")}
 
 | {t("Letra", "Letter")} | {t("Cómo es el signo", "What the sign looks like")} | {t("Veces", "Times")} |
 |:---:|:---|:---:|

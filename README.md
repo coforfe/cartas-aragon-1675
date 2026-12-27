@@ -2,13 +2,13 @@
 
 **English** · [Español](README.es.md)
 
-> **Status: the key has been reconstructed and tested, and the four papers can be read in full.** They were not lost texts: the same volume keeps a clear copy of each, made at the time. We read them before seeing it, and it agrees. The work still needs review by an expert. [Here is the reading](lectura_cartas_aragon_1675.en.md).
+> **Status: the key has been reconstructed and tested, and the four papers can be read in full; so can a fifth letter, and a sixth in part.** They were not lost texts: the same volume keeps a clear copy of each, made at the time. We read them before seeing it, and it agrees. The work still needs review by an expert. [Here is the reading](lectura_cartas_aragon_1675.en.md).
 
 **Go to:** [What they say](#what-the-papers-say-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What next](#what-next) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
 
 ## Executive summary
 
-*Last updated: 26 December 2026.*
+*Last updated: 27 December 2026.*
 
 The Biblioteca Nacional de España holds a volume of letters of Pascual de Aragón, cardinal and archbishop of Toledo, from 1675 to 1677 (Mss/2043). Many are in cipher. This study reconstructs the key and uses it to read four papers exchanged between the cardinal and the Count of Medellín.
 
@@ -24,6 +24,7 @@ This is a historical and linguistic study. “Cipher”, “key” and “deciph
 - **The system.** One sign for each letter or each syllable, with the words run together.
 - **The key works on text that was not used to make it.** On a page set aside it got 98.9 % of the letters right (test 1).
 - **The four papers agree with their copies:** between 0.97 and 0.99 out of 1. Against the copy of another paper, never more than 0.27.
+- **A fifth letter (ff. 72r-73v) agrees with its copy in 93.7% of the letters**, read with the key unchanged (27 December).
 - **In some places the cipher corrects the copy.** Where the copy says «los demas no haura dos» (there will not be two), the cipher says «los demás nonbrados» (the others named). [Full list](lectura_cartas_aragon_1675.en.md#what-the-cipher-says-and-the-copy-does-not).
 
 ### What we do not know
@@ -96,46 +97,46 @@ With the doubts, the differences from the copy and who is who: [reading in Engli
 | **l** | `ya` | `ye` | `yi` | `yo` | `yu` |
 | **d** | `ta` | `te` | `ti` | `to` | `tu` |
 | **v, b** | `ca` | `ce` | `ci` | `co` | `cu` |
-| **f** | `da` | `de` | `di` | `do`\* | `du` |
+| **f** | `da` | `de` | `di` | `do` | `du` |
 
 \* Does not occur in the texts we have read: supplied by the rule of the row (inferred).
 
-**2. The letters.** From the letters and the four papers we have copied 3,437 signs.
+**2. The letters.** From the letters, the six papers and page 496 we have copied 5,012 signs.
 
 | Letter | What the sign looks like | Times |
 |:---:|:---|:---:|
-| **a** | the number 16 | 298 |
-| **b, v** | the number 13 | 17 |
-| **c, ç** | the number 20 | 142 |
+| **a** | the number 16 | 452 |
+| **b, v** | the number 13 | 25 |
+| **c, ç** | the number 20 | 217 |
 | **d** | the number 7 | 20 |
-| **e** | the number 19 | 289 |
+| **e** | the number 19 | 405 |
 | **f** | the number 14 | 2 |
-| **g** | the number 12 | 37 |
-| **h; also bu** | cu | 56 |
-| **i** | the number 10 | 102 |
-| **j** | the number 11 | 16 |
-| **l** | an a with a loop | 178 |
+| **g** | the number 12 | 61 |
+| **h; also bu** | cu | 81 |
+| **i** | the number 10 | 144 |
+| **j** | the number 11 | 29 |
+| **l** | an a with a loop | 277 |
 | **m** | the number 9 | 1 |
-| **n** | an a | 224 |
-| **o** | an o crossed by a line | 195 |
-| **p** | the number 6 | 14 |
-| **q** | the number 2 | 11 |
-| **r** | a figure 8 on its side, ∞ | 264 |
+| **n** | an a | 325 |
+| **o** | an o crossed by a line | 292 |
+| **p** | the number 6 | 21 |
+| **q** | the number 2 | 16 |
+| **r** | a figure 8 on its side, ∞ | 373 |
 | **r** | a y with a thick tail | 19 |
-| **s** | a cross | 174 |
-| **t** | a small o | 20 |
-| **u, v** | a low, flat u | 74 |
-| **y** | the number 15 | 92 |
-| **z** | the number 18 | 18 |
+| **s** | a cross | 248 |
+| **t** | a small o | 25 |
+| **u, v** | a low, flat u | 102 |
+| **y** | the number 15 | 128 |
+| **z** | the number 18 | 29 |
 
 **3. The rest.**
 
 | Sign | Stands for | Times |
 |:---:|:---|:---:|
-| `45` | que | 90 |
-| `281` | V. E. (Your Excellency) | 16 |
-| `278` | V. Em. (Your Eminence) | 14 |
-| `910` | end of a sentence, like a full stop | 25 |
+| `45` | que | 126 |
+| `281` | V. E. (Your Excellency) | 17 |
+| `278` | V. Em. (Your Eminence) | 23 |
+| `910` | end of a sentence, like a full stop | 31 |
 | `310`, `316`, `328`, `355`, `391`, `610`, `691`, `810`, `861`, `881`, `890`, `891` | nothing | 23 |
 
 ![Three lines of cipher with the value below each sign](docs/img/linea.jpg)
@@ -149,6 +150,23 @@ With the doubts, the differences from the copy and who is who: [reading in Engli
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections are kept below, as they were written.*
+
+---
+
+### Two more letters and page 496 · 27 December 2026
+
+![Above, three lines of signs; below, the same letter in ordinary Spanish](docs/img/f72_y_copia.jpg)
+
+*Above, the start of the Count of Medellín's cipher letter (f. 72r). Below, its copy of the time (f. 75r): «Justamente se lastima V. Em. del estado de las cosas…» (Your Eminence rightly laments the state of things…). Photos: Biblioteca Nacional de España, Mss/2043, CC BY 4.0; cropped, with labels added.*
+
+**In one sentence:** the same key, unchanged, reads another whole letter and half of a third, and improves the earlier reading of page 496.
+
+- **Paper 5 (ff. 72r-73v), the Count of Medellín to the cardinal.** We copied the signs before seeing its clear copy (f. 75r). **93.7% of the letters agree**; against the copies of other papers, 0.21 to 0.30. It speaks of Don Juan's letter to Zaragoza, of the Duke of Medinaceli's papers and of the count's "retirement from the palace".
+- **The cipher says something the copy leaves out:** Don Juan's paper went "with no address and no seal string"; the copy has only "with no address".
+- **Paper 6 (f. 660r), from the "Duke of Sogor[be]" to the cardinal: read in part.** It has no copy. He is asked to come to Madrid "even if only for three or four days". What looked like cipher on ff. 659r and 660v is the ink of f. 660r seen through the leaf.
+- **Page 496 (ff. 492v-493r).** Against the decipherment of the time written beside it, our reading agrees 90% on f. 493r, and the one Cyphersolver had, 77%. It was not a blind test, because the clear column showed while we copied.
+
+**What cannot be claimed.** Who the duke is, or the text of lines 8 to 11 of f. 660r.
 
 ---
 
@@ -180,6 +198,7 @@ The comparison of the four papers with their copies had no sealed prediction: it
 1. Review of the reading by an expert in palaeography or in the period.
 2. Go through the volume and note which cipher letters have no clear copy: this key could read them.
 3. Look for these papers in studies of don Juan José de Austria and Valenzuela.
+4. Look for a clear copy of f. 660r, and look at f. 75v, where the copy of paper 5 goes on.
 
 ## Limits
 
@@ -198,6 +217,9 @@ The comparison of the four papers with their copies had no sealed prediction: it
 | [`resultados/edicion_v2.txt`](resultados/edicion_v2.txt) | What the key gives, line by line |
 | `resultados/transcripcion_v1_papel1.txt` to `…papel4.txt` | The signs of the four papers |
 | `resultados/copia_en_claro_papel1.txt` to `…papel4.txt` | The copies of the period |
+| `resultados/transcripcion_v1_f72_74.txt`, `…_f660.txt`, `…_img496.txt` | The signs of the second round (papers 5 and 6, image 496) |
+| `resultados/copia_en_claro_f75r.txt`, `resultados/margen_img496.txt` | Their clear texts of the period |
+| `resultados/cotejo_f72_74.json`, `resultados/cotejo_img496.json` | The comparisons |
 | [`resultados/transcripcion_v1_trabajo.txt`](resultados/transcripcion_v1_trabajo.txt) | The page the key comes from, with its margin |
 | [`resultados/prediccion_1.md`](resultados/prediccion_1.md) | What was expected of test 1, written beforehand |
 | [`analisis/tabla_1675.py`](analisis/tabla_1675.py) | The closed key used in the test |
@@ -213,9 +235,11 @@ python3 -I analisis/verificar_resultados.py . comprobar
 python3 -I analisis/prueba_reserva.py .
 python3 -I analisis/edicion.py .
 python3 -I analisis/generar_textos.py .
+python3 -I analisis/cotejar_f72_74.py .
+python3 -I analisis/cotejar_img496.py .
 ```
 
-The first command compares hashes; the second repeats test 1; the third reads the four papers and compares them with their copies; the fourth checks the reading against the key, letter by letter. The transcription was made by a model looking at the images, so no script can repeat it.
+The first command compares hashes; the second repeats test 1; the third reads the four papers and compares them with their copies; the fourth checks the reading against the key, letter by letter. The last two compare the second round with its clear texts; the last one takes, as an optional second argument, Cyphersolver's reading (the letter lines of its `targets/aragon1676/decryption.txt`). The transcription was made by a model looking at the images, so no script can repeat it.
 
 ## Credits
 
