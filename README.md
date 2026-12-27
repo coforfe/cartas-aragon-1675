@@ -6,7 +6,7 @@
 
 > **Status: the key has been reconstructed and tested, and the four papers can be read in full; so can a fifth letter, and a sixth in part.** They were not lost texts: the same volume keeps a clear copy of each, made at the time. We read them before seeing it, and it agrees. The work still needs review by an expert. [Here is the reading](lectura_cartas_aragon_1675.en.md).
 
-**Go to:** [What they say](#what-the-papers-say-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What next](#what-next) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
+**Go to:** [Context and people](#historical-context-and-people) · [What they say](#what-the-papers-say-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What next](#what-next) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
 
 ## Executive summary
 
@@ -40,6 +40,52 @@ This is a historical and linguistic study. “Cipher”, “key” and “deciph
 Brice Dudout studied this cipher before us. In November 2026 they published on Cyphersolver a partial key and a reading in part of another page of the volume ([their notes](https://github.com/dbourdeau/cyphersolver/tree/main/targets/aragon1676)). Before making our key we had seen some 45 loose values in those notes. Ours was drawn from a different letter, sign by sign, and we did not open theirs until ours was closed; but it is not fully independent. We have found no published modern reading of these four papers, though we have not exhausted the search.
 
 It is a sister project of the London letters of [1687](https://github.com/coforfe/carta-londres-1687) and [1624](https://github.com/coforfe/carta-londres-1624), the 1575 letters from [Paris](https://github.com/coforfe/carta-paris-1575) and the [Duke of Gandía](https://github.com/coforfe/carta-gandia-1575), the one from [Rome of 1573](https://github.com/coforfe/carta-roma-1573), the [letters of Charles V of 1530](https://github.com/coforfe/cartas-carlosv-1530) and the one from [Laxenburg of 1632](https://github.com/coforfe/carta-laxenburg-1632).
+
+<!-- contexto -->
+## Historical context and people
+
+**Why it was written.** Charles II turned fourteen on 6 November 1675, which ended the regency of his mother, Mariana of Austria. Many nobles wanted to remove the queen's favourite, Fernando de Valenzuela, and bring in Don Juan José of Austria, the king's half-brother. Don Juan came to the palace that very day and had to leave.
+
+**What was worrying them.** The king's will: “everything hangs on his constancy”. They had to win over his tutor and his confessor, and to move without anyone finding out. In the later papers Valenzuela is triumphant, the bishops are being asked for money, and the cardinal confesses that it is all “a shameful thing”.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Pascual_de_Arag%C3%B3n_y_C%C3%B3rdoba.jpg"><img src="docs/img/retratos/1675_pascual_de_aragon.jpg" width="110" alt="Portrait of Pascual de Aragón"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Pascual_de_Arag%C3%B3n">Pascual de Aragón</a></b><br>writer and recipient</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Portrait of Charles II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_II_of_Spain">Charles II</a></b><br>the fourteen-year-old king; here, older</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Juanjosedeaustria.jpg"><img src="docs/img/retratos/1675_juan_jose_de_austria.jpg" width="110" alt="Portrait of Juan José of Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/John_Joseph_of_Austria">Juan José of Austria</a></b><br>the king's half-brother</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fernando_de_Valenzuela_Claudio_Coello.jpg"><img src="docs/img/retratos/1675_valenzuela.jpg" width="110" alt="Portrait of Fernando de Valenzuela"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Fernando_de_Valenzuela,_1st_Marquis_of_Villasierra">Fernando de Valenzuela</a></b><br>the queen's favourite</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Francisco_Ramos_del_Manzano-Matriti_1680.jpg"><img src="docs/img/retratos/1675_ramos_del_manzano.jpg" width="110" alt="Portrait of Ramos del Manzano"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Francisco_Ramos_del_Manzano">Ramos del Manzano</a></b><br>the king's tutor</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Claudio_Coello_-_Juan_Francisco_de_la_Cerda,_VIII_Duke_of_Medinaceli_-_Google_Art_Project.jpg"><img src="docs/img/retratos/1675_medinaceli.jpg" width="110" alt="Portrait of The Duke of Medinaceli"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Juan_Francisco_de_la_Cerda,_8th_Duke_of_Medinaceli">The Duke of Medinaceli</a></b><br>mentioned</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Arolsen_Klebeband_02_385_-_Gaspar_T%C3%A9llez-Gir%C3%B3n_y_Sandoval.jpg"><img src="docs/img/retratos/1675_osuna.jpg" width="110" alt="Portrait of The Duke of Osuna"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Gaspar_T%C3%A9llez-Gir%C3%B3n,_5th_Duke_of_Osuna">The Duke of Osuna</a></b><br>mentioned</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:FranciscoFernandezdelaCueva.jpg"><img src="docs/img/retratos/1675_alburquerque.jpg" width="110" alt="Portrait of The Duke of Alburquerque"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Francisco_Fern%C3%A1ndez_de_la_Cueva,_8th_Duke_of_Alburquerque">The Duke of Alburquerque</a></b><br>mentioned</sub></td>
+</tr>
+</table>
+
+- *Writers and recipients:* **[Pascual de Aragón](https://en.wikipedia.org/wiki/Pascual_de_Arag%C3%B3n)**, cardinal and Archbishop of Toledo, and the **[Count of Medellín](https://es.wikipedia.org/wiki/Pedro_Portocarrero_y_Arag%C3%B3n)** (in Spanish), who attends the king in the palace.
+- *Mentioned:* **[Charles II](https://en.wikipedia.org/wiki/Charles_II_of_Spain)**; **[Don Juan José of Austria](https://en.wikipedia.org/wiki/John_Joseph_of_Austria)**, not the Don John of Austria of Lepanto; **[Fernando de Valenzuela](https://en.wikipedia.org/wiki/Fernando_de_Valenzuela,_1st_Marquis_of_Villasierra)**; the king's tutor, **[Francisco Ramos del Manzano](https://es.wikipedia.org/wiki/Francisco_Ramos_del_Manzano)** (in Spanish); the confessor; “don **[Pedro Fernández](https://es.wikipedia.org/wiki/Pedro_Fern%C3%A1ndez_del_Campo_y_Angulo)** (in Spanish)”, perhaps the secretary Fernández del Campo; and the dukes of **[Medinaceli](https://en.wikipedia.org/wiki/Juan_Francisco_de_la_Cerda,_8th_Duke_of_Medinaceli)**, **[Osuna](https://en.wikipedia.org/wiki/Gaspar_T%C3%A9llez-Gir%C3%B3n,_5th_Duke_of_Osuna)** and **[Alburquerque](https://en.wikipedia.org/wiki/Francisco_Fern%C3%A1ndez_de_la_Cueva,_8th_Duke_of_Alburquerque)**.
+
+*Each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
+
+<details><summary><b>Portraits: artists, dates and licences</b></summary>
+
+The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced. Not all of them are from the time of the letter. Artist, date and identification are those given by Commons.
+
+- **Pascual de Aragón:** anonymous, 18th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pascual_de_Arag%C3%B3n_y_C%C3%B3rdoba.jpg)
+- **Charles II:** Juan Carreño de Miranda, 17th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg)
+- **Juan José of Austria:** Juan Carreño de Miranda, about 1678. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Juanjosedeaustria.jpg)
+- **Fernando de Valenzuela:** Claudio Coello, about 1660. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fernando_de_Valenzuela_Claudio_Coello.jpg)
+- **Ramos del Manzano:** anonymous engraving, 1680; Biblioteca Nacional de España. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Francisco_Ramos_del_Manzano-Matriti_1680.jpg)
+- **The Duke of Medinaceli:** Claudio Coello, about 1670. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Claudio_Coello_-_Juan_Francisco_de_la_Cerda,_VIII_Duke_of_Medinaceli_-_Google_Art_Project.jpg)
+- **The Duke of Osuna:** engraving by Johann Jakob Schollenberger, 1674. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arolsen_Klebeband_02_385_-_Gaspar_T%C3%A9llez-Gir%C3%B3n_y_Sandoval.jpg)
+- **The Duke of Alburquerque:** anonymous, about 1653-1660. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FranciscoFernandezdelaCueva.jpg)
+
+</details>
+
+<!-- /contexto -->
 
 ## What the papers say, in Spanish and English
 
@@ -255,3 +301,4 @@ The analyses were written and run with the help of Claude (Anthropic) as a progr
 - **Code** (`analisis/`): [MIT](LICENSE).
 - **Reports, texts, figures and results:** [CC BY 4.0](LICENSE-CC-BY-4.0.md).
 - **Photographs:** Biblioteca Nacional de España, CC BY 4.0.
+- **Portraits:** Wikimedia Commons, each under the licence given in [its section](#historical-context-and-people).

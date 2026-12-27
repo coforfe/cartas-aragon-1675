@@ -6,7 +6,7 @@
 
 > **Estado: la clave está reconstruida y comprobada, y los cuatro papeles se leen enteros; una quinta carta también, y una sexta en parte.** No eran textos perdidos: el mismo tomo guarda una copia en claro de cada uno, hecha en la época. Los leímos antes de verla, y coincide. Falta que lo revise una persona experta. [Aquí está la lectura](lectura_cartas_aragon_1675.md).
 
-**Ir a:** [Qué dicen](#qué-dicen-los-papeles-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
+**Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dicen](#qué-dicen-los-papeles-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
 ## Resumen ejecutivo
 
@@ -40,6 +40,52 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 Brice Dudout estudió antes esta cifra. En noviembre de 2026 publicó en Cyphersolver una clave parcial y la lectura en parte de otra página del tomo ([sus notas](https://github.com/dbourdeau/cyphersolver/tree/main/targets/aragon1676)). Antes de hacer nuestra clave habíamos visto en esas notas unos 45 valores sueltos. La nuestra se sacó de otra carta, signo a signo, y no abrimos la suya hasta tenerla cerrada; pero no es del todo independiente. No hemos encontrado ninguna lectura moderna publicada de estos cuatro papeles, sin agotar la búsqueda.
 
 Es un proyecto hermano de las cartas de Londres de [1687](https://github.com/coforfe/carta-londres-1687) y [1624](https://github.com/coforfe/carta-londres-1624), de las de 1575 de [París](https://github.com/coforfe/carta-paris-1575) y del [duque de Gandía](https://github.com/coforfe/carta-gandia-1575), de la de [Roma de 1573](https://github.com/coforfe/carta-roma-1573), de las [cartas de Carlos V de 1530](https://github.com/coforfe/cartas-carlosv-1530) y de la de [Laxenburg de 1632](https://github.com/coforfe/carta-laxenburg-1632).
+
+<!-- contexto -->
+## Contexto histórico y personajes
+
+**Por qué se escribió.** Carlos II cumplía catorce años el 6 de noviembre de 1675, y con eso acababa la regencia de su madre, Mariana de Austria. Muchos nobles querían apartar al favorito de la reina, Fernando de Valenzuela, y traer a don Juan José de Austria, hermanastro del rey. Don Juan llegó a palacio ese mismo día y tuvo que marcharse.
+
+**Qué preocupaba.** La voluntad del rey: «de su constancia pende el todo». Había que ganarse a su maestro y a su confesor, y moverse sin que nadie se enterase. En los papeles posteriores ya triunfa Valenzuela, a los obispos les piden dinero y el cardenal confiesa que todo es «cosa vergonzosa».
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Pascual_de_Arag%C3%B3n_y_C%C3%B3rdoba.jpg"><img src="docs/img/retratos/1675_pascual_de_aragon.jpg" width="110" alt="Retrato de Pascual de Aragón"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Pascual_de_Arag%C3%B3n">Pascual de Aragón</a></b><br>escribe y recibe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Retrato de Carlos II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a">Carlos II</a></b><br>el rey de catorce años; aquí, mayor</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Juanjosedeaustria.jpg"><img src="docs/img/retratos/1675_juan_jose_de_austria.jpg" width="110" alt="Retrato de Juan José de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_de_Austria">Juan José de Austria</a></b><br>hermanastro del rey</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fernando_de_Valenzuela_Claudio_Coello.jpg"><img src="docs/img/retratos/1675_valenzuela.jpg" width="110" alt="Retrato de Fernando de Valenzuela"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Fernando_de_Valenzuela">Fernando de Valenzuela</a></b><br>favorito de la reina</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Francisco_Ramos_del_Manzano-Matriti_1680.jpg"><img src="docs/img/retratos/1675_ramos_del_manzano.jpg" width="110" alt="Retrato de Ramos del Manzano"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Francisco_Ramos_del_Manzano">Ramos del Manzano</a></b><br>maestro del rey</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Claudio_Coello_-_Juan_Francisco_de_la_Cerda,_VIII_Duke_of_Medinaceli_-_Google_Art_Project.jpg"><img src="docs/img/retratos/1675_medinaceli.jpg" width="110" alt="Retrato de El duque de Medinaceli"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Juan_Francisco_de_la_Cerda">El duque de Medinaceli</a></b><br>mencionado</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Arolsen_Klebeband_02_385_-_Gaspar_T%C3%A9llez-Gir%C3%B3n_y_Sandoval.jpg"><img src="docs/img/retratos/1675_osuna.jpg" width="110" alt="Retrato de El duque de Osuna"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Gaspar_T%C3%A9llez-Gir%C3%B3n_y_Sandoval">El duque de Osuna</a></b><br>mencionado</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:FranciscoFernandezdelaCueva.jpg"><img src="docs/img/retratos/1675_alburquerque.jpg" width="110" alt="Retrato de El duque de Alburquerque"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Francisco_Fern%C3%A1ndez_de_la_Cueva_y_Enr%C3%ADquez_de_Cabrera">El duque de Alburquerque</a></b><br>mencionado</sub></td>
+</tr>
+</table>
+
+- *Escriben y reciben:* **[Pascual de Aragón](https://es.wikipedia.org/wiki/Pascual_de_Arag%C3%B3n)**, cardenal y arzobispo de Toledo, y el **[conde de Medellín](https://es.wikipedia.org/wiki/Pedro_Portocarrero_y_Arag%C3%B3n)**, que atiende al rey en palacio.
+- *Se menciona a:* **[Carlos II](https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a)**; **[don Juan José de Austria](https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_de_Austria)**, distinto del don Juan de Austria de Lepanto; **[Fernando de Valenzuela](https://es.wikipedia.org/wiki/Fernando_de_Valenzuela)**; el maestro del rey, **[Francisco Ramos del Manzano](https://es.wikipedia.org/wiki/Francisco_Ramos_del_Manzano)**; el confesor; «don **[Pedro Fernández](https://es.wikipedia.org/wiki/Pedro_Fern%C3%A1ndez_del_Campo_y_Angulo)**», quizá el secretario Fernández del Campo; y los duques de **[Medinaceli](https://es.wikipedia.org/wiki/Juan_Francisco_de_la_Cerda)**, **[Osuna](https://es.wikipedia.org/wiki/Gaspar_T%C3%A9llez-Gir%C3%B3n_y_Sandoval)** y **[Alburquerque](https://es.wikipedia.org/wiki/Francisco_Fern%C3%A1ndez_de_la_Cueva_y_Enr%C3%ADquez_de_Cabrera)**.
+
+*Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
+
+<details><summary><b>Retratos: autores, fechas y licencias</b></summary>
+
+Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. No todos son de la época de la carta. Autor, fecha e identificación son los que da Commons.
+
+- **Pascual de Aragón:** anónimo, siglo XVIII. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pascual_de_Arag%C3%B3n_y_C%C3%B3rdoba.jpg)
+- **Carlos II:** Juan Carreño de Miranda, siglo XVII. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg)
+- **Juan José de Austria:** Juan Carreño de Miranda, hacia 1678. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Juanjosedeaustria.jpg)
+- **Fernando de Valenzuela:** Claudio Coello, hacia 1660. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fernando_de_Valenzuela_Claudio_Coello.jpg)
+- **Ramos del Manzano:** grabado anónimo, 1680; Biblioteca Nacional de España. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Francisco_Ramos_del_Manzano-Matriti_1680.jpg)
+- **El duque de Medinaceli:** Claudio Coello, hacia 1670. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Claudio_Coello_-_Juan_Francisco_de_la_Cerda,_VIII_Duke_of_Medinaceli_-_Google_Art_Project.jpg)
+- **El duque de Osuna:** grabado de Johann Jakob Schollenberger, 1674. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arolsen_Klebeband_02_385_-_Gaspar_T%C3%A9llez-Gir%C3%B3n_y_Sandoval.jpg)
+- **El duque de Alburquerque:** anónimo, hacia 1653-1660. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FranciscoFernandezdelaCueva.jpg)
+
+</details>
+
+<!-- /contexto -->
 
 ## Qué dicen los papeles, en español y en inglés
 
@@ -255,3 +301,4 @@ Los análisis se escribieron y ejecutaron con ayuda de Claude (Anthropic) como a
 - **Código** (`analisis/`): [MIT](LICENSE).
 - **Informes, textos, figuras y resultados:** [CC BY 4.0](LICENSE-CC-BY-4.0.md).
 - **Fotografías:** Biblioteca Nacional de España, CC BY 4.0.
+- **Retratos:** Wikimedia Commons, cada uno con la licencia que se indica en [su apartado](#contexto-histórico-y-personajes).
