@@ -12,6 +12,7 @@ Hemos recorrido el tomo entero. Casi todas sus cartas en cifra llevan la soluci�
 ## Qué está comprobado y qué no
 
 - **Comprobado.** La clave se cerró antes, con otras hojas del tomo, y aquí no se ha cambiado ningún valor. Lo que da se parece al castellano: en una medida hecha con el *Quijote*, estas cartas sacan −2,16 y el propio *Quijote* −2,08. La mejor de 1.000 claves barajadas se queda en −3,44 (`analisis/control_trece_cartas.py`).
+- **Comprobado, palabra por palabra.** De 1.547 palabras, 1.351 (87,3 %) salen enteras de los signos, sin suplir ni corregir nada. A la mayoría de las demás las corta el pliegue; 53 llevan algún signo dudoso. Se ven en la [lectura estricta](analisis/lectura_estricta_trece.md), con la ortografía de la cifra.
 - **Inferido.** Lo que va entre corchetes [ ] lo tapa el pliegue del tomo y se completa por el sentido. «(?)» marca una lectura insegura; «[…]», lo que no hemos podido completar.
 - **Inferido.** Los números 291, 296, 361, 396, 616, 621 y quizá 916 (de forma dudosa) no valen nada, como otros de tres cifras ya conocidos.
 - **NO VERIFICADO.** Copió los signos un solo lector que ya conocía la clave. En esta mano se parecen mucho `ga` y `ya` (na, la), `ge` y `ye` (ne, le) y `go` y `yo` (no, lo); donde la forma no bastaba, decidió el sentido. No hay copia de la época con que compararla.
@@ -79,7 +80,7 @@ La ortografía, la puntuación y los acentos son modernos. Debajo de cada carta,
 
 **El temor a que vuelva Valenzuela; el Consejo de Guerra.**
 
-*Confieso a V.E.* he tenido pesadumbre de que V.E. pudiese entender de que yo juzgaba al de Medinaceli movía a V.E. a nada que no fuese saliendo de él; pues quien conoce a V.E., ¿cómo será (?) en los tiempos presentes [per]suadirse a otra cosa? Que […] conozco a mí, y lo que V.E. sie[nte] disimularme por la honra [que me] hace; y así, hallo cuá[n] poco a propósito soy [par]a nada. Y V.E. tocará cuán [po]co se ha mudado todo en lo [sus]tancial, y en el estado [de e]se manejo hallará V.E. cu[án]to puede temerse vuelva Va[len]zuela, y las máximas del s[…] raras. La artiller[ía], en reconocido tengo […]stará a su celo de V.E., y se[…] no que se malbarata de arma[s (?) …]. En los ejércitos y en todas partes hallará V.E. gran lástima; pero en mano de V.E. serán harto menos. Y es muy de V.E. pasar por el trabajo de ir al Consejo de Guerra, pues quitará V.E. con eso los cuentos que suele haber.
+*Confieso a V.E.* he tenido pesadumbre de que V.E. pudiese entender de que yo juzgaba al de Medinaceli movía a V.E. a nada que no fuese saliendo de él; pues quien conoce a V.E., ¿cómo será (?) en los tiempos presentes [per]suadirse a otra cosa? Que […] conozco a mí, y lo que V.E. sie[nte] disimularme por la honra [que me] hace; y así, hallo cuá[n] poco a propósito soy [par]a nada. Y V.E. tocará cuán [po]co se ha mudado todo en lo [sus]tancial, y en el estado [de e]se manejo hallará V.E. cu[án]to puede temerse vuelva Va[len]zuela, y las máximas del s[…] raras. La artiller[ía, bi]en reconocido tengo […]stará a su celo de V.E., y se[…] no que se malbarata de arma[s (?) …]. En los ejércitos y en todas partes hallará V.E. gran lástima; pero en mano de V.E. serán harto menos. Y es muy de V.E. pasar por el trabajo de ir al Consejo de Guerra, pues quitará V.E. con eso los cuentos que suele haber.
 
 <details><summary>Lo que da la clave, renglón a renglón</summary>
 
@@ -194,7 +195,7 @@ La ortografía, la puntuación y los acentos son modernos. Debajo de cada carta,
 
 **Medinaceli, Valenzuela y un papel de D. Juan. La más insegura de las trece.**
 
-La de Lerma se fue, con lo que pone en desengaño cada día; y a V.E. repare (?) cómo son los consejos y lo que se pagaba de ellos (?), con (?) que ha permitido Dios lo que V.E. me dice [de] Medinaceli. Con tanto como recae en él, no le ves (?) que para traer una vida con menos zozobra de la que con él pasa. Lo de [Va]lenzuela es cosa […]cuna (?), escandalizando [al] mundo, y harto bien (?) […]o es, y no sé qué […] puede [se]r el que su mujer (?) gobierna […]. Hame hecho [nove]dad lo que V.E. me dice de la boda […]huega (?) de D. Luis Ponc[e. *En claro: elogia los papeles que ha recibido.*] […]nas cartas de Monterr[e]y (?) y le hiciesen fue[rz]a (?), y el papel del señor D. [Ju]an, con sobrescri[to] mí[o] (?), han venido esta estafe[ta …]; y no juzgara yo el tiempo era para esto, cuando el mundo sabe lo que ha pasado, que no podía nada mejorar de la expectación con que quedó el señor D. Juan.
+La de Lerma se fue, con lo que pone en desengaño cada día; y V.E. repare cómo son los consejos y lo que se pagaba de ellos (?), con (?) que ha permitido Dios lo que V.E. me dice [de] Medinaceli. Con tanto como recae en él, no le ves (?) que para traer una vida con menos zozobra de la que con él pasa. Lo de [Va]lenzuela es cosa […]cuna (?), escandalizando [al] mundo, y harto bien impr[opi]o es, y no sé qué […] puede [se]r el que su mujer (?) gobierna […]. Hame hecho [nove]dad lo que V.E. me dice de la boda […]huega (?) de D. Luis Ponc[e. *En claro: elogia los papeles que ha recibido.*] […]nas cartas de Monterr[e]y (?) y le hiciesen fue[rz]a (?), y el papel del señor D. [Ju]an, con sobrescri[to] mí[o] (?), han venido esta estafe[ta …]; y no juzgara yo el tiempo era para esto, cuando el mundo sabe lo que ha pasado, que no podía nada mejorar de la expectación con que quedó el señor D. Juan.
 
 <details><summary>Lo que da la clave, renglón a renglón</summary>
 
@@ -236,7 +237,7 @@ La de Lerma se fue, con lo que pone en desengaño cada día; y a V.E. repare (?)
 
 **La artillería, Italia y el desengaño.**
 
-Bien creo el celo de V.E. […] trabajará en la artill[e]ría. Ojalá ayuden a […] para que logre el dar fo[rm]a a lo que siempre he con[side]rado no la tenía. Y las nuevas [de] Italia, poco consuelo […]; si no nos ayudamos, cu[án]tos habrá que a […] que le deseen (?). No viva es[per]ando el logro de su ambición, y no el desengaño; y en [es]te tiempo, señor, no se mide […] razón; siempre se pue[de] temer de no caer en peor.
+Bien creo el celo de V.E. […] trabajará en la artill[e]ría. Ojalá ayuden a […] para que logre el dar fo[rm]a a lo que siempre he con[side]rado no la tenía. Y las nuevas [de] Italia, poco consuelo […]; si no nos ayudamos, cu[án]tos habrá que a […] que le deseen (?). No viva es[per]ando el logro de su ambición, y no el desengaño; y en [es]te tiempo, señor, que no se mide […] razón, siempre se pue[de] temer de no caer en peor.
 
 <details><summary>Lo que da la clave, renglón a renglón</summary>
 

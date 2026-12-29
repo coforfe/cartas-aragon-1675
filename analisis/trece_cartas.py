@@ -56,6 +56,7 @@ Hemos recorrido el tomo entero. Casi todas sus cartas en cifra llevan la soluci�
 ## Qué está comprobado y qué no
 
 - **Comprobado.** La clave se cerró antes, con otras hojas del tomo, y aquí no se ha cambiado ningún valor. Lo que da se parece al castellano: en una medida hecha con el *Quijote*, estas cartas sacan −2,16 y el propio *Quijote* −2,08. La mejor de 1.000 claves barajadas se queda en −3,44 (`analisis/control_trece_cartas.py`).
+- **Comprobado, palabra por palabra.** De 1.547 palabras, 1.351 (87,3 %) salen enteras de los signos, sin suplir ni corregir nada. A la mayoría de las demás las corta el pliegue; 53 llevan algún signo dudoso. Se ven en la [lectura estricta](analisis/lectura_estricta_trece.md), con la ortografía de la cifra.
 - **Inferido.** Lo que va entre corchetes [ ] lo tapa el pliegue del tomo y se completa por el sentido. «(?)» marca una lectura insegura; «[…]», lo que no hemos podido completar.
 - **Inferido.** Los números 291, 296, 361, 396, 616, 621 y quizá 916 (de forma dudosa) no valen nada, como otros de tres cifras ya conocidos.
 - **NO VERIFICADO.** Copió los signos un solo lector que ya conocía la clave. En esta mano se parecen mucho `ga` y `ya` (na, la), `ge` y `ye` (ne, le) y `go` y `yo` (no, lo); donde la forma no bastaba, decidió el sentido. No hay copia de la época con que compararla.
@@ -79,6 +80,7 @@ We have gone through the whole volume. Almost all its cipher letters carry a sol
 ## What is checked and what is not
 
 - **Checked.** The key was closed earlier, with other leaves of the volume, and no value has been changed here. What it gives looks like Spanish: on a measure made with *Don Quixote*, these letters score −2.16 and *Don Quixote* itself −2.08. The best of 1,000 shuffled keys stays at −3.44 (`analisis/control_trece_cartas.py`).
+- **Checked, word by word.** Of 1,547 words, 1,351 (87.3%) come whole from the signs, with nothing supplied or corrected. The fold cuts most of the others; 53 have a doubtful sign. They can be seen in the [strict reading](analisis/lectura_estricta_trece.md), in the spelling of the cipher.
 - **Inferred.** What stands in square brackets [ ] is hidden by the fold of the volume and completed from the sense. “(?)” marks an uncertain reading; “[…]”, what we could not complete.
 - **Inferred.** The numbers 291, 296, 361, 396, 616, 621 and perhaps 916 (its shape is doubtful) mean nothing, like other three-figure numbers already known.
 - **NOT VERIFIED.** The signs were copied by a single reader who already knew the key. In this hand `ga` and `ya` (na, la), `ge` and `ye` (ne, le), and `go` and `yo` (no, lo) look very much alike; where the shape was not enough, the sense decided. There is no copy of the period to compare it with.
