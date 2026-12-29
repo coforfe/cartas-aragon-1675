@@ -1,6 +1,6 @@
 # Cuatro papeles en cifra del cardenal de Aragón y el conde de Medellín, hacia 1675: lectura
 
-Biblioteca Nacional de España, Mss/2043, ff. 28r-28v, 30r-31v, 50r-51v y 52r-52v. Lectura del 2026-12-26; papeles 5 y 6, del 2026-12-27. Falta que la revise una persona experta. [In English](lectura_cartas_aragon_1675.en.md).
+Biblioteca Nacional de España, Mss/2043, ff. 28r-28v, 30r-31v, 50r-51v y 52r-52v. Lectura del 2026-12-26; papeles 5 y 6, del 2026-12-27. Las trece cartas sin copia en claro van en [otra lectura](lectura_trece_cartas_1675_1677.md). Falta que la revise una persona experta. [In English](lectura_cartas_aragon_1675.en.md).
 
 ## En pocas palabras
 
@@ -76,6 +76,8 @@ Tiene copia en claro de la época en el f. 75r, con el título «Copia de carta 
 - La copia sigue en el f. 75v, que no hemos descargado; los dos últimos renglones de la cifra («apartado de ser obligado con juramento») quedan sin cotejar.
 
 ### Papel 6. Carta del «duque de Sogor[be]» al cardenal (f. 660r)
+
+**Actualización del 29 de diciembre de 2026: ya se lee entera.** Copiamos la página otra vez, y [la lectura completa](lectura_trece_cartas_1675_1677.md) sustituye a esta. Lo que sigue se conserva como se escribió.
 
 Es la única página en cifra entre los ff. 659 y 661. Lo que se ve en el f. 659r es la tinta del 660r, calcada en el 659v al cerrar el libro y vista al trasluz; el f. 660v es el 660r al trasluz. No le hemos encontrado copia en claro.
 

@@ -4,15 +4,15 @@
 
 **Parte de la serie [Cartas en clave, 1523-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1675).
 
-> **Estado: la clave está reconstruida y comprobada, y los cuatro papeles se leen enteros; una quinta carta también, y una sexta en parte.** No eran textos perdidos: el mismo tomo guarda una copia en claro de cada uno, hecha en la época. Los leímos antes de verla, y coincide. Falta que lo revise una persona experta. [Aquí está la lectura](lectura_cartas_aragon_1675.md).
+> **Estado: la clave está reconstruida y comprobada, y se leen los cuatro papeles del principio, otra carta y trece más que no tienen copia en claro.** Los primeros no eran textos perdidos: el mismo tomo guarda una copia en claro de cada uno, hecha en la época. Los leímos antes de verla, y coincide. Falta que lo revise una persona experta. [Aquí está la lectura](lectura_cartas_aragon_1675.md).
 
 **Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dicen](#qué-dicen-los-papeles-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
 ## Resumen ejecutivo
 
-*Última actualización: 27 de diciembre de 2026.*
+*Última actualización: 29 de diciembre de 2026.*
 
-La Biblioteca Nacional de España guarda un tomo de cartas de Pascual de Aragón, cardenal y arzobispo de Toledo, de 1675 a 1677 (Mss/2043). Muchas están en cifra. Este estudio reconstruye la clave y lee con ella cuatro papeles que se cruzaron el cardenal y el conde de Medellín.
+La Biblioteca Nacional de España guarda un tomo de cartas de Pascual de Aragón, cardenal y arzobispo de Toledo, de 1675 a 1677 (Mss/2043). Muchas están en cifra. Este estudio reconstruye la clave y lee con ella cuatro papeles que se cruzaron el cardenal y el conde de Medellín. Después hemos recorrido el tomo entero y leído las **trece cartas en cifra a las que no hemos encontrado copia en claro**.
 
 Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifrar» se refieren solo a estos textos del siglo XVII.
 
@@ -27,17 +27,22 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 - **La clave funciona en texto que no se usó para hacerla.** En una página apartada acertó el 98,9 % de las letras (prueba 1).
 - **Los cuatro papeles coinciden con sus copias:** entre 0,97 y 0,99 sobre 1. Con la copia de otro papel, nunca más de 0,27.
 - **Una quinta carta (ff. 72r-73v) coincide con su copia en el 93,7 % de las letras**, leída con la clave sin cambiarla (27 de diciembre).
+- **Las trece cartas sin copia (diciembre de 1675 a marzo de 1677) también se leen con esa clave.** En ellas el cardenal teme que vuelva Valenzuela, comenta con quién casar al Rey y, ya con don Juan José de Austria en el poder, cuenta cómo tratan a la reina madre y se queja de que lo usan «como correo». [Lectura completa](lectura_trece_cartas_1675_1677.md), en borrador.
 - **La cifra corrige a la copia en algunos sitios.** Donde la copia dice «los demas no haura dos», la cifra dice «los demás nonbrados». [Lista completa](lectura_cartas_aragon_1675.md#lo-que-la-cifra-dice-y-la-copia-no).
 
 ### Lo que no sabemos
 
 - **Qué es el «ferrión»** del que habla el tercer papel.
-- **Las fechas exactas.** Los papeles no las llevan; los dos primeros parecen de finales de octubre de 1675 (inferido).
-- **Qué parte del tomo sigue sin copia en claro.** No lo hemos recorrido entero.
+- **Las fechas exactas de los primeros papeles.** No las llevan; los dos primeros parecen de finales de octubre de 1675 (inferido).
+- **Quién es el «duque de Segorbe»** de dos de las trece cartas. D. Pedro Antonio, el hermano del cardenal, reclamaba ese título; no hemos comprobado si es él (NO VERIFICADO).
+- **Qué dicen los renglones que tapa el pliegue** en las trece cartas. Lo completado por el sentido va entre corchetes.
+- **Qué dicen seis piezas del tomo escritas en otras cifras.** No las hemos leído.
 
 ### Trabajo anterior
 
 Brice Dudout estudió antes esta cifra. En noviembre de 2026 publicó en Cyphersolver una clave parcial y la lectura en parte de otra página del tomo ([sus notas](https://github.com/dbourdeau/cyphersolver/tree/main/targets/aragon1676)). Antes de hacer nuestra clave habíamos visto en esas notas unos 45 valores sueltos. La nuestra se sacó de otra carta, signo a signo, y no abrimos la suya hasta tenerla cerrada; pero no es del todo independiente. No hemos encontrado ninguna lectura moderna publicada de estos cuatro papeles, sin agotar la búsqueda.
+
+De las trece cartas sin copia, una tenía ya una lectura casi completa: la del f. 660r, que Cyphersolver publicó el 27 de diciembre de 2026 con nuestra clave ([lectura 3](https://github.com/dbourdeau/cyphersolver/blob/main/targets/aragon1676/medellin_reading_3.md)). De las otras doce no hemos encontrado ninguna. No hemos podido consultar la biografía del cardenal escrita por Estenaga ni los libros de Maura sobre el reinado.
 
 Es un proyecto hermano de las cartas de Londres de [1687](https://github.com/coforfe/carta-londres-1687) y [1624](https://github.com/coforfe/carta-londres-1624), de las de 1575 de [París](https://github.com/coforfe/carta-paris-1575) y del [duque de Gandía](https://github.com/coforfe/carta-gandia-1575), de la de [Roma de 1573](https://github.com/coforfe/carta-roma-1573), de las [cartas de Carlos V de 1530](https://github.com/coforfe/cartas-carlosv-1530) y de la de [Laxenburg de 1632](https://github.com/coforfe/carta-laxenburg-1632).
 
@@ -121,6 +126,67 @@ La puntuación, las mayúsculas y la separación de palabras son nuestras. «[ ]
 
 Con las dudas, las diferencias con la copia y quién es quién: [lectura en español](lectura_cartas_aragon_1675.md) · [en inglés](lectura_cartas_aragon_1675.en.md).
 
+### Las trece cartas sin copia en claro
+
+Es un borrador de un solo lector. «[ ]» es lo que tapa el pliegue, completado aquí por el sentido, porque no hay copia. «(?)» marca lo inseguro. En cursiva, lo que en la carta va en claro, a veces resumido. La ortografía es moderna.
+
+<!-- trece -->
+| N.º | Folios | Lugar y fecha | De quién a quién | De qué habla |
+|:---:|:---:|:---:|:---|:---|
+| 1 | 79r-81r | Toledo, 28 de diciembre de 1675 | El cardenal a D. Pedro | Valenzuela, Monterrey y «la esclavitud» del Rey |
+| 2 | 169r-170v | Ventosilla, 1 de febrero de 1676 | El cardenal a D. Pedro | El temor a que vuelva Valenzuela; el Consejo de Guerra |
+| 3 | 171r-172r | Ventosilla, 5 (?) de febrero de 1676 | El cardenal a D. Pedro | Con quién casar al Rey |
+| 4 | 179r-180r | Toledo, 10 de febrero de 1676 | El cardenal a D. Pedro | El obispo de Gerona; Osuna quiere ser mayordomo mayor |
+| 5 | 182r-183r | Toledo, 16 de febrero de 1676 | El cardenal a D. Pedro | Medinaceli, Valenzuela y un papel de D. Juan |
+| 6 | 185r-186r | La Puente, 22 de marzo de 1676 | El cardenal a D. Pedro | La artillería, Italia y el desengaño |
+| 7 | 587r-587v | Aranjuez, marzo de 1677 | El cardenal a D. Pedro | La Reina madre no quiere ver cómo está |
+| 8 | 588r-589r | Aranjuez, 5 (?) de marzo de 1677 | El cardenal a D. Pedro | La Reina madre no quiere salir de Aranjuez |
+| 9 | 614r-615r | Aranjuez, 22 (?) de marzo de 1677 | El cardenal a D. Pedro | D. Juan y la jornada de Aragón |
+| 10 | 656r-657r | Villasequilla, 25 de marzo de 1677 | El cardenal a D. Pedro | El trato a la Reina madre y al propio cardenal |
+| 11 | 675r-675v | Toledo, 27 (?) de marzo de 1677 | El cardenal a D. Pedro | «Traerme como correo»: el cardenal no quiere ir a Aragón |
+| 12 | 658r | Sin fecha; marzo de 1677 | El cardenal al duque de Segorbe | Todo el mundo habla ya del viaje |
+| 13 | 660r | Sin fecha; marzo de 1677 | El duque de Segorbe al cardenal | El duque cuenta lo que sabe del viaje a Aragón |
+
+<details>
+<summary><b>Las trece cartas enteras, en español y en inglés</b></summary>
+
+| Español | Inglés |
+|:---|:---|
+| **1. El cardenal a D. Pedro · Toledo, 28 de diciembre de 1675 (79r-81r)** | **1. The cardinal to Don Pedro · Toledo, 28 December 1675 (79r-81r)** |
+| *[En claro: la carta del Prior y los curatos; es fuerza apele el Prior]* al vicecanciller, que fue quien tiene obligación de favorecerle. *[En claro: le consuela lo que dice D. Esteban Carrillo.]* | *[In clear: the Prior's letter and the parishes; the Prior must appeal]* to the vice-chancellor, who was the one with a duty to favour him. *[In clear: he is comforted by what Don Esteban Carrillo says.]* |
+| […] Qué razón tiene V.E. en lo que [di]ce de Monterrey: muy mal aco[n]sejado es, si no es que juzg[a qu]e ha de tener miedo [a] Valenz[u]ela y le ha de satisface[r …] que todo está tan sin conc[ie]rto que no hay que discurri[r]. Enviaré a V.E. la copia de [l]o que respondiere al r[ey (?)] en la pedidura, que aunque no [lo] leerá, cumplo con mi [o]bligación. En rar[a] esclavitud tiene[n a]l Rey (?), y el que ha de parar (?), Medinaceli. Y cierto, con gracia dice V.E. lo de Astorga. La verdad es que parece deja de tener justicia, siendo con lo que se granjea el obrar mal, *y lo que me admira,* la serenidad con que están los que obran así; pues D. Diego de Velasco despachó correo, algo pasaría en el Consejo, y falta haría V.E. *Pero él se reirá, porque V.E., según lo que veo en todos (?),* si él se inquietara, no sé dónde habíamos de dar. Valenzuela se quedará. Y a mi ver *[en claro: elogia los papeles que junta D. Pedro],* que no me ha parecido gran [c]osa. A mí me meten en danz[a] en uno de los versos en que [l]lama al señor D. Juan *[sigue en claro].* | […] How right Your Excellency is in what you [s]ay of Monterrey: he is very badly advised, unless he thinks he must be afraid [of] Valenzuela and has to satis[fy] him […] for everything is so out of order that there is no use in reasoning. I shall send Your Excellency the copy of what I answer the K[ing (?)] on the request; although he will not read [it], I do my duty. They hold the King in strange slavery (?), and the one who will end up so (?), Medinaceli. And indeed Your Excellency is witty about Astorga. The truth is that it seems he no longer has justice on his side, since acting badly is how one gets on; *and what astonishes me,* the calm of those who act like this; for Don Diego de Velasco sent off a courier, something must have happened in the Council, and Your Excellency must have been missed there. *But he will laugh, because Your Excellency, from what I see in everyone (?),* if he were to worry, I do not know where we should end up. Valenzuela will stay. And in my view *[in clear: he praises the papers Don Pedro collects],* which did not seem to me any great thing. They bring me into the dance in one of the verses, in which he calls lord Don Juan *[goes on in clear].* |
+| *Posdata de su mano:* remito a V.E. lo que me escribe Medellín (?) y lo que le respondo. | *Postscript in his own hand:* I send Your Excellency what Medellín (?) writes to me and what I answer him. |
+| **2. El cardenal a D. Pedro · Ventosilla, 1 de febrero de 1676 (169r-170v)** | **2. The cardinal to Don Pedro · Ventosilla, 1 February 1676 (169r-170v)** |
+| *Confieso a V.E.* he tenido pesadumbre de que V.E. pudiese entender de que yo juzgaba al de Medinaceli movía a V.E. a nada que no fuese saliendo de él; pues quien conoce a V.E., ¿cómo será (?) en los tiempos presentes [per]suadirse a otra cosa? Que […] conozco a mí, y lo que V.E. sie[nte] disimularme por la honra [que me] hace; y así, hallo cuá[n] poco a propósito soy [par]a nada. Y V.E. tocará cuán [po]co se ha mudado todo en lo [sus]tancial, y en el estado [de e]se manejo hallará V.E. cu[án]to puede temerse vuelva Va[len]zuela, y las máximas del s[…] raras. La artiller[ía], en reconocido tengo […]stará a su celo de V.E., y se[…] no que se malbarata de arma[s (?) …]. En los ejércitos y en todas partes hallará V.E. gran lástima; pero en mano de V.E. serán harto menos. Y es muy de V.E. pasar por el trabajo de ir al Consejo de Guerra, pues quitará V.E. con eso los cuentos que suele haber. | *I confess to Your Excellency* that it has grieved me that you could think I judged that the Duke of Medinaceli was moving you to anything that did not come from himself; for whoever knows Your Excellency, how could they (?) in the present times [per]suade themselves of anything else? For […] I know myself, and what Your Excellency is s[orry] to overlook in me for the honour [you] do [me]; and so I find how unfit I am for anything. And Your Excellency will see for yourself how little everything has changed in [sub]stance, and in the state [of t]hat business you will find how much it is to be feared that Valenzuela may return, and the strange maxims of the […]. The artillery, as I have seen […] will be (?) to Your Excellency's zeal, and […] not that arms are squandered (?) […]. In the armies and everywhere Your Excellency will find great pity; but in your hands there will be far less of it. And it is very like Your Excellency to take the trouble of going to the Council of War, for that will put an end to the usual tales. |
+| **3. El cardenal a D. Pedro · Ventosilla, 5 (?) de febrero de 1676 (171r-172r)** | **3. The cardinal to Don Pedro · Ventosilla, 5 (?) February 1676 (171r-172r)** |
+| *¡Cuán de la comprensión y prudencia de V.E. ha sido* lo que V.E. dijo a Medinaceli! Él debe de estar con gran miedo. Y mire V.E., con tanto como Dios le dio, y cuando V.E. no consiga más que el casar al Rey con la de Baviera, siendo de tales prendas, hace un gran servi[ci]o a Dios. En mi entender […] apartar el desatino, así de la [ar]chiduquesa como de la her[ma]na de la Reina, y pasen lo que […] descubierto el Rey, que se […] atender por todas razone[s a] casarle con quien es[té] bien hallado, y no con qu[ie]n aborrezca. Y V.E. se a[seg]ure es menester gran [re]medio en los asientos, po[rque] no es creíble lo que le [cue]stan al Rey. Y me pong[o a] los pies de V.E. por lo que [me fa]voreció a mí con lo [que] dijo. Él es notable, y se conoce de todo cuán sin pies ni cabeza anda eso. Y buen ensanche de conciencia es el de Alburquerque y Almirante en querer volver a Valenzuela. | *How worthy of Your Excellency's understanding and prudence was* what you said to Medinaceli! He must be in great fear. And look, Your Excellency, with as much as God gave you, even if you achieve no more than marrying the King to the Bavarian lady, whose qualities are such, you do God a great service. In my opinion […] put aside the folly both of the archduchess and of the Queen's sister, and let them suffer what […] the King found out, that […] attend for every reason [to] marrying him to someone he will be happy with, and not to someone he may loathe. And be assured, Your Excellency, that a great remedy is needed in the crown loans, because what they cost the King is beyond belief. And I put myself at Your Excellency's feet for the favour [you did] me in what you said. He is remarkable, and one can tell from everything how that business goes with neither feet nor head. And a fine widening of the conscience it is in Alburquerque and the Admiral to want to bring Valenzuela back. |
+| **4. El cardenal a D. Pedro · Toledo, 10 de febrero de 1676 (179r-180r)** | **4. The cardinal to Don Pedro · Toledo, 10 February 1676 (179r-180r)** |
+| *Puedo asegurar a V.E. me ha lastimado mucho la carta que remite a V.E. el Obispo de Gerona,* y bien rara cosa es, en tal calamidad, Medinaceli apriete a aquellos pobres hombres; *[en claro: Dios pagará a D. Pedro el consuelo de lo que escribió al Obispo]. Cuando veo* a Osuna preten[di]ente de la mayordomía ma[yor] y me acuerdo de lo que nos [di]jo Medellín, paso la con[side]ración al buen ali[…co]n que la solicitará. Cie[rto] es cosa perdida lo que pasa. [Q]uirós bravamente se a[yu]da; y que cierto es como […]aría V.E. estas cosas [cu]ando se divertía V.E. en [el j]ardín. | *I can assure Your Excellency that the letter the Bishop of Girona sends you has grieved me much,* and it is a very strange thing that in such a calamity Medinaceli should press those poor men; *[in clear: God will repay Don Pedro for the comfort of what he wrote to the Bishop]. When I see* Osuna a claimant to the post of lord high steward, and remember what Medellín told us, I turn to thinking of the fine […] with which he will ask for it. Certainly what is happening is past saving. Quirós helps himself mightily; and it is certain, as Your Excellency would […] these things when you were amusing yourself in [the] garden. |
+| **5. El cardenal a D. Pedro · Toledo, 16 de febrero de 1676 (182r-183r)** | **5. The cardinal to Don Pedro · Toledo, 16 February 1676 (182r-183r)** |
+| La de Lerma se fue, con lo que pone en desengaño cada día; y a V.E. repare (?) cómo son los consejos y lo que se pagaba de ellos (?), con (?) que ha permitido Dios lo que V.E. me dice [de] Medinaceli. Con tanto como recae en él, no le ves (?) que para traer una vida con menos zozobra de la que con él pasa. Lo de [Va]lenzuela es cosa […]cuna (?), escandalizando [al] mundo, y harto bien (?) […]o es, y no sé qué […] puede [se]r el que su mujer (?) gobierna […]. Hame hecho [nove]dad lo que V.E. me dice de la boda […]huega (?) de D. Luis Ponc[e. *En claro: elogia los papeles que ha recibido.*] […]nas cartas de Monterr[e]y (?) y le hiciesen fue[rz]a (?), y el papel del señor D. [Ju]an, con sobrescri[to] mí[o] (?), han venido esta estafe[ta …]; y no juzgara yo el tiempo era para esto, cuando el mundo sabe lo que ha pasado, que no podía nada mejorar de la expectación con que quedó el señor D. Juan. | The Lerma lady has gone, which undeceives one more each day; and let Your Excellency note (?) what the councils are like and how pleased they were with them (?), so that (?) God has allowed what you tell me [of] Medinaceli. With all that falls on him, you do not see him (?) except to lead a life with less anxiety than the one he goes through with him. The business of Valenzuela is a […] thing (?), scandalising [the] world, and quite well (?) […], and I do not know what […] it can be that his wife (?) governs […]. What Your Excellency tells me of the wedding […] (?) of Don Luis Ponc[e] was news to me. *[In clear: he praises the papers he has received.]* […] letters from Monterrey (?) and might press him (?), and the paper of lord Don Juan, addressed in my hand (?), have come by this post […]; and I should not have thought this was the time for it, when the world knows what has happened, for nothing could improve on the expectation in which lord Don Juan was left. |
+| **6. El cardenal a D. Pedro · La Puente, 22 de marzo de 1676 (185r-186r)** | **6. The cardinal to Don Pedro · La Puente, 22 March 1676 (185r-186r)** |
+| Bien creo el celo de V.E. […] trabajará en la artill[e]ría. Ojalá ayuden a […] para que logre el dar fo[rm]a a lo que siempre he con[side]rado no la tenía. Y las nuevas [de] Italia, poco consuelo […]; si no nos ayudamos, cu[án]tos habrá que a […] que le deseen (?). No viva es[per]ando el logro de su ambición, y no el desengaño; y en [es]te tiempo, señor, no se mide […] razón; siempre se pue[de] temer de no caer en peor. | I do believe Your Excellency's zeal […] will work on the artillery. I hope they help […] so that you manage to give a shape to what I have always thought had none. And the news [from] Italy, little comfort […]; if we do not help ourselves, how many there will be who […] wish it him (?). Let him not live waiting for his ambition to be fulfilled, rather than for disillusion; and in [th]ese times, sir, […] reason is not the measure; one may always fear falling into something worse. |
+| **7. El cardenal a D. Pedro · Aranjuez, marzo de 1677 (el día queda en el pliegue) (587r-587v)** | **7. The cardinal to Don Pedro · Aranjuez, March 1677 (the day is lost in the fold) (587r-587v)** |
+| *[En claro: ha topado a la Reina con jaqueca, no la ha visto, y ha querido salga el parte,]* que no parece se desengaña que su hijo no querrá tan frecuente correspondencia y tener que escribir una carta cada día; y es lástima no se desengañe del estado en que se halla. Y aseguro a V.E. es gran penalidad andar con estas señoras. | *[In clear: he found the Queen with a migraine, has not seen her, and wanted the dispatch to go,]* for she does not seem to realise that her son will not want such frequent correspondence, and to have to write a letter every day; and it is a pity that she does not see the state she is in. And I assure Your Excellency that it is a great hardship to deal with these ladies. |
+| **8. El cardenal a D. Pedro · Aranjuez, 5 (?) de marzo de 1677 (588r-589r)** | **8. The cardinal to Don Pedro · Aranjuez, 5 (?) March 1677 (588r-589r)** |
+| [Aseguro a V.E.] que lo que aquí se pasa lo sabe Dios, y ahora ando a pleito para que se señale día para salir; *y las cosas caseras de la casa de la Reina, costándome harto embarazo.* Y la camarera le parece ha de resucitar desde aquí; *y habiendo enviado a D. Pedro de Porras y al Dr. Fariñas al Alcázar a ver las posadas de las damas, uno dice una cosa y otro otra, según he oído.* Y la Reina tiene mala gana de salir de aquí, *y no sé qué h[…]* quiere aguar[dar] la respuesta de su corre[o]. El gasto que hacen aqu[í e]s considerable, y yo pi[en]so que la Reina no se desenga[ña] del estado en que se halla, [y] muchos de los que la acom[pa]ñan. *Mucho me he admirado de lo que V.E. me di[ce de]* D. Agustín Espínola, [y s]iento: no sé qué lo pueda ha[ber] ocasionado, cuando sabe […] qué medido es él y que se ha resguardado; pero co[nfie]so a V.E. en los chismes [que de]ben de andar estarán metidos todos. *Bien creo yo deseará* despachar a Montesarcho; pues ve V.E. en qué manejo vino con Su Alteza y cuán antiguo es lo que Montesarcho hizo. *Bien contento estará Humanes y D. Diego de Portugal, que* nunca creí echara por este lado. | [I assure Your Excellency] that God knows what goes on here, and now I am fighting to have a day set for leaving; *and the household matters of the Queen's house, which give me trouble enough.* And the lady-in-waiting thinks she is going to rise again from here; *and having sent Don Pedro de Porras and Dr Fariñas to the Alcázar to see the ladies' lodgings, one says one thing and the other another, from what I have heard.* And the Queen has little wish to leave here, *and I do not know what […]* she wants to wait for the answer brought by her courier. What they spend here is considerable, and I think the Queen does not see the state she is in, [nor do] many of those who are with her. *I was much astonished by what Your Excellency tells me [of]* Don Agustín Espínola, [and I am so]rry: I do not know what can have caused it, when […] knows how measured he is and that he has kept himself safe; but I confess to Your Excellency that in the gossip [that m]ust be going round they will all be mixed up. *I do believe he will want* to send Montesarcho off; for Your Excellency sees in what dealings he came with His Highness, and how old is the thing that Montesarcho did. *Humanes will be well pleased, and Don Diego de Portugal, who* I never thought would go off this way. |
+| **9. El cardenal a D. Pedro · Aranjuez, 22 (?) de marzo de 1677 (614r-615r)** | **9. The cardinal to Don Pedro · Aranjuez, 22 (?) March 1677 (614r-615r)** |
+| *Doy a V.E. infinitas gracias por el* aviso que me da de haberse quedado el señor D. Juan con mi carta, que siempre me pude prometer lo mismo, porque nunca creí el de Medina hubiera hablado palabra si no es con orden (?) del de Su Alteza, porque le he conocido muy estrecho de no exc[e]der de aquella voluntad. No sé cómo el señor D. [J]uan podrá hallarse; da (?) a tanto como se le di[c]e, y entiendo de justici[a]. *Aseguro a V.E. que yo* entien[do] estas cosas, y que Su Alteza no sé con quién c[o]nfiere. Y en la jorna[da] de Aragón, por lo que apunta Medinaceli, debe de quere[r]me solo para que yo pase a […]; de todas maneras se pade[ce]. Y acuérdome lo que V.E. me di[jo] me había de suceder en Madrid, y siempre, por eso, me ha debido poco la Corte. | *I give Your Excellency endless thanks for the* news that lord Don Juan kept my letter, which I could always have promised myself, because I never believed that the Duke of Medina would have said a word except by order (?) of His Highness's man, for I have known him to be very strict in never going beyond that will. I do not know how lord Don Juan can find himself; he gives (?) to as much as he is told, and I believe in justice. *I assure Your Excellency that I* understand these things, and that I do not know with whom His Highness takes counsel. And in the journey to Aragon, from what Medinaceli hints, he must want me only so that I go on to […]; in any case one suffers. And I remember what Your Excellency told me would happen to me in Madrid; and for that reason I have always cared little for the Court. |
+| **10. El cardenal a D. Pedro · Villasequilla, 25 de marzo de 1677 (656r-657r)** | **10. The cardinal to Don Pedro · Villasequilla, 25 March 1677 (656r-657r)** |
+| Cosa rara es cómo se trata a la Reina, y cuán sin atender a su decencia; y a mí a ultrajarme, que las palabras del señor D. Juan […] para (?) reducirme a la pasiva. Y cierto que le hiciera dolor a V.E. la Reina, que en lo interior no sé que se […]; no hay pobre más rendi[da], y cómo me decía hoy me podí[a]n haber llamado tantos dí[as] como he estado en Aranjuez, y ahora quiere[n] la haga falta, cuando necesita de mi asistenci[a] para componer sus cosas y entrar con alguna de[c]encia en todo. Remito a V.E. copia de lo que me escri[be] Eguía, y le respondo; y […]n vi en el (?) señor D. Juan […] lo mismo de Medinaceli, y V.E. [se] persuada que todo se lo ha comunicado a Su Alteza. Si es[tas] respuestas agradasen a V.E. como esotras, me fuera de gran consuelo. Y bueno es lo de Medina Sidonia: todo es emplastar; y créame V.E., no hay de quien fiar. | It is a strange thing how the Queen is treated, and with how little regard for her dignity; and as for me, to insult me, for the words of lord Don Juan […] to (?) reduce me to doing nothing. And truly the Queen would move Your Excellency to pity, for within I do not know what […]; there is no poor woman more worn out, and how she was telling me today that they could have called me on all the days I have been in Aranjuez, and now they want me to fail her, when she needs my help to put her affairs in order and to enter with some dignity in everything. I send Your Excellency a copy of what Eguía writes to me, and my answer; and […] I saw in (?) lord Don Juan […] the same of Medinaceli, and let Your Excellency be persuaded that he has passed it all on to His Highness. If these answers pleased Your Excellency as those others did, it would be a great comfort to me. And that is a fine business of Medina Sidonia's: it is all patching up; and believe me, Your Excellency, there is no one to trust. |
+| **11. El cardenal a D. Pedro · Toledo, 27 (?) de marzo de 1677 (675r-675v)** | **11. The cardinal to Don Pedro · Toledo, 27 (?) March 1677 (675r-675v)** |
+| *Por lo que V.E. verá por las dos cartas cuyas copias remito a V.E., lo que se ofrece;* y si a V.E. parecieren bien, serán mi mayor consuelo. El señor D. Juan me trata como V.E. considerará, y ha de ser imposible mantenerme con él. Y mire V.E. si me metí con las cosas de la Reina, o me metió; y cómo ni me quiere hacer obrar y traerme como correo. Y qué graciosa cosa es pensar que pase a [A]ragón, y más conocien[do] lo que se tiene en el señor D. Juan. *V.E. deseare esté convalecido…* | *From the two letters whose copies I send, Your Excellency will see what there is to say;* and if they seem right to you, they will be my greatest comfort. Lord Don Juan treats me as Your Excellency may imagine, and it will be impossible for me to hold on with him. And look, Your Excellency, whether I meddled in the Queen's affairs or he put me in them; and how he does not even want to let me act, and uses me as a courier. And what a funny thing it is to think that I should go on to Aragon, all the more knowing what one has in lord Don Juan. *I should wish Your Excellency to be recovered…* |
+| **12. El cardenal al duque de Segorbe · Sin fecha; marzo de 1677 (inferido por el sitio en el tomo) (658r)** | **12. The cardinal to the Duke of Segorbe · No date; March 1677 (inferred from its place in the volume) (658r)** |
+| Veo lo que V.E. me dice en cuanto a la jornada, y no sé que nada pueda ser más público, porque no hay del menor al mayor nadie que no lo sepa. Lo que me sucede escribo a Eguía, y porque V.E. lo sabrá, no lo repito. No sé el empleo que se me quiera dar, y cuando lo oiga lo pensaré, porque deseo caer en la cuenta de cómo se me trata y no qué se quiere de mí. | I see what Your Excellency tells me about the journey, and I do not know that anything could be more public, because from the least to the greatest there is no one who does not know it. What is happening to me I write to Eguía, and since Your Excellency will hear of it, I do not repeat it. I do not know what employment they may want to give me, and when I hear it I shall think about it, because what I wish to understand is how I am treated, and not what is wanted of me. |
+| **13. El duque de Segorbe al cardenal · Sin fecha; marzo de 1677 (inferido por el sitio en el tomo) (660r)** | **13. The Duke of Segorbe to the cardinal · No date; March 1677 (inferred from its place in the volume) (660r)** |
+| Lo que puedo responder a V.Em. en lo que toca a la jornada de Aragón es que, luego que oí hablar en ella, di cuenta a V.Em. en la forma que me permitía el silencio de entonces, añadiendo había entendido el que V.Em. sería uno de los que fuesen a ella. Hoy no está pública, aunque hay orden de ir previniendo lo que toca a criados. Persuádome que hasta que V.Em. esté acá no se publicará, para lo cual se insta en que venga V.Em. siquiera por tres o cuatro días. | What I can answer Your Eminence about the journey to Aragon is that, as soon as I heard it spoken of, I told Your Eminence of it in the way that the silence of that time allowed me, adding that I had understood that Your Eminence would be one of those to go on it. Today it is not public, although there is an order to start getting ready what concerns the servants. I am persuaded that it will not be made public until Your Eminence is here, and for that reason they press Your Eminence to come, even if only for three or four days. |
+
+</details>
+
+<!-- /trece -->
+
+Con lo que da la clave renglón a renglón: [lectura en español](lectura_trece_cartas_1675_1677.md) · [en inglés](lectura_trece_cartas_1675_1677.en.md).
+
 <!-- clave -->
 ## La clave y el sistema de cifrado
 
@@ -141,63 +207,81 @@ Con las dudas, las diferencias con la copia y quién es quién: [lectura en espa
 | **m** | `31` | `32` | `33` | `34` | `35` |
 | **t** | `36` | `37` | `38` | `39` | `40` |
 | **n** | `ga` | `ge` | `gi` | `go` | `gu` |
-| **ñ** | `ga~` |  |  | `go~` |  |
+| **ñ** | `ga~` | `ge~` |  | `go~` |  |
 | **l** | `ya` | `ye` | `yi` | `yo` | `yu` |
 | **d** | `ta` | `te` | `ti` | `to` | `tu` |
 | **v, b** | `ca` | `ce` | `ci` | `co` | `cu` |
 | **f** | `da` | `de` | `di` | `do` | `du` |
 
-\* No sale en los textos leídos: la pone la regla de la fila (inferido).
-
-**2. Las letras.** Entre las dos cartas, los seis papeles y la página 496 hemos copiado 5.012 signos.
+**2. Las letras.** Entre las dos cartas primeras, los cinco papeles, la página 496 y las trece cartas hemos copiado 8.959 signos.
 
 | Letra | Cómo es el signo | Veces |
 |:---:|:---|:---:|
-| **a** | el número 16 | 452 |
-| **b, v** | el número 13 | 25 |
-| **c, ç** | el número 20 | 217 |
-| **d** | el número 7 | 20 |
-| **e** | el número 19 | 405 |
-| **f** | el número 14 | 2 |
-| **g** | el número 12 | 61 |
-| **h; también bu** | cu | 81 |
-| **i** | el número 10 | 144 |
-| **j** | el número 11 | 29 |
-| **l** | una a con lazo | 277 |
-| **m** | el número 9 | 1 |
-| **n** | una a | 325 |
-| **o** | una o cruzada por una raya | 292 |
-| **p** | el número 6 | 21 |
-| **q** | el número 2 | 16 |
-| **r** | un ocho tumbado, ∞ | 373 |
+| **a** | el número 16 | 811 |
+| **b, v** | el número 13 | 47 |
+| **c, ç** | el número 20 | 426 |
+| **d** | el número 7 | 30 |
+| **e** | el número 19 | 774 |
+| **f** | el número 14 | 3 |
+| **g** | el número 12 | 112 |
+| **h; también bu** | cu | 151 |
+| **i** | el número 10 | 227 |
+| **j** | el número 11 | 61 |
+| **l** | una a con lazo | 392 |
+| **m** | el número 9 | 2 |
+| **n** | una a | 596 |
+| **o** | una o cruzada por una raya | 480 |
+| **p** | el número 6 | 36 |
+| **q** | el número 2 | 47 |
+| **r** | un ocho tumbado, ∞ | 704 |
 | **r** | una y con la cola gruesa | 19 |
-| **s** | una cruz | 248 |
-| **t** | una o pequeña | 25 |
-| **u, v** | una u baja y tendida | 102 |
-| **y** | el número 15 | 128 |
-| **z** | el número 18 | 29 |
+| **s** | una cruz | 408 |
+| **t** | una o pequeña | 37 |
+| **u, v** | una u baja y tendida | 186 |
+| **y** | el número 15 | 233 |
+| **z** | el número 18 | 52 |
 
 **3. Los demás.**
 
 | Signo | Vale | Veces |
 |:---:|:---|:---:|
-| `45` | que | 126 |
-| `281` | V. E. (vuestra excelencia) | 17 |
+| `45` | que | 236 |
+| `281` | V. E. (vuestra excelencia) | 57 |
 | `278` | V. Em. (vuestra eminencia) | 23 |
 | `910` | fin de frase, como un punto | 31 |
-| `310`, `316`, `328`, `355`, `391`, `610`, `691`, `810`, `861`, `881`, `890`, `891` | nada | 23 |
+| `xe` | anula el signo anterior; al final de una frase parece un punto (inferido) | 23 |
+| `291`, `296`, `310`, `316`, `328`, `355`, `361`, `391`, `396`, `610`, `616`, `621`, `691`, `810`, `861`, `881`, `890`, `891`, `916` | nada | 44 |
 
 ![Tres renglones en cifra y, debajo de cada signo, su valor](docs/img/linea.jpg)
 
 *Folio 28r: «He visto lo que V. E. me dice, y yo he ovedecido a V. E. con haver dicho ayer como iva a Madrid». En rojo, lo que vale cada signo. Foto: Biblioteca Nacional de España, Mss/2043, CC BY 4.0; recortada y con los valores añadidos.*
 
-**Cuánta seguridad hay.** La tabla se cerró con una página y acertó en la siguiente. Después se añadieron tres valores, ya con los papeles delante: `9` (m), que sale una sola vez, `278` y el «bu» de `cu`.
+**Cuánta seguridad hay.** La tabla se cerró con una página y acertó en la siguiente. Después se añadieron tres valores, ya con los papeles delante: `9` (m), que sale solo 2 veces, `278` y el «bu» de `cu`. Con las trece cartas se añadieron `ge~` (ñe) y 7 números que no valen nada (inferido). Ningún valor anterior ha cambiado.
 
 <!-- /clave -->
 
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Las trece cartas que no tenían copia · 29 de diciembre de 2026
+
+![Cuatro renglones de signos y, debajo de cada signo, lo que vale](docs/img/f660.jpg)
+
+*El principio de la carta del duque de Segorbe al cardenal (f. 660r): «Lo que puedo responder a V. Em. en lo que toca a la jornada de Aragón es que, luego que oí hablar en ella, di cuenta a V. Em. en la…». Foto: Biblioteca Nacional de España, Mss/2043, CC BY 4.0; recortada y con los valores añadidos.*
+
+**En una frase:** hemos mirado el tomo entero, y la misma clave lee las trece cartas en cifra a las que no hemos encontrado copia en claro.
+
+- **Qué hay en el tomo.** Contamos 135 piezas con cifra. De ellas, 33 llevan la solución de la época al margen y 83 tienen copia en claro en otra hoja. Seis van en otras cifras. Quedan trece sin copia.
+- **De quién son.** Once son del cardenal a su hermano D. Pedro. Las otras dos se las cruzan el cardenal y el duque de Segorbe.
+- **1675 y 1676.** El cardenal teme «cuánto puede temerse vuelva Valenzuela». Le parece bien «casar al Rey con la de Baviera» y no «con quien aborrezca».
+- **Marzo de 1677.** De la reina madre dice que «es lástima no se desengañe del estado en que se halla». De don Juan de Austria, que quiere «traerme como correo». Y avisa a su hermano: «no hay de quien fiar».
+- **¿Es castellano de verdad?** La clave estaba cerrada antes. En una medida de parecido con el *Quijote*, estas cartas sacan −2,16; el propio *Quijote*, −2,08; y la mejor de 1.000 claves barajadas, −3,44.
+- **El f. 660r ya se lee entero.** Cyphersolver lo había leído casi todo dos días antes, con nuestra clave. Su lectura y la nuestra coinciden.
+
+**Lo que no se puede afirmar.** Que cada palabra sea segura: copió los signos un solo lector que ya conocía la clave, el pliegue tapa finales de renglón y no hay copia de la época con que comparar. Tampoco que nadie las hubiera leído antes: no hemos encontrado ninguna lectura anterior de doce de ellas, pero faltan libros por mirar.
 
 ---
 
@@ -244,15 +328,17 @@ La comparación de los cuatro papeles con sus copias no llevaba predicción sell
 ## Lo siguiente
 
 1. Que una persona experta en paleografía o en la época revise la lectura.
-2. Recorrer el tomo y anotar qué cartas en cifra no tienen copia en claro: con esta clave se podrían leer.
+2. Que una segunda persona copie los signos de las trece cartas sin ver esta lectura.
 3. Buscar estos papeles en los estudios sobre don Juan José de Austria y Valenzuela.
-4. Buscar una copia en claro del f. 660r y mirar el f. 75v, donde sigue la copia del papel 5.
+4. Mirar el f. 75v, donde sigue la copia del papel 5.
+5. Leer las piezas en otras cifras. La del f. 558r-v tiene su texto en claro en los ff. 556r-557v: con ese par se podría sacar la segunda clave.
 
 ## Límites
 
 - Una sola transcripción, sin segundo lector.
 - Tres renglones del f. 50v se copiaron después de ver la copia en claro: faltaban por un recorte mal hecho. También se corrigieron después dos signos del segundo papel.
 - Las copias de los ff. 32v, 48r y 49r se leyeron en el visor, sin descargar las fotos.
+- **Las trece cartas:** se copiaron en el visor, sin descargar las fotos, y conociendo ya la clave. En esta mano se confunden «no» y «lo», «na» y «la», «ne» y «le»: donde la forma no bastaba, decidió el sentido. Lo que va en claro solo está copiado en parte.
 - La predicción se guardó en el historial antes que el resultado, pero ese historial se hizo en el ordenador del autor.
 
 ## Dónde leer los resultados
@@ -261,6 +347,7 @@ La comparación de los cuatro papeles con sus copias no llevaba predicción sell
 |:---|:---|
 | [`lectura_cartas_aragon_1675.md`](lectura_cartas_aragon_1675.md) | **Lectura** seguida, con dudas y notas |
 | [`lectura_cartas_aragon_1675.en.md`](lectura_cartas_aragon_1675.en.md) | La misma lectura, en inglés |
+| [`lectura_trece_cartas_1675_1677.md`](lectura_trece_cartas_1675_1677.md) · [en inglés](lectura_trece_cartas_1675_1677.en.md) | **Lectura de las trece cartas sin copia**, con lo que da la clave renglón a renglón |
 | [`informe_cartas_aragon_1675.md`](informe_cartas_aragon_1675.md) | Registro de trabajo: pruebas y decisiones |
 | [`resultados/edicion_v2.txt`](resultados/edicion_v2.txt) | Lo que da la clave, línea a línea |
 | `resultados/transcripcion_v1_papel1.txt` a `…papel4.txt` | Los signos de los cuatro papeles |
@@ -268,10 +355,12 @@ La comparación de los cuatro papeles con sus copias no llevaba predicción sell
 | `resultados/transcripcion_v1_f72_74.txt`, `…_f660.txt`, `…_img496.txt` | Los signos de la segunda tanda (papeles 5 y 6, imagen 496) |
 | `resultados/copia_en_claro_f75r.txt`, `resultados/margen_img496.txt` | Sus textos en claro de la época |
 | `resultados/cotejo_f72_74.json`, `resultados/cotejo_img496.json` | Las comparaciones |
+| `resultados/trece_cartas_transcripcion_v1.txt`, `…_decisiones.tsv`, `…_transcripcion_v2.txt` | Los signos de las trece cartas, los 28 cambios con su motivo y el resultado |
+| `resultados/trece_cartas_literal.txt`, `…_control.txt` | Lo que da la clave en ellas y la comparación con claves barajadas |
 | [`resultados/transcripcion_v1_trabajo.txt`](resultados/transcripcion_v1_trabajo.txt) | La página de la que sale la clave, con su margen |
 | [`resultados/prediccion_1.md`](resultados/prediccion_1.md) | Lo que se esperaba de la prueba 1, escrito antes |
 | [`analisis/tabla_1675.py`](analisis/tabla_1675.py) | La clave cerrada con que se hizo la prueba |
-| [`analisis/tabla_1675_v2.py`](analisis/tabla_1675_v2.py) | Lo añadido después |
+| [`analisis/tabla_1675_v2.py`](analisis/tabla_1675_v2.py), [`…_v3.py`](analisis/tabla_1675_v3.py) | Lo añadido después |
 | [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md) | Origen de las fotos: URL, fecha, licencia y SHA-256 |
 
 ## Cómo reproducirlo
@@ -285,9 +374,11 @@ python3 -I analisis/edicion.py .
 python3 -I analisis/generar_textos.py .
 python3 -I analisis/cotejar_f72_74.py .
 python3 -I analisis/cotejar_img496.py .
+python3 -I analisis/trece_cartas.py .
+python3 -I analisis/control_trece_cartas.py . quijote.txt
 ```
 
-La primera orden compara huellas; la segunda repite la prueba 1; la tercera lee los cuatro papeles y los compara con sus copias; la cuarta coteja la lectura con la clave, letra a letra. Las dos últimas comparan la segunda tanda con sus textos en claro; a la última se le puede dar como segundo argumento la lectura de Cyphersolver (las líneas de letras de su `targets/aragon1676/decryption.txt`). La transcripción la hizo un modelo mirando las imágenes, así que no se repite con un script.
+La primera orden compara huellas; la segunda repite la prueba 1; la tercera lee los cuatro papeles y los compara con sus copias; la cuarta coteja la lectura con la clave, letra a letra. Las dos siguientes comparan la segunda tanda con sus textos en claro; a la segunda de ellas se le puede dar como segundo argumento la lectura de Cyphersolver (las líneas de letras de su `targets/aragon1676/decryption.txt`). Las dos últimas componen la lectura de las trece cartas y repiten su control; `quijote.txt` es el [*Quijote* de Project Gutenberg](https://www.gutenberg.org/ebooks/2000) en texto. La transcripción la hizo un modelo mirando las imágenes, así que no se repite con un script.
 
 ## Créditos
 

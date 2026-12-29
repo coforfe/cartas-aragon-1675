@@ -67,3 +67,7 @@ Con permiso de la persona usuaria («Sí, las 20»; de esa lista se han bajado s
 | 665 | 661v / 662r | Vacía / carta en claro | 2353 × 1777 | `3b60b03e90bf834ca69773ac7830264d4900df1cbccacef409e8f17b7b3fe16a` |
 
 **Comprobado:** ninguna repetida (el programa compara cada una con las ya guardadas); folios de los rectos leídos en la foto: 72, 73, 74, 75, 493, 659, 660, 661, 662. **Inferido:** los vueltos, por los rectos. El inventario decía «658, 660»: corresponde a los ff. 659-661 de la foliación estampada.
+
+### Consulta sin descarga, 2026-12-29
+
+Las imágenes 1 a 687 se miraron en el visor de la Biblioteca para el recorrido del tomo, y las de las trece cartas (81-83, 172-175, 182-189, 590-592, 617-618, 659-661, 663 y 678-679) se ampliaron allí para copiar los signos. No se guardó ninguna foto nueva.

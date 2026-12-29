@@ -1,0 +1,6 @@
+Parecido con el castellano del Quijote (media del logaritmo de cada trigrama; más cerca de 0, más parecido)
+signos en cifra, sin los dudosos: 4136; distintos usados: 69
+la clave: -2.156
+mejor de 1000 claves barajadas: -3.436; media: -4.116
+el propio Quijote (50 trozos): -2.084
+página a página: 79r -2.17 79v -2.24 80r -2.15 80v -2.18 169r -2.28 169v -2.24 170r -2.16 171r -2.07 171v -2.08 172r -2.29 179r -2.21 179v -2.11 182r -2.14 182v -2.25 183r -2.09 185v -2.23 186r -2.59 587r -2.01 587v -1.84 588r -2.08 588v -2.02 589r -2.24 614r -2.07 614v -2.04 615r -2.10 656r -2.24 656v -2.14 657r -2.17 675r -2.20 675v -1.99 658r -2.14 660r -2.23

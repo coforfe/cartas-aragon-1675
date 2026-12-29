@@ -56,6 +56,17 @@ Nueve fotos nuevas (imágenes 74-77, 496 y 662-665), con permiso de la persona u
 - **Imagen 496.** 21 renglones, 291 signos (`resultados/transcripcion_v1_img496.txt`). La lectura de la época al lado, en `resultados/margen_img496.txt`. Coincidencia (`analisis/cotejar_img496.py`): f. 493r, 0,90 la nuestra frente a 0,77 la de Cyphersolver, sin el primer renglón, que ellos no transcriben; f. 492v, 0,69 frente a 0,67. Con el primer renglón (lo que guarda `resultados/cotejo_img496.json`): 0,89 frente a 0,74. La de Cyphersolver es la de su `targets/aragon1676/decryption.txt`, leída el 2026-12-27 después de cerrar nuestra transcripción. **Límite:** la columna en claro se veía en los mismos recortes; no es una transcripción ciega.
 - **Observación.** En «tuve» y «Cartuja» la clave pide `tu` = tu, y en «duque» `tu` = du. La tabla v2 solo tiene `tu` = du (casilla inferida por la regla de filas). Queda anotado y no se cambia la tabla.
 
+## Tercera tanda (2026-12-29): el tomo entero y las trece cartas sin copia
+
+- **Recorrido.** Imágenes 1 a 687, vistas en el visor de la Biblioteca, sin descargar. **Comprobado:** 135 piezas con cifra; 33 con la solución de la época al margen, 83 con copia en claro en otra hoja, 6 en otras cifras y 13 sin margen ni copia encontrada. La copia se identificó por el comienzo o por el tema, no letra a letra. El cuaderno de descifrados del tomo no trae estas trece.
+- **Transcripción.** Un lector, en el visor, conociendo ya la clave (`resultados/trece_cartas_transcripcion_v1.txt`, que no se corrige). Los 28 cambios de los dos repasos están en `resultados/trece_cartas_decisiones.tsv`, con su motivo. En la versión 2 hay 300 renglones y 4.217 signos, 62 de ellos dudosos; el pliegue corta 133 renglones.
+- **Control** (`analisis/control_trece_cartas.py`, semilla 20430012, sobre la transcripción v1 y sin los signos dudosos). 4.136 signos. Parecido con el castellano del *Quijote*, por trigramas: la clave, −2,156; la mejor de 1.000 claves barajadas, −3,436 (media, −4,116); el propio *Quijote*, −2,084. Todas las páginas quedan entre −1,84 y −2,59. No llevaba predicción sellada.
+- **La lectura contra la clave** (`analisis/trece_cartas.py`). La lectura escrita a mano coincide con lo que da la clave en el 98,4 % de las letras, sin contar la ortografía ni lo que va entre corchetes. Lo que difiere son abreviaturas («D.» por «don») y signos dudosos.
+- **Segundo repaso.** Al volver a las fotos cambiaron tres sílabas `yo`/`go`: en el f. 587r, «**no** parece se desengaña que su hijo **no** querrá»; en el 588v, «no sé qué **lo** pueda haber ocasionado». La pista de la forma (ojo cerrado, `ga`, `go`; ojo abierto, `ya`, `yo`) la dio antes Cyphersolver en su lectura 3.
+- **Otras deducciones (inferido).** `do` vale «fo», como pedía la fila. Los números 291, 296, 361, 396, 616, 621 y quizá 916 no valen nada. El signo `xe`, a final de frase, hace de punto; también esto lo había apuntado Cyphersolver. Van en `analisis/tabla_1675_v3.py`; ningún valor anterior cambia.
+- **El f. 660r.** Cyphersolver publicó el 27 de diciembre una lectura casi completa, hecha con nuestra clave (`targets/aragon1676/medellin_reading_3.md`). La vimos después de cerrar la nuestra. Coinciden, salvo una palabra: allí se suponía «publicada» y los signos dan «pública». La nuestra lee además «forma», «ella», «criados» y «días», que allí quedaban abiertas.
+- **Lecturas anteriores.** Tres búsquedas en internet no dieron ninguna edición de estas cartas. NO VERIFICADO: la biografía del cardenal de Estenaga y los libros de Maura.
+
 ## Decisiones
 
 - La tabla v1 no se ha tocado. Lo aprendido después está en `tabla_1675_v2.py`: `9` = m, `278` = V. Em., `cu` = h y también bu, y los números de tres cifras sin valor.
@@ -65,6 +76,7 @@ Nueve fotos nuevas (imágenes 74-77, 496 y 662-665), con permiso de la persona u
 ## Pendiente
 
 - Revisión por una persona experta.
-- Recorrer el tomo y ver qué cartas en cifra no tienen copia en claro.
+- Un segundo lector independiente para las trece cartas.
+- La segunda clave: el f. 558r-v tiene su texto en claro en los ff. 556r-557v.
 - Descargar el f. 75v (imagen 78) para cotejar los dos últimos renglones del papel 5, si la persona usuaria lo autoriza.
-- Buscar una copia en claro del f. 660r (quizá en el cuaderno «Descifrado de las cartas…», hacia el f. 353, según Cyphersolver; NO VERIFICADO).
+- Consultar a Estenaga y a Maura: podrían citar alguna de las trece cartas.

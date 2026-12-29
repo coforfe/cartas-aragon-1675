@@ -1,6 +1,6 @@
 # Four cipher papers of the Cardinal of Aragón and the Count of Medellín, about 1675: reading
 
-Biblioteca Nacional de España, Mss/2043, ff. 28r-28v, 30r-31v, 50r-51v and 52r-52v. Reading of 26 December 2026; papers 5 and 6, of 27 December 2026. It still needs review by an expert. [En español](lectura_cartas_aragon_1675.md).
+Biblioteca Nacional de España, Mss/2043, ff. 28r-28v, 30r-31v, 50r-51v and 52r-52v. Reading of 26 December 2026; papers 5 and 6, of 27 December 2026. The thirteen letters with no clear copy are in [another reading](lectura_trece_cartas_1675_1677.en.md). It still needs review by an expert. [En español](lectura_cartas_aragon_1675.md).
 
 ## In a few words
 
@@ -75,6 +75,8 @@ It has a clear copy of the time on f. 75r, headed «Copia de carta del S.r Conde
 - The copy goes on to f. 75v, which we have not downloaded; the last two cipher lines ("kept me from being bound by oath") are not checked.
 
 ### Paper 6. Letter of the "Duke of Sogor[be]" to the cardinal (f. 660r)
+
+**Update of 29 December 2026: it can now be read in full.** We copied the page again, and [the full reading](lectura_trece_cartas_1675_1677.en.md) replaces this one. What follows is kept as it was written.
 
 It is the only cipher page between ff. 659 and 661. What shows on f. 659r is the ink of f. 660r, set off on f. 659v when the book was closed and seen through the leaf; f. 660v is f. 660r seen through the leaf. We have found no clear copy.
 
