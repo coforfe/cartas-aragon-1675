@@ -330,7 +330,7 @@ La comparación de los cuatro papeles con sus copias no llevaba predicción sell
 1. Que una persona experta en paleografía o en la época revise la lectura.
 2. Que una segunda persona copie los signos de las trece cartas sin ver esta lectura.
 3. Buscar estos papeles en los estudios sobre don Juan José de Austria y Valenzuela.
-4. Mirar el f. 75v, donde sigue la copia del papel 5.
+4. Repasar el papel 5 con la segunda copia de los signos que hizo Cyphersolver.
 5. Leer las piezas en otras cifras. La del f. 558r-v tiene su texto en claro en los ff. 556r-557v: con ese par se podría sacar la segunda clave.
 
 ## Límites

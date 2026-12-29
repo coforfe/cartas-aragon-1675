@@ -63,8 +63,9 @@ Nueve fotos nuevas (imágenes 74-77, 496 y 662-665), con permiso de la persona u
 - **Control** (`analisis/control_trece_cartas.py`, semilla 20430012, sobre la transcripción v1 y sin los signos dudosos). 4.136 signos. Parecido con el castellano del *Quijote*, por trigramas: la clave, −2,156; la mejor de 1.000 claves barajadas, −3,436 (media, −4,116); el propio *Quijote*, −2,084. Todas las páginas quedan entre −1,84 y −2,59. No llevaba predicción sellada.
 - **La lectura contra la clave** (`analisis/trece_cartas.py`). La lectura escrita a mano coincide con lo que da la clave en el 98,4 % de las letras, sin contar la ortografía ni lo que va entre corchetes. Lo que difiere son abreviaturas («D.» por «don») y signos dudosos.
 - **Segundo repaso.** Al volver a las fotos cambiaron tres sílabas `yo`/`go`: en el f. 587r, «**no** parece se desengaña que su hijo **no** querrá»; en el 588v, «no sé qué **lo** pueda haber ocasionado». La pista de la forma (ojo cerrado, `ga`, `go`; ojo abierto, `ya`, `yo`) la dio antes Cyphersolver en su lectura 3.
-- **Otras deducciones (inferido).** `do` vale «fo», como pedía la fila. Los números 291, 296, 361, 396, 616, 621 y quizá 916 no valen nada. El signo `xe`, a final de frase, hace de punto; también esto lo había apuntado Cyphersolver. Van en `analisis/tabla_1675_v3.py`; ningún valor anterior cambia.
+- **Otras deducciones (inferido).** `do` vale «fo», como pedía la fila; Cyphersolver lo había anotado el 27 de diciembre, al revisar el f. 660r (aviso 4392). Los números 291, 296, 361, 396, 616, 621 y quizá 916 no valen nada. El signo `xe`, a final de frase, hace de punto; también esto lo había apuntado Cyphersolver. Van en `analisis/tabla_1675_v3.py`; ningún valor anterior cambia.
 - **El f. 660r.** Cyphersolver publicó el 27 de diciembre una lectura casi completa, hecha con nuestra clave (`targets/aragon1676/medellin_reading_3.md`). La vimos después de cerrar la nuestra. Coinciden, salvo una palabra: allí se suponía «publicada» y los signos dan «pública». La nuestra lee además «forma», «ella», «criados» y «días», que allí quedaban abiertas.
+- **Corrección del papel 5.** Cyphersolver copió el f. 75v, que nosotros no habíamos mirado: la carta acaba en «obligacion de Juramento». Habíamos leído «obligado con juramento». Corregido en la lectura, con aviso.
 - **Lecturas anteriores.** Tres búsquedas en internet no dieron ninguna edición de estas cartas. NO VERIFICADO: la biografía del cardenal de Estenaga y los libros de Maura.
 
 ## Decisiones
@@ -78,5 +79,5 @@ Nueve fotos nuevas (imágenes 74-77, 496 y 662-665), con permiso de la persona u
 - Revisión por una persona experta.
 - Un segundo lector independiente para las trece cartas.
 - La segunda clave: el f. 558r-v tiene su texto en claro en los ff. 556r-557v.
-- Descargar el f. 75v (imagen 78) para cotejar los dos últimos renglones del papel 5, si la persona usuaria lo autoriza.
+- Repasar el papel 5 con la segunda copia de los signos de Cyphersolver (`medellin_transcription_3.txt`).
 - Consultar a Estenaga y a Maura: podrían citar alguna de las trece cartas.

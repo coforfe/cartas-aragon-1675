@@ -330,7 +330,7 @@ The comparison of the four papers with their copies had no sealed prediction: it
 1. Review of the reading by an expert in palaeography or in the period.
 2. A second person should copy the signs of the thirteen letters without seeing this reading.
 3. Look for these papers in studies of don Juan José de Austria and Valenzuela.
-4. Look at f. 75v, where the copy of paper 5 goes on.
+4. Go over paper 5 with the second copy of the signs made by Cyphersolver.
 5. Read the pieces in other ciphers. The one on f. 558r-v has its clear text on ff. 556r-557v: that pair could give the second key.
 
 ## Limits
