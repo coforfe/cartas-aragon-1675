@@ -45,7 +45,7 @@ El tomo guarda cartas en cifra del cardenal Pascual de Aragón. Una de ellas lle
 
 **Resultado.** 72 de 76, 0,947. De los valores vistos en el recto, 62 de 65; de los puestos por la regla de la fila, 10 de 11. Con los valores barajados, 0,024 de media y 0,145 el mejor de 1.000. **Avance.** Los cuatro fallos: `28` por «me», `2` por «e» y dos veces el signo de «que» por «qui». Sin valor, `feg` (r13) y `llo` (v14).
 
-**Límite.** Un solo lector, en el visor. La copia del vuelto se escribió con la tabla ya pensada. El f. 557v se había visto en pequeño; no contiene el pasaje. El texto en claro abrevia algunas palabras («Ex.ª», «Ant.º»), que en la cuenta van resueltas.
+**Límite.** Un solo lector, en el visor. La copia del vuelto se escribió con la tabla ya pensada. El f. 557v se había visto en pequeño; no contiene el pasaje. El texto en claro abrevia algunas palabras («Ex.ª», «Ant.º»), que en la cuenta van resueltas. La clave no es la primera: Brice Dudout había enviado la suya el mismo día, a las 04:55 UTC ([propuesta 5356](https://github.com/dbourdeau/cyphersolver/pull/5356)); la nuestra se envió a las 09:34, sin conocer aquella.
 
 **Otras hojas.** Miradas en el visor las otras cinco piezas en cifra distinta (ff. 34r, 37r-38v, 40r, 41r y 250r): ninguna usa esta tabla.
 
@@ -104,6 +104,6 @@ Nueve fotos nuevas (imágenes 74-77, 496 y 662-665), con permiso de la persona u
 
 - Revisión por una persona experta.
 - Un segundo lector independiente para las trece cartas.
-- La cifra de Medellín (ff. 34r, 37r-38v, 40r, 41r y 250r), con sus glosas de la época.
+- ~~La cifra de Medellín.~~ Brice Dudout ha enviado una clave para los ff. 33r, 37r-38v, 40r y 41r ([propuesta 5359](https://github.com/dbourdeau/cyphersolver/pull/5359), 30-12-2026). Los ff. 34r y 250r van en la misma cifra, con su texto en claro al pie.
 - Repasar el papel 5 con la segunda copia de los signos de Cyphersolver (`medellin_transcription_3.txt`).
 - Consultar a Estenaga y a Maura: podrían citar alguna de las trece cartas.

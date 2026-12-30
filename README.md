@@ -28,7 +28,7 @@ This is a historical and linguistic study. “Cipher”, “key” and “deciph
 - **The four papers agree with their copies:** between 0.97 and 0.99 out of 1. Against the copy of another paper, never more than 0.27.
 - **A fifth letter (ff. 72r-73v) agrees with its copy in 93.7% of the letters**, read with the key unchanged (27 December).
 - **The thirteen letters with no copy (December 1675 to March 1677) can be read with that key too.** In them the cardinal fears that Valenzuela may return, discusses whom the King should marry and, once Don Juan José de Austria is in power, tells how the Queen Mother is treated and complains that he is used “as a courier”. [Full reading](lectura_trece_cartas_1675_1677.en.md), a draft. The signs have been copied twice.
-- **There is a second cipher, and it has a key too.** It is that of a letter of January 1677 (f. 558r-v). The table was drawn from one side of the leaf and got 72 of 76 signs right on the other (test 2).
+- **There is a second cipher, and it has a key too.** It is that of a letter of January 1677 (f. 558r-v). The table was drawn from one side of the leaf and got 72 of 76 signs right on the other (test 2). Brice Dudout had sent in theirs earlier, made separately ([see below](#earlier-work)).
 - **In some places the cipher corrects the copy.** Where the copy says «los demas no haura dos» (there will not be two), the cipher says «los demás nonbrados» (the others named). [Full list](lectura_cartas_aragon_1675.en.md#what-the-cipher-says-and-the-copy-does-not).
 
 ### What we do not know
@@ -37,13 +37,15 @@ This is a historical and linguistic study. “Cipher”, “key” and “deciph
 - **The exact dates of the first papers.** They carry none; the first two seem to be from late October 1675 (inferred).
 - **Who the “Duke of Segorbe” is** in two of the thirteen letters. Don Pedro Antonio, the cardinal's brother, claimed that title; we have not checked whether it is he (NOT VERIFIED).
 - **What the line ends hidden by the fold say** in the thirteen letters. What we completed from the sense is in square brackets.
-- **What five other pieces of the volume say.** They are in the Count of Medellín's own cipher, or one like it (ff. 34r, 37r-38v, 40r, 41r and 250r). We have not read them.
+- **Everything the pieces in the Count of Medellín's cipher say.** For ff. 33r, 37r-38v, 40r and 41r Brice Dudout has sent in a key ([pull request 5359](https://github.com/dbourdeau/cyphersolver/pull/5359)), not yet reviewed. Ff. 34r and 250r are in the same cipher and have their text in clear at the foot (seen in the viewer).
 
 ### Earlier work
 
 Brice Dudout studied this cipher before us. In November 2026 they published on Cyphersolver a partial key and a reading in part of another page of the volume ([their notes](https://github.com/dbourdeau/cyphersolver/tree/main/targets/aragon1676)). Before making our key we had seen some 45 loose values in those notes. Ours was drawn from a different letter, sign by sign, and we did not open theirs until ours was closed; but it is not fully independent. We have found no published modern reading of these four papers, though we have not exhausted the search.
 
 Of the thirteen letters with no copy, one already had an almost complete reading: f. 660r, which Cyphersolver published on 27 December 2026 with our key ([reading 3](https://github.com/dbourdeau/cyphersolver/blob/main/targets/aragon1676/medellin_reading_3.md)). Of the other twelve we have found none. We have not been able to consult Estenaga's biography of the cardinal or Maura's books on the reign.
+
+**Our key to the second cipher (f. 558) is not the first.** Brice Dudout sent theirs to Cyphersolver on 30 December 2026 at 04:55 UTC ([pull request 5356](https://github.com/dbourdeau/cyphersolver/pull/5356)); ours was sent at 09:34 ([issue 5412](https://github.com/dbourdeau/cyphersolver/issues/5412)). The two were made separately: we had not seen theirs, and learned of it after publishing. They agree on almost every value.
 
 It is a sister project of the London letters of [1687](https://github.com/coforfe/carta-londres-1687) and [1624](https://github.com/coforfe/carta-londres-1624), the 1575 letters from [Paris](https://github.com/coforfe/carta-paris-1575) and the [Duke of Gandía](https://github.com/coforfe/carta-gandia-1575), the one from [Rome of 1573](https://github.com/coforfe/carta-roma-1573), the [letters of Charles V of 1530](https://github.com/coforfe/cartas-carlosv-1530) and the one from [Laxenburg of 1632](https://github.com/coforfe/carta-laxenburg-1632).
 
@@ -339,7 +341,7 @@ The rest of the letter is only in clear (ff. 556v-557v). It says that the King g
 - **The test.** The verso was read with that table, the reading was saved, and only then was its clear text opened: 72 of 76 signs agree (95%). With shuffled values, never more than 15%.
 - **The rule of the rows works too.** Of the 11 signs that did not occur on the recto and were deduced from their row, 10 are right.
 
-**What cannot be claimed.** That we have found a lost text: the letter is in clear in the same volume. What is new is the key. The signs were copied by a single reader, who already had the table in mind when copying the verso. And there is no photo in this section because the leaves were looked at in the viewer, without downloading them.
+**What cannot be claimed.** That we have found a lost text: the letter is in clear in the same volume. Nor that our key is the first: Brice Dudout had sent in theirs a few hours earlier ([see above](#earlier-work)). The signs were copied by a single reader, who already had the table in mind when copying the verso. And there is no photo in this section because the leaves were looked at in the viewer, without downloading them.
 
 ---
 
@@ -489,7 +491,7 @@ The first command compares hashes; the second repeats test 1; the third reads th
 ## Credits
 
 - Photographs: Biblioteca Nacional de España, *Correspondencia de Pascual de Aragón, Cardenal arzobispo de Toledo con su hermano don Pedro de Aragón*, Mss/2043 ([record](https://bnedigital.bne.es/bd/es/card?id=c2534ea7-8a02-47d4-bfb1-7e12fcc71fae)), CC BY 4.0.
-- First modern work we know of on this cipher: Brice Dudout, on [Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/aragon1676), CC BY 4.0.
+- First modern work we know of on this cipher: Brice Dudout, on [Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/aragon1676), CC BY 4.0. Theirs, too, are the first key we know of to the second cipher ([f. 558](https://github.com/dbourdeau/cyphersolver/pull/5356)) and the key to Medellín's cipher ([ff. 33-41](https://github.com/dbourdeau/cyphersolver/pull/5359)).
 
 The analyses were written and run with the help of Claude (Anthropic) as a programming assistant.
 

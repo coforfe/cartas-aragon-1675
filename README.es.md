@@ -28,7 +28,7 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 - **Los cuatro papeles coinciden con sus copias:** entre 0,97 y 0,99 sobre 1. Con la copia de otro papel, nunca más de 0,27.
 - **Una quinta carta (ff. 72r-73v) coincide con su copia en el 93,7 % de las letras**, leída con la clave sin cambiarla (27 de diciembre).
 - **Las trece cartas sin copia (diciembre de 1675 a marzo de 1677) también se leen con esa clave.** En ellas el cardenal teme que vuelva Valenzuela, comenta con quién casar al Rey y, ya con don Juan José de Austria en el poder, cuenta cómo tratan a la reina madre y se queja de que lo usan «como correo». [Lectura completa](lectura_trece_cartas_1675_1677.md), en borrador. Los signos están copiados dos veces.
-- **Hay una segunda cifra, y también tiene clave.** Es la de una carta de enero de 1677 (f. 558r-v). La tabla se sacó de una cara y acertó 72 de 76 signos en la otra (prueba 2).
+- **Hay una segunda cifra, y también tiene clave.** Es la de una carta de enero de 1677 (f. 558r-v). La tabla se sacó de una cara y acertó 72 de 76 signos en la otra (prueba 2). Brice Dudout había enviado antes la suya, hecha por separado ([véase](#trabajo-anterior)).
 - **La cifra corrige a la copia en algunos sitios.** Donde la copia dice «los demas no haura dos», la cifra dice «los demás nonbrados». [Lista completa](lectura_cartas_aragon_1675.md#lo-que-la-cifra-dice-y-la-copia-no).
 
 ### Lo que no sabemos
@@ -37,13 +37,15 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 - **Las fechas exactas de los primeros papeles.** No las llevan; los dos primeros parecen de finales de octubre de 1675 (inferido).
 - **Quién es el «duque de Segorbe»** de dos de las trece cartas. D. Pedro Antonio, el hermano del cardenal, reclamaba ese título; no hemos comprobado si es él (NO VERIFICADO).
 - **Qué dicen los renglones que tapa el pliegue** en las trece cartas. Lo completado por el sentido va entre corchetes.
-- **Qué dicen otras cinco piezas del tomo.** Van en la cifra propia del conde de Medellín, o en una parecida (ff. 34r, 37r-38v, 40r, 41r y 250r). No las hemos leído.
+- **Qué dicen del todo las piezas en la cifra del conde de Medellín.** De los ff. 33r, 37r-38v, 40r y 41r ha enviado una clave Brice Dudout ([propuesta 5359](https://github.com/dbourdeau/cyphersolver/pull/5359)), sin revisar todavía. Los ff. 34r y 250r van en la misma cifra y llevan su texto en claro al pie (visto en el visor).
 
 ### Trabajo anterior
 
 Brice Dudout estudió antes esta cifra. En noviembre de 2026 publicó en Cyphersolver una clave parcial y la lectura en parte de otra página del tomo ([sus notas](https://github.com/dbourdeau/cyphersolver/tree/main/targets/aragon1676)). Antes de hacer nuestra clave habíamos visto en esas notas unos 45 valores sueltos. La nuestra se sacó de otra carta, signo a signo, y no abrimos la suya hasta tenerla cerrada; pero no es del todo independiente. No hemos encontrado ninguna lectura moderna publicada de estos cuatro papeles, sin agotar la búsqueda.
 
 De las trece cartas sin copia, una tenía ya una lectura casi completa: la del f. 660r, que Cyphersolver publicó el 27 de diciembre de 2026 con nuestra clave ([lectura 3](https://github.com/dbourdeau/cyphersolver/blob/main/targets/aragon1676/medellin_reading_3.md)). De las otras doce no hemos encontrado ninguna. No hemos podido consultar la biografía del cardenal escrita por Estenaga ni los libros de Maura sobre el reinado.
+
+**La clave de la segunda cifra (f. 558) no es la primera.** Brice Dudout envió la suya a Cyphersolver el 30 de diciembre de 2026 a las 04:55 UTC ([propuesta 5356](https://github.com/dbourdeau/cyphersolver/pull/5356)); la nuestra se envió a las 09:34 ([aviso 5412](https://github.com/dbourdeau/cyphersolver/issues/5412)). Las dos se hicieron por separado: no habíamos visto la suya, y lo supimos después de publicar. Coinciden en casi todos los valores.
 
 Es un proyecto hermano de las cartas de Londres de [1687](https://github.com/coforfe/carta-londres-1687) y [1624](https://github.com/coforfe/carta-londres-1624), de las de 1575 de [París](https://github.com/coforfe/carta-paris-1575) y del [duque de Gandía](https://github.com/coforfe/carta-gandia-1575), de la de [Roma de 1573](https://github.com/coforfe/carta-roma-1573), de las [cartas de Carlos V de 1530](https://github.com/coforfe/cartas-carlosv-1530) y de la de [Laxenburg de 1632](https://github.com/coforfe/carta-laxenburg-1632).
 
@@ -339,7 +341,7 @@ El resto de la carta solo está en claro (ff. 556v-557v). Dice que el Rey anda �
 - **La prueba.** Se leyó el vuelto con esa tabla, se guardó la lectura y después se abrió su texto en claro: coinciden 72 de 76 signos (95 %). Con los valores barajados, nunca más del 15 %.
 - **La regla de las filas también acierta.** De los 11 signos que no salían en el recto y se dedujeron por la fila, 10 están bien.
 
-**Lo que no se puede afirmar.** Que hayamos descubierto un texto perdido: la carta está en claro en el mismo tomo. Lo nuevo es la clave. La copia de los signos es de un solo lector, que ya tenía la tabla en la cabeza al copiar el vuelto. Y no hay foto en este apartado porque las hojas se miraron en el visor, sin descargarlas.
+**Lo que no se puede afirmar.** Que hayamos descubierto un texto perdido: la carta está en claro en el mismo tomo. Tampoco que nuestra clave sea la primera: Brice Dudout había enviado la suya unas horas antes ([más arriba](#trabajo-anterior)). La copia de los signos es de un solo lector, que ya tenía la tabla en la cabeza al copiar el vuelto. Y no hay foto en este apartado porque las hojas se miraron en el visor, sin descargarlas.
 
 ---
 
@@ -489,7 +491,7 @@ La primera orden compara huellas; la segunda repite la prueba 1; la tercera lee 
 ## Créditos
 
 - Fotografías: Biblioteca Nacional de España, *Correspondencia de Pascual de Aragón, Cardenal arzobispo de Toledo con su hermano don Pedro de Aragón*, Mss/2043 ([ficha](https://bnedigital.bne.es/bd/es/card?id=c2534ea7-8a02-47d4-bfb1-7e12fcc71fae)), CC BY 4.0.
-- Primer trabajo moderno que conocemos sobre esta cifra: Brice Dudout, en [Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/aragon1676), CC BY 4.0.
+- Primer trabajo moderno que conocemos sobre esta cifra: Brice Dudout, en [Cyphersolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/aragon1676), CC BY 4.0. También es suya la primera clave que conocemos de la segunda cifra ([f. 558](https://github.com/dbourdeau/cyphersolver/pull/5356)) y la de la cifra de Medellín ([ff. 33-41](https://github.com/dbourdeau/cyphersolver/pull/5359)).
 
 Los análisis se escribieron y ejecutaron con ayuda de Claude (Anthropic) como asistente de programación.
 
