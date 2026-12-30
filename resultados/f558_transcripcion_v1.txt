@@ -1,0 +1,39 @@
+# F. 558r-v, segunda cifra del tomo. Copia de los signos en el visor de la BNE (245 % y 420 %), 2026-12-30.
+# «...» = palabras en claro. ? = signo dudoso. | = cortado por el pliegue. Un solo lector.
+# Nombres: δ = s cerrada como un 8 abierto; s = s con barra arriba; L = L con rasgo; đ = d con lazo; ɔ = c vuelta;
+#          24+ = «24» con dos trazos; ‡‡ = signo doble cruzado; ‡ = signo sencillo cruzado; 20ɔ = 20 seguido de c vuelta.
+# F. 558r (imagen 561, derecha): PARTE DE TRABAJO
+r01	p q mor «respondio que daria» ɔ 9 δ m
+r02	13 tec r n B L «a lo que representava»
+r03	«el» ɔ gi δ 9 tec q 18 đ n lo gi L q
+r04	«que estava aguardando a» q 20ɔ toc r δ?
+r05	lo L r «para tomar resolucion en»
+r06	«todo acudieron al» 163 «y estado con» 30 3 δ
+r07	«porque le devian que avian muchas cosas»
+r08	«contra la» 13 21 32 ix tac o p n fe
+r09	ip L đ chi n 24+ «y me dio el» 39
+r10	31 gi L q «que le representa» go r «dixe»
+r11	«era» 30 p toc tec fo đ 2 ga 13 fe
+r12	đ «que no avia tal, lleve el» 29 31
+r13	gi L q 24+ q feg tuc ‡‡ tec 29 tic
+r14	ax «para que le» fe 13 p ep L q mor
+r15	«que io escrivia a» 29 tic ax ip toc
+r16	ix L «(como lo echo y el» tuc ‡‡ tec
+r17	L q xa 24+ up ‡ q? s 22 «) este con»
+r18	«cuydado y que en ningun caso» up
+# F. 558v (imagen 562, izquierda): PARTE APARTADA
+v01	p n p fe r n 13 L ix p q
+v02	toc r L 21 cho ix δ tec cho |
+v03	toc «dieren ocasion, al» 163 «tocan»|
+v04	«al» L 13 r 32 ix tac o «,» p q 163
+v05	«terna quieto su animo estando V»|
+v06	«aqui que le asegure podra tenerle, di»|
+v07	«a» 28 tic ax «ninguna se devia» 28 |
+v08	che ex 9 2 q mor «para con»
+v09	fa mor ax «en lo que avra respon»
+v10	«dido, diciendole que ia savia lo» 13 r ‡‡
+v11	cho «que estava todo esto y» fa lo ix |
+v12	«que temian con el» 20ɔ toc r s lo L 21 |
+v13	«que era fuerza» L 3 lo L 9 tac 9 24+ ‡‡
+v14	xi ix p ep «para que con su» llo? ep ‡‡
+v15	p cha
