@@ -4,7 +4,7 @@
 
 **Parte de la serie [Cartas en clave, 1523-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1675).
 
-> **Estado: la clave está reconstruida y comprobada, y se leen los cuatro papeles del principio, otra carta y trece más que no tienen copia en claro.** Los primeros no eran textos perdidos: el mismo tomo guarda una copia en claro de cada uno, hecha en la época. Los leímos antes de verla, y coincide. Falta que lo revise una persona experta. [Aquí está la lectura](lectura_cartas_aragon_1675.md).
+> **Estado: la clave está reconstruida y comprobada, y se leen los cuatro papeles del principio, otra carta y trece más que no tienen copia en claro. Una carta en otra cifra tiene ya también su clave.** Los primeros no eran textos perdidos: el mismo tomo guarda una copia en claro de cada uno, hecha en la época. Los leímos antes de verla, y coincide. Falta que lo revise una persona experta. [Aquí está la lectura](lectura_cartas_aragon_1675.md).
 
 **Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dicen](#qué-dicen-los-papeles-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
@@ -28,6 +28,7 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 - **Los cuatro papeles coinciden con sus copias:** entre 0,97 y 0,99 sobre 1. Con la copia de otro papel, nunca más de 0,27.
 - **Una quinta carta (ff. 72r-73v) coincide con su copia en el 93,7 % de las letras**, leída con la clave sin cambiarla (27 de diciembre).
 - **Las trece cartas sin copia (diciembre de 1675 a marzo de 1677) también se leen con esa clave.** En ellas el cardenal teme que vuelva Valenzuela, comenta con quién casar al Rey y, ya con don Juan José de Austria en el poder, cuenta cómo tratan a la reina madre y se queja de que lo usan «como correo». [Lectura completa](lectura_trece_cartas_1675_1677.md), en borrador. Los signos están copiados dos veces.
+- **Hay una segunda cifra, y también tiene clave.** Es la de una carta de enero de 1677 (f. 558r-v). La tabla se sacó de una cara y acertó 72 de 76 signos en la otra (prueba 2).
 - **La cifra corrige a la copia en algunos sitios.** Donde la copia dice «los demas no haura dos», la cifra dice «los demás nonbrados». [Lista completa](lectura_cartas_aragon_1675.md#lo-que-la-cifra-dice-y-la-copia-no).
 
 ### Lo que no sabemos
@@ -36,7 +37,7 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 - **Las fechas exactas de los primeros papeles.** No las llevan; los dos primeros parecen de finales de octubre de 1675 (inferido).
 - **Quién es el «duque de Segorbe»** de dos de las trece cartas. D. Pedro Antonio, el hermano del cardenal, reclamaba ese título; no hemos comprobado si es él (NO VERIFICADO).
 - **Qué dicen los renglones que tapa el pliegue** en las trece cartas. Lo completado por el sentido va entre corchetes.
-- **Qué dicen seis piezas del tomo escritas en otras cifras.** No las hemos leído.
+- **Qué dicen otras cinco piezas del tomo.** Van en la cifra propia del conde de Medellín, o en una parecida (ff. 34r, 37r-38v, 40r, 41r y 250r). No las hemos leído.
 
 ### Trabajo anterior
 
@@ -189,6 +190,19 @@ Es un borrador, con los signos copiados dos veces. «[ ]» es lo que tapa el pli
 Con lo que da la clave renglón a renglón: [lectura en español](lectura_trece_cartas_1675_1677.md) · [en inglés](lectura_trece_cartas_1675_1677.en.md).
 
 <!-- clave -->
+### La carta en otra cifra (f. 558r-v), enero de 1677
+
+Es de un hermano del cardenal, quizá D. Pedro Antonio (inferido), y habla del prior de El Escorial, que se queja al nuncio por la inmunidad de la Iglesia. Debe de ser el conflicto por Valenzuela, que se había refugiado en el monasterio (inferido). En **negrita**, lo que va en cifra; entre corchetes, lo que falta o tapa el pliegue.
+
+| Español | Inglés |
+|:---|:---|
+| [Mi Señor y mi Hermano:] **El Rey** respondió que daría **providencia** a lo que representavan. **El Prior del Escurial**, que estava aguardando a**l Señor don Juan** para tomar resolución en todo, acudieron al **Nuncio**; y [h]a estado con**migo**, porque le decían que avían muchas cosas contra la **inmunidad eclesiástica**. | [My Lord and my Brother:] **The King** answered that he would **see to** what they put to him. **The Prior of the Escorial**, who was waiting for **the lord don Juan** before deciding anything, and the others, went to the **Nuncio**; and he has been with **me**, because they were telling him that many things had been done against the **immunity of the Church**. |
+| Y me dio el **memorial** que le [presenta]**ron**. Díxele era **miedo de los frayles**, que no avía tal. Llevé el **memorial al Duque de Medina** para que le **leyese al Rey**, y que yo escrivía a **Medina Sidonia** (como lo e echo, y el **Duque de Alva a su hijo**) esté con cuydado, | And he gave me the **petition** they had handed him. I told him it was **the friars' fear**, that there was no such thing. I took the **petition to the Duke of Medina** so that he would **read it to the King**, and said that I was writing to **Medina Sidonia** (as I have done, and the **Duke of Alba to his son**) to take care, |
+| y que en ningún caso **su ecelencia ni el** [Señor] **don Antonio de To**[le]**do** diesen ocasión al **Nuncio** tocante a **la inmunidad**. **El Nuncio** [me dijo] terná quieto su ánimo estando V. [Em.] aquí; que le asegure podrá tenerle [quieto]. | and that in no case should **His Excellency or** [the lord] **don Antonio de Toledo** give the **Nuncio** any occasion as to **the immunity**. **The Nuncio** [told me] he will keep his mind at rest if Your [Eminence] is here; that I may assure you he can keep it [at rest]. |
+| Dí[xe] a **Medina** juzgava se devía **mantener el Rey** para con **la Reyna** en lo que avrá respon[di]do, diciéndole que ya savrá lo **inquieto** que estava todo esto, y **la uni**[ón] que tenían con el **Señor don Juan**, [y] que era fuerza **aguardar a que viniese**, para que con su [cons…] **se quieta**[se]… | I told **Medina** that I thought **the King should hold firm** with **the Queen** in what he will have answered, telling her that she must know by now how **unquiet** all this was, and **the union** they had with **the lord don Juan**, [and] that they had to **wait until he came**, so that with his [couns…] things **would grow quiet**… |
+
+El resto de la carta solo está en claro (ff. 556v-557v). Dice que el Rey anda «dando bueltas» por las galerías del Retiro y que hace falta que llegue don Juan. No lleva fecha. Don Juan entró en Madrid el 23 de enero de 1677 ([Wikipedia](https://es.wikipedia.org/wiki/Fernando_de_Valenzuela); [Baret](https://fr.wikisource.org/wiki/Le_Favori_d%E2%80%99une_reine_-_Don_Ferdinand_de_Valenzuela) dice el 25), así que se escribió antes (inferido). Baret nombra a Medina Sidonia y a Antonio de Toledo, hijo del duque de Alba, en el asalto, y cuenta que el prior excomulgó a los asaltantes.
+
 ## La clave y el sistema de cifrado
 
 **Qué sistema es.** Un **silabario con letras**. Cada signo vale por una letra o por una sílaba de consonante y vocal. No hay lista de palabras: solo tienen signo propio «que» y los tratamientos «V. E.» y «V. Em.». Las palabras van seguidas, sin separar. Algunos números de tres cifras no valen nada.
@@ -263,9 +277,69 @@ Con lo que da la clave renglón a renglón: [lectura en español](lectura_trece_
 
 <!-- /clave -->
 
+### La clave de la otra cifra (f. 558r-v)
+
+**Qué sistema es.** También un silabario con letras, pero con otra tabla, y mezclado con palabras en claro. Tres palabras tienen signo propio: Rey, Señor y Nuncio.
+
+**Cuál es la clave.** La hemos reconstruido con el f. 558r y su texto en claro. Va por filas: la sílaba escrita cambia la consonante y conserva la vocal. Se escribe `tac`, `tec`, `tic` y se lee «da», «de», «di»; se escribe `ax`, `ex`, `ix` y se lee «na», «ne», «ni».
+
+| | a | e | i | o | u |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| **d** | `tac` | `tec` | `tic` | `toc` | `tuc` |
+| **r** | `ga` | `ge`\* | `gi` | `go` | `gu`\* |
+| **l** | `fa` | `fe` | `fi`\* | `fo` | `fu`\* |
+| **t** | `cha` | `che` | `chi` | `cho` | `chu`\* |
+| **s** | `ap`\* | `ep` | `ip` | `op`\* | `up` |
+| **n** | `ax` | `ex` | `ix` | `ox`\* | `ux`\* |
+| **m** | `28` | `29`, `39` | `30` | `31` | `32` |
+| **v** | `xa` | `xe`\* | `xi` | `xo`\* | `xu`\* |
+
+\* No sale en esta carta: la pone la regla de la fila (inferido).
+
+| Vale | Signo |
+|:---:|:---|
+| **a** | una L con rasgo; un 24 con dos trazos |
+| **c** | `n` |
+| **d** | `o` |
+| **e** | `p`; `18` |
+| **f** | `2` |
+| **g** | `3` |
+| **h** | un palo cruzado |
+| **i** | `13`; una B grande |
+| **j** | una s con barra |
+| **l** | `q` |
+| **n** | `r`; `21` |
+| **o** | un 8 abierto; `22` |
+| **p** | una c vuelta |
+| **r** | `9` |
+| **s** | una d con lazo |
+| **u** | `10` (parece «lo») |
+| **v** | `m` |
+| **que, qui** | dos palos cruzados |
+| **Rey** | `mor` |
+| **Señor** | `20` y una c vuelta |
+| **Nuncio** | `163` |
+
+**Un ejemplo.** `13 21 32 ix tac o` = i-n-mu-ni-da-d, «inmunidad».
+
+**Cuánta seguridad hay.** La tabla se cerró con el recto y se probó en el vuelto antes de abrir su texto en claro: 72 de 76 signos bien ([prueba 2](#todas-las-pruebas-en-orden)). Quedan dos signos sin leer. El número `28` vale «ma», pero en «Medina» está puesto por «me»; el `2` vale «f» en «frayles» y parece una «e» en «el Rey». No hemos visto esta cifra en ninguna otra hoja del tomo.
+
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Una segunda clave: la carta del f. 558 · 30 de diciembre de 2026
+
+**En una frase:** el tomo guarda una carta en otra cifra, y ya tenemos su clave, comprobada en una página apartada.
+
+- **De qué trata.** Del conflicto de El Escorial, en enero de 1677 (la fecha es inferida). El prior y los frailes acuden al nuncio por la «inmunidad eclesiástica», y el hermano del cardenal le quita importancia: «era miedo de los frayles».
+- **Cómo se ha hecho.** La carta está en cifra en el f. 558 y en claro, de la misma mano, en los ff. 556r-556v. La tabla sale solo del recto.
+- **La prueba.** Se leyó el vuelto con esa tabla, se guardó la lectura y después se abrió su texto en claro: coinciden 72 de 76 signos (95 %). Con los valores barajados, nunca más del 15 %.
+- **La regla de las filas también acierta.** De los 11 signos que no salían en el recto y se dedujeron por la fila, 10 están bien.
+
+**Lo que no se puede afirmar.** Que hayamos descubierto un texto perdido: la carta está en claro en el mismo tomo. Lo nuevo es la clave. La copia de los signos es de un solo lector, que ya tenía la tabla en la cabeza al copiar el vuelto. Y no hay foto en este apartado porque las hojas se miraron en el visor, sin descargarlas.
 
 ---
 
@@ -342,6 +416,7 @@ Con lo que da la clave renglón a renglón: [lectura en español](lectura_trece_
 | N.º | Pregunta | Resultado |
 |:---:|:---|:---|
 | 1 | ¿Lee la clave cerrada una página apartada (ff. 136v-137r)? | **Sí.** Con valor, 98,8 % de los signos (se pedía 95 %); coincidencia con la solución del margen, 0,989 (se pedía 0,90; la mejor de 1.000 tablas al azar, 0,329) |
+| 2 | ¿Lee la tabla del f. 558r, en la otra cifra, la cara de atrás? | **Sí.** 72 de 76 signos, 0,947 (se pedía 0,80); con los valores barajados, 0,024 de media y 0,145 la mejor de 1.000 |
 
 La comparación de los cuatro papeles con sus copias no llevaba predicción sellada: es una comprobación hecha después.
 
@@ -351,7 +426,7 @@ La comparación de los cuatro papeles con sus copias no llevaba predicción sell
 2. Que una persona copie los signos de las trece cartas sin ver esta lectura. La segunda copia que hay es de lectores automáticos.
 3. Buscar estos papeles en los estudios sobre don Juan José de Austria y Valenzuela.
 4. Repasar el papel 5 con la segunda copia de los signos que hizo Cyphersolver.
-5. Leer las piezas en otras cifras. La del f. 558r-v tiene su texto en claro en los ff. 556r-557v: con ese par se podría sacar la segunda clave.
+5. Leer las cinco piezas que van en la cifra de Medellín. Varias llevan glosas de la época.
 
 ## Límites
 
@@ -359,6 +434,7 @@ La comparación de los cuatro papeles con sus copias no llevaba predicción sell
 - Tres renglones del f. 50v se copiaron después de ver la copia en claro: faltaban por un recorte mal hecho. También se corrigieron después dos signos del segundo papel.
 - Las copias de los ff. 32v, 48r y 49r se leyeron en el visor, sin descargar las fotos.
 - **Las trece cartas:** se copiaron en el visor, sin descargar las fotos, y conociendo ya la clave. La segunda copia es ciega, pero la hicieron lectores automáticos, y las diferencias las resolvió quien conocía la clave. Lo que va en claro solo está copiado en parte. Palabra por palabra, 1.379 de 1.554 (88,7 %) salen enteras de los signos.
+- **La carta del f. 558:** un solo lector, en el visor, y sin segunda copia. El pliegue corta algunos finales de renglón del vuelto.
 - La predicción se guardó en el historial antes que el resultado, pero ese historial se hizo en el ordenador del autor.
 
 ## Dónde leer los resultados
@@ -381,6 +457,9 @@ La comparación de los cuatro papeles con sus copias no llevaba predicción sell
 | [`resultados/copias_trece_acuerdo.txt`](resultados/copias_trece_acuerdo.txt) | En cuánto coinciden las copias, con todas las diferencias |
 | `resultados/trece_cartas_literal.txt`, `…_control.txt` | Lo que da la clave en ellas y la comparación con claves barajadas |
 | `resultados/lectura_estricta_recuento.txt`, `…_huecos.tsv` | Cuántas palabras salen enteras de los signos y qué se ve de las demás |
+| [`resultados/f558_transcripcion_v1.txt`](resultados/f558_transcripcion_v1.txt), `f558_claro_v1.txt`, `f558_lectura_v1.txt`, `f558_decisiones_v1.tsv` | La carta del f. 558: los signos, el texto en claro, lo que da la tabla y las dudas |
+| [`resultados/f558_prediccion_v1.md`](resultados/f558_prediccion_v1.md), `f558_reserva_v1.md`, `f558_comprobacion_v1.txt` | La prueba 2: lo que se esperaba, qué se apartó y la cuenta |
+| [`analisis/tabla_f558_v1.py`](analisis/tabla_f558_v1.py) | La clave cerrada de la otra cifra |
 | [`resultados/transcripcion_v1_trabajo.txt`](resultados/transcripcion_v1_trabajo.txt) | La página de la que sale la clave, con su margen |
 | [`resultados/prediccion_1.md`](resultados/prediccion_1.md) | Lo que se esperaba de la prueba 1, escrito antes |
 | [`analisis/tabla_1675.py`](analisis/tabla_1675.py) | La clave cerrada con que se hizo la prueba |
@@ -401,9 +480,11 @@ python3 -I analisis/cotejar_img496.py .
 python3 -I analisis/trece_cartas.py .
 python3 -I analisis/control_trece_cartas.py . quijote.txt
 python3 -I analisis/contar_lectura_estricta.py .
+python3 -I analisis/leer_f558.py .
+python3 -I analisis/comprobar_f558.py .
 ```
 
-La primera orden compara huellas; la segunda repite la prueba 1; la tercera lee los cuatro papeles y los compara con sus copias; la cuarta coteja la lectura con la clave, letra a letra. Las dos siguientes comparan la segunda tanda con sus textos en claro; a la segunda de ellas se le puede dar como segundo argumento la lectura de Cyphersolver (las líneas de letras de su `targets/aragon1676/decryption.txt`). Las dos últimas componen la lectura de las trece cartas y repiten su control; `quijote.txt` es el [*Quijote* de Project Gutenberg](https://www.gutenberg.org/ebooks/2000) en texto. La transcripción la hizo un modelo mirando las imágenes, así que no se repite con un script.
+La primera orden compara huellas; la segunda repite la prueba 1; la tercera lee los cuatro papeles y los compara con sus copias; la cuarta coteja la lectura con la clave, letra a letra. Las dos siguientes comparan la segunda tanda con sus textos en claro; a la segunda de ellas se le puede dar como segundo argumento la lectura de Cyphersolver (las líneas de letras de su `targets/aragon1676/decryption.txt`). `leer_f558.py` lee la carta del f. 558 y `comprobar_f558.py` repite la prueba 2. Las tres anteriores componen la lectura de las trece cartas, repiten su control y cuentan las palabras; `quijote.txt` es el [*Quijote* de Project Gutenberg](https://www.gutenberg.org/ebooks/2000) en texto. La transcripción la hizo un modelo mirando las imágenes, así que no se repite con un script.
 
 ## Créditos
 

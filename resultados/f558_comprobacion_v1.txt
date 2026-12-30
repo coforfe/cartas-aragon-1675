@@ -1,0 +1,5 @@
+signos 77; con valor 76; aciertos 72; proporcion 0.947 (pasa con 0,80)
+  vistos en el f. 558r: 62 de 65
+  puestos por la fila: 10 de 11
+fallos: v07 28: tabla ma, claro me; v08 2: tabla f, claro e; v10 ‡‡: tabla que, claro qui; v14 ‡‡: tabla que, claro qui
+control, valores barajados: media 0.024; maximo de 1000 0.145

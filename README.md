@@ -4,7 +4,7 @@
 
 **Part of the series [Letters in cipher, 1523-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.md).** It gathers all the letters in historical order, with [the context and the people of this one](https://github.com/coforfe/cartas-cifradas/blob/main/README.md#carta-1675).
 
-> **Status: the key has been reconstructed and tested, and it reads the first four papers, another letter and thirteen more that have no clear copy.** The first papers were not lost texts: the same volume keeps a clear copy of each, made at the time. We read them before seeing it, and it agrees. The work still needs review by an expert. [Here is the reading](lectura_cartas_aragon_1675.en.md).
+> **Status: the key has been reconstructed and tested, and it reads the first four papers, another letter and thirteen more that have no clear copy. A letter in another cipher now has its key too.** The first papers were not lost texts: the same volume keeps a clear copy of each, made at the time. We read them before seeing it, and it agrees. The work still needs review by an expert. [Here is the reading](lectura_cartas_aragon_1675.en.md).
 
 **Go to:** [Context and people](#historical-context-and-people) · [What they say](#what-the-papers-say-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [What next](#what-next) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
 
@@ -28,6 +28,7 @@ This is a historical and linguistic study. “Cipher”, “key” and “deciph
 - **The four papers agree with their copies:** between 0.97 and 0.99 out of 1. Against the copy of another paper, never more than 0.27.
 - **A fifth letter (ff. 72r-73v) agrees with its copy in 93.7% of the letters**, read with the key unchanged (27 December).
 - **The thirteen letters with no copy (December 1675 to March 1677) can be read with that key too.** In them the cardinal fears that Valenzuela may return, discusses whom the King should marry and, once Don Juan José de Austria is in power, tells how the Queen Mother is treated and complains that he is used “as a courier”. [Full reading](lectura_trece_cartas_1675_1677.en.md), a draft. The signs have been copied twice.
+- **There is a second cipher, and it has a key too.** It is that of a letter of January 1677 (f. 558r-v). The table was drawn from one side of the leaf and got 72 of 76 signs right on the other (test 2).
 - **In some places the cipher corrects the copy.** Where the copy says «los demas no haura dos» (there will not be two), the cipher says «los demás nonbrados» (the others named). [Full list](lectura_cartas_aragon_1675.en.md#what-the-cipher-says-and-the-copy-does-not).
 
 ### What we do not know
@@ -36,7 +37,7 @@ This is a historical and linguistic study. “Cipher”, “key” and “deciph
 - **The exact dates of the first papers.** They carry none; the first two seem to be from late October 1675 (inferred).
 - **Who the “Duke of Segorbe” is** in two of the thirteen letters. Don Pedro Antonio, the cardinal's brother, claimed that title; we have not checked whether it is he (NOT VERIFIED).
 - **What the line ends hidden by the fold say** in the thirteen letters. What we completed from the sense is in square brackets.
-- **What six pieces of the volume written in other ciphers say.** We have not read them.
+- **What five other pieces of the volume say.** They are in the Count of Medellín's own cipher, or one like it (ff. 34r, 37r-38v, 40r, 41r and 250r). We have not read them.
 
 ### Earlier work
 
@@ -189,6 +190,19 @@ This is a draft, with the signs copied twice. “[ ]” is what the fold hides, 
 With what the key gives line by line: [reading in English](lectura_trece_cartas_1675_1677.en.md) · [in Spanish](lectura_trece_cartas_1675_1677.md).
 
 <!-- clave -->
+### The letter in another cipher (f. 558r-v), January 1677
+
+It is from a brother of the cardinal, perhaps Don Pedro Antonio (inferred), and speaks of the prior of the Escorial, who is complaining to the nuncio over the immunity of the Church. It must be the conflict over Valenzuela, who had taken refuge in the monastery (inferred). In **bold**, what is in cipher; in square brackets, what is missing or hidden by the fold.
+
+| Spanish | English |
+|:---|:---|
+| [Mi Señor y mi Hermano:] **El Rey** respondió que daría **providencia** a lo que representavan. **El Prior del Escurial**, que estava aguardando a**l Señor don Juan** para tomar resolución en todo, acudieron al **Nuncio**; y [h]a estado con**migo**, porque le decían que avían muchas cosas contra la **inmunidad eclesiástica**. | [My Lord and my Brother:] **The King** answered that he would **see to** what they put to him. **The Prior of the Escorial**, who was waiting for **the lord don Juan** before deciding anything, and the others, went to the **Nuncio**; and he has been with **me**, because they were telling him that many things had been done against the **immunity of the Church**. |
+| Y me dio el **memorial** que le [presenta]**ron**. Díxele era **miedo de los frayles**, que no avía tal. Llevé el **memorial al Duque de Medina** para que le **leyese al Rey**, y que yo escrivía a **Medina Sidonia** (como lo e echo, y el **Duque de Alva a su hijo**) esté con cuydado, | And he gave me the **petition** they had handed him. I told him it was **the friars' fear**, that there was no such thing. I took the **petition to the Duke of Medina** so that he would **read it to the King**, and said that I was writing to **Medina Sidonia** (as I have done, and the **Duke of Alba to his son**) to take care, |
+| y que en ningún caso **su ecelencia ni el** [Señor] **don Antonio de To**[le]**do** diesen ocasión al **Nuncio** tocante a **la inmunidad**. **El Nuncio** [me dijo] terná quieto su ánimo estando V. [Em.] aquí; que le asegure podrá tenerle [quieto]. | and that in no case should **His Excellency or** [the lord] **don Antonio de Toledo** give the **Nuncio** any occasion as to **the immunity**. **The Nuncio** [told me] he will keep his mind at rest if Your [Eminence] is here; that I may assure you he can keep it [at rest]. |
+| Dí[xe] a **Medina** juzgava se devía **mantener el Rey** para con **la Reyna** en lo que avrá respon[di]do, diciéndole que ya savrá lo **inquieto** que estava todo esto, y **la uni**[ón] que tenían con el **Señor don Juan**, [y] que era fuerza **aguardar a que viniese**, para que con su [cons…] **se quieta**[se]… | I told **Medina** that I thought **the King should hold firm** with **the Queen** in what he will have answered, telling her that she must know by now how **unquiet** all this was, and **the union** they had with **the lord don Juan**, [and] that they had to **wait until he came**, so that with his [couns…] things **would grow quiet**… |
+
+The rest of the letter is only in clear (ff. 556v-557v). It says that the King goes “dando bueltas” (round and round) the galleries of the Retiro and that Don Juan is badly needed. It has no date. Don Juan entered Madrid on 23 January 1677 ([Wikipedia, in Spanish](https://es.wikipedia.org/wiki/Fernando_de_Valenzuela); [Baret, in French](https://fr.wikisource.org/wiki/Le_Favori_d%E2%80%99une_reine_-_Don_Ferdinand_de_Valenzuela), says the 25th), so it was written before that (inferred). Baret names Medina Sidonia and Antonio de Toledo, son of the Duke of Alba, in the assault, and tells that the prior excommunicated the attackers.
+
 ## The key and the cipher system
 
 **What system it is.** A **syllabary with letters**. Each sign stands for a letter or for a syllable of consonant and vowel. There is no list of words: only “que” and the forms of address “V. E.” (Your Excellency) and “V. Em.” (Your Eminence) have a sign of their own. The words run on, with no gaps. Some three-figure numbers mean nothing.
@@ -259,13 +273,73 @@ With what the key gives line by line: [reading in English](lectura_trece_cartas_
 
 *Folio 28r: “I have seen what Your Excellency tells me, and I have obeyed you by saying yesterday that I was going to Madrid”. In red, the value of each sign. Photo: Biblioteca Nacional de España, Mss/2043, CC BY 4.0; cropped, with the values added.*
 
-**How certain it is.** The table was closed with one page and worked on the next. Three values were added later, with the papers in view: `9` (m), which occurs only 1 time, `278`, and the “bu” of `cu`. The thirteen letters added `ge~` (ñe) and 10 numbers that mean nothing (inferred). No earlier value has changed.
+**How certain it is.** The table was closed with one page and worked on the next. Three values were added later, with the papers in view: `9` (m), which occurs only 1 time, `278`, and the “bu” of `cu`. The thirteen letters added `44`, a second sign for “que”, and 10 numbers that mean nothing (inferred). No earlier value has changed.
 
 <!-- /clave -->
+
+### The key to the other cipher (f. 558r-v)
+
+**What system it is.** Also a syllabary with letters, but with a different table, and mixed with words in clear. Three words have a sign of their own: Rey (King), Señor (lord) and Nuncio.
+
+**What the key is.** We reconstructed it from f. 558r and its clear text. It goes by rows: the written syllable changes its consonant and keeps its vowel. One writes `tac`, `tec`, `tic` and reads “da”, “de”, “di”; one writes `ax`, `ex`, `ix` and reads “na”, “ne”, “ni”.
+
+| | a | e | i | o | u |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| **d** | `tac` | `tec` | `tic` | `toc` | `tuc` |
+| **r** | `ga` | `ge`\* | `gi` | `go` | `gu`\* |
+| **l** | `fa` | `fe` | `fi`\* | `fo` | `fu`\* |
+| **t** | `cha` | `che` | `chi` | `cho` | `chu`\* |
+| **s** | `ap`\* | `ep` | `ip` | `op`\* | `up` |
+| **n** | `ax` | `ex` | `ix` | `ox`\* | `ux`\* |
+| **m** | `28` | `29`, `39` | `30` | `31` | `32` |
+| **v** | `xa` | `xe`\* | `xi` | `xo`\* | `xu`\* |
+
+\* Not found in this letter: it is supplied by the rule of the row (inferred).
+
+| Value | Sign |
+|:---:|:---|
+| **a** | an L with a stroke; a 24 with two strokes |
+| **c** | `n` |
+| **d** | `o` |
+| **e** | `p`; `18` |
+| **f** | `2` |
+| **g** | `3` |
+| **h** | a crossed stem |
+| **i** | `13`; a large B |
+| **j** | an s with a bar |
+| **l** | `q` |
+| **n** | `r`; `21` |
+| **o** | an open 8; `22` |
+| **p** | a reversed c |
+| **r** | `9` |
+| **s** | a d with a loop |
+| **u** | `10` (looks like “lo”) |
+| **v** | `m` |
+| **que, qui** | two crossed stems |
+| **Rey** | `mor` |
+| **Señor** | `20` and a reversed c |
+| **Nuncio** | `163` |
+
+**An example.** `13 21 32 ix tac o` = i-n-mu-ni-da-d, “inmunidad” (immunity).
+
+**How certain it is.** The table was closed with the recto and tested on the verso before opening its clear text: 72 of 76 signs right ([test 2](#all-the-tests-in-order)). Two signs remain unread. The number `28` stands for “ma”, but in “Medina” it is used for “me”; `2` stands for “f” in “frayles” and looks like an “e” in “el Rey”. We have not seen this cipher on any other leaf of the volume.
 
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections are kept below, as they were written.*
+
+---
+
+### A second key: the letter on f. 558 · 30 December 2026
+
+**In one sentence:** the volume holds a letter in another cipher, and we now have its key, tested on a page set aside.
+
+- **What it is about.** The conflict at the Escorial, in January 1677 (the date is inferred). The prior and the friars go to the nuncio over the “immunity of the Church”, and the cardinal's brother brushes it aside: “era miedo de los frayles” (it was the friars' fear).
+- **How it was done.** The letter is in cipher on f. 558 and in clear, in the same hand, on ff. 556r-556v. The table comes from the recto alone.
+- **The test.** The verso was read with that table, the reading was saved, and only then was its clear text opened: 72 of 76 signs agree (95%). With shuffled values, never more than 15%.
+- **The rule of the rows works too.** Of the 11 signs that did not occur on the recto and were deduced from their row, 10 are right.
+
+**What cannot be claimed.** That we have found a lost text: the letter is in clear in the same volume. What is new is the key. The signs were copied by a single reader, who already had the table in mind when copying the verso. And there is no photo in this section because the leaves were looked at in the viewer, without downloading them.
 
 ---
 
@@ -342,6 +416,7 @@ With what the key gives line by line: [reading in English](lectura_trece_cartas_
 | No. | Question | Result |
 |:---:|:---|:---|
 | 1 | Does the closed key read a page set aside (ff. 136v-137r)? | **Yes.** Signs with a value, 98.8 % (95 % was required); agreement with the solution in the margin, 0.989 (0.90 was required; the best of 1,000 random tables, 0.329) |
+| 2 | Does the table from f. 558r, in the other cipher, read the back of the leaf? | **Yes.** 72 of 76 signs, 0.947 (0.80 was required); with shuffled values, 0.024 on average and 0.145 the best of 1,000 |
 
 The comparison of the four papers with their copies had no sealed prediction: it is a check made afterwards.
 
@@ -351,7 +426,7 @@ The comparison of the four papers with their copies had no sealed prediction: it
 2. A person should copy the signs of the thirteen letters without seeing this reading. The second copy we have was made by automatic readers.
 3. Look for these papers in studies of don Juan José de Austria and Valenzuela.
 4. Go over paper 5 with the second copy of the signs made by Cyphersolver.
-5. Read the pieces in other ciphers. The one on f. 558r-v has its clear text on ff. 556r-557v: that pair could give the second key.
+5. Read the five pieces in Medellín's cipher. Several carry glosses of the period.
 
 ## Limits
 
@@ -359,6 +434,7 @@ The comparison of the four papers with their copies had no sealed prediction: it
 - Three lines of f. 50v were copied after seeing the clear copy: a badly made crop had left them out. Two signs of the second paper were also corrected afterwards.
 - The copies on ff. 32v, 48r and 49r were read in the viewer, without downloading the photos.
 - **The thirteen letters:** they were copied in the viewer, without downloading the photos, and with the key already known. The second copy is blind, but it was made by automatic readers, and the differences were settled by someone who knew the key. The parts in clear are copied only in part. Word by word, 1,379 of 1,554 (88.7%) come whole from the signs.
+- **The letter on f. 558:** a single reader, in the viewer, with no second copy. The fold cuts some line ends on the verso.
 - The prediction was saved in the history before the result, but that history was made on the author's computer.
 
 ## Where to read the results
@@ -381,6 +457,9 @@ The comparison of the four papers with their copies had no sealed prediction: it
 | [`resultados/copias_trece_acuerdo.txt`](resultados/copias_trece_acuerdo.txt) | How far the copies agree, with every difference |
 | `resultados/trece_cartas_literal.txt`, `…_control.txt` | What the key gives in them, and the comparison with shuffled keys |
 | `resultados/lectura_estricta_recuento.txt`, `…_huecos.tsv` | How many words come whole from the signs, and what can be seen of the others |
+| [`resultados/f558_transcripcion_v1.txt`](resultados/f558_transcripcion_v1.txt), `f558_claro_v1.txt`, `f558_lectura_v1.txt`, `f558_decisiones_v1.tsv` | The letter on f. 558: the signs, the clear text, what the table gives and the doubts |
+| [`resultados/f558_prediccion_v1.md`](resultados/f558_prediccion_v1.md), `f558_reserva_v1.md`, `f558_comprobacion_v1.txt` | Test 2: what was expected, what was set aside and the count |
+| [`analisis/tabla_f558_v1.py`](analisis/tabla_f558_v1.py) | The closed key to the other cipher |
 | [`resultados/transcripcion_v1_trabajo.txt`](resultados/transcripcion_v1_trabajo.txt) | The page the key comes from, with its margin |
 | [`resultados/prediccion_1.md`](resultados/prediccion_1.md) | What was expected of test 1, written beforehand |
 | [`analisis/tabla_1675.py`](analisis/tabla_1675.py) | The closed key used in the test |
@@ -401,9 +480,11 @@ python3 -I analisis/cotejar_img496.py .
 python3 -I analisis/trece_cartas.py .
 python3 -I analisis/control_trece_cartas.py . quijote.txt
 python3 -I analisis/contar_lectura_estricta.py .
+python3 -I analisis/leer_f558.py .
+python3 -I analisis/comprobar_f558.py .
 ```
 
-The first command compares hashes; the second repeats test 1; the third reads the four papers and compares them with their copies; the fourth checks the reading against the key, letter by letter. The next two compare the second round with its clear texts; the second of them takes, as an optional second argument, Cyphersolver's reading (the letter lines of its `targets/aragon1676/decryption.txt`). The last two put together the reading of the thirteen letters and repeat its control; `quijote.txt` is [*Don Quixote* from Project Gutenberg](https://www.gutenberg.org/ebooks/2000), as text. The transcription was made by a model looking at the images, so no script can repeat it.
+The first command compares hashes; the second repeats test 1; the third reads the four papers and compares them with their copies; the fourth checks the reading against the key, letter by letter. The next two compare the second round with its clear texts; the second of them takes, as an optional second argument, Cyphersolver's reading (the letter lines of its `targets/aragon1676/decryption.txt`). `leer_f558.py` reads the letter on f. 558 and `comprobar_f558.py` repeats test 2. The three before them put together the reading of the thirteen letters, repeat its control and count the words; `quijote.txt` is [*Don Quixote* from Project Gutenberg](https://www.gutenberg.org/ebooks/2000), as text. The transcription was made by a model looking at the images, so no script can repeat it.
 
 ## Credits
 

@@ -70,4 +70,4 @@ Con permiso de la persona usuaria («Sí, las 20»; de esa lista se han bajado s
 
 ### Consulta sin descarga, 2026-12-29
 
-Las imágenes 1 a 687 se miraron en el visor de la Biblioteca para el recorrido del tomo, y las de las trece cartas (81-83, 172-175, 182-189, 590-592, 617-618, 659-661, 663 y 678-679) se ampliaron allí para copiar los signos. No se guardó ninguna foto nueva.
+Las imágenes 1 a 687 se miraron en el visor de la Biblioteca para el recorrido del tomo, y las de las trece cartas (81-83, 172-175, 182-189, 590-592, 617-618, 659-661, 663 y 678-679) se ampliaron allí para copiar los signos. No se guardó ninguna foto nueva. El 2026-12-30 se ampliaron también allí, sin descargarlas, las imágenes 559 a 562 (ff. 556r-558v) y se miraron la 36, la 39, la 40, la 42, la 43 y la 253.

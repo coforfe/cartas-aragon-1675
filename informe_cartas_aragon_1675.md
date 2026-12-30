@@ -33,6 +33,22 @@ El tomo guarda cartas en cifra del cardenal Pascual de Aragón. Una de ellas lle
 
 **Límite.** Antes de hacer la clave se habían visto unos 45 valores en las notas de Brice Dudout, que usó estas mismas páginas. Los signos los copió el mismo lector que hizo la clave, aunque sin ver el margen.
 
+### Prueba 2 · La tabla del f. 558r en el f. 558v (2026-12-30)
+
+- **Scripts:** `analisis/leer_f558.py`, `analisis/comprobar_f558.py`; tabla, `analisis/tabla_f558_v1.py`.
+- **Semilla:** 20285581 (control).
+- **Orden:** `python3 -I analisis/comprobar_f558.py .`
+- **Resultados:** `resultados/f558_comprobacion_v1.txt`, `f558_lectura_v1.txt`, `f558_decisiones_v1.tsv`.
+- **Predicción sellada:** `resultados/f558_prediccion_v1.md`, commit 1fa5eb0, antes de abrir el texto en claro del f. 558v.
+
+**Antes de mirar.** Otra cifra, en una carta de un hermano del cardenal. El f. 558r (112 signos) se comparó con su texto en claro (f. 556r) y dio la tabla. El f. 558v (77 signos) quedó apartado (`resultados/f558_reserva_v1.md`). Pasa con 0,80 de los signos con valor; refutada por debajo de 0,50.
+
+**Resultado.** 72 de 76, 0,947. De los valores vistos en el recto, 62 de 65; de los puestos por la regla de la fila, 10 de 11. Con los valores barajados, 0,024 de media y 0,145 el mejor de 1.000. **Avance.** Los cuatro fallos: `28` por «me», `2` por «e» y dos veces el signo de «que» por «qui». Sin valor, `feg` (r13) y `llo` (v14).
+
+**Límite.** Un solo lector, en el visor. La copia del vuelto se escribió con la tabla ya pensada. El f. 557v se había visto en pequeño; no contiene el pasaje. El texto en claro abrevia algunas palabras («Ex.ª», «Ant.º»), que en la cuenta van resueltas.
+
+**Otras hojas.** Miradas en el visor las otras cinco piezas en cifra distinta (ff. 34r, 37r-38v, 40r, 41r y 250r): ninguna usa esta tabla.
+
 ## Comprobación posterior: los cuatro papeles y sus copias
 
 Los signos de los papeles 1 y 2 se guardaron en el historial antes de leer las copias. Los de los papeles 3 y 4 se copiaron antes de ver las suyas, pero se guardaron a la vez que ellas. Excepción: tres renglones del f. 50v, que faltaban y se copiaron después. No había predicción sellada.
@@ -88,6 +104,6 @@ Nueve fotos nuevas (imágenes 74-77, 496 y 662-665), con permiso de la persona u
 
 - Revisión por una persona experta.
 - Un segundo lector independiente para las trece cartas.
-- La segunda clave: el f. 558r-v tiene su texto en claro en los ff. 556r-557v.
+- La cifra de Medellín (ff. 34r, 37r-38v, 40r, 41r y 250r), con sus glosas de la época.
 - Repasar el papel 5 con la segunda copia de los signos de Cyphersolver (`medellin_transcription_3.txt`).
 - Consultar a Estenaga y a Maura: podrían citar alguna de las trece cartas.
