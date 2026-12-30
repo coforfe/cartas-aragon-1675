@@ -1,0 +1,32 @@
+# Ff. 182r-183r, segunda copia de los signos, 2026-12-30. Lector 2: un subagente a ciegas. No conoce la tabla, ni la lectura, ni las otras copias.
+# Solo vio seis recortes del visor de la BNE (Mss/2043, imágenes 185 y 186). Copiado de su informe sin corregir nada. No se cambia nunca.
+# A = f. 182r; B = f. 182v; C = f. 183r. «x|y» = duda entre dos signos; ? = dudoso; […] = cortado.
+A,1 | [«hauer» en letra corriente] a+ 16 te a+ 19 oo 21? 27 du 19 20 o- a
+A,2 | go? 45 24 ge? 19 a te 27 a 12 16 go~ 20 16 ta ti
+A,3 | 16 15 281 oo 19 21 oo 19 20 o- 34 29 a go? +
+A,4 | 20 o- oo 37 11 o- + 15 go 45 27 21 12 16 ca te
+A,5 | a+ go + 20 o- 34 ce|cu 16? 22 oo 33 38 ti? ti o- +
+A,6 | go 45 281 32 ti 20 19 32 ti ga? 20 19 gi 20?
+A,7 | o- a 36 a 39 20 o- 34 oo 19 20 16 19 19 a
+A,8 | 19 a+ go? ge ca + 36? 21 oo 16 o oo 16 19 oo|go
+A,9 | r ga? ci ta 20 o- a 32 go? +? 18 o-? 18 o-? 13? oo 16
+B,1 | te ga 45 20 o- a 19 a+ 21 26 916 go te
+B,2 | ge 616 a 18 r 19 ga 19 + 20 o- 26 oo […]
+B,3 | 20 r ga 19 + 20 16 a ta gi 18 16 a to […]
+B,4 | 35 a to 15? 16 oo 39 ci 19 a 10 a 621? 6 oo […]
+B,5 | o- 19 + 15 go? 27 45 14 oo r 39? 25 19 te […]
+B,6 | oo? 19 a+ 45 30 35 12 19 oo 12 o- ci 19 oo gu|ge […]
+B,7 | co + 45 + 316 cu 16 32 cu 19 20 cu o- g?[…]
+B,8 | ta 6 yo? 45 281 32 ti 20 19 te ya? co ta
+B,9 | cu 10? 11 16 te to a yu? 10 + 24 a 20
+B,10 | ya? + 20 16 oo 36 + te 34 a 37 oo o- a 16 […]
+B,11 | 19 15 15 ge cu 10 20 10? 19 27 a du 19 […]
+B,12 | 16 15 19 a+ 21 22? a+ te a+ 27 go~ oo to a […]
+B,13 | 16 a 20 o- a 29 13? oo 19 + 20 oo 10 39 […]
+B,14 | cu 16 a ce gi? to 19 + 36 19 + 36 de|du […]
+C,1 | 299 15 go? 11 r 18 12 16 oo 16 15 o-? 19 a+ 38
+C,2 | 19 r? 24? 19 oo 16 21 oo 16 19 + 39 2 r 16 a
+C,3 | to 19 a+ 35 a to 26 ce yo? 45 cu 16 21 26 to
+C,4 | 45? go? 24 ti 16 ga? ta 32 11 o- oo 16 oo te ya?
+C,5 | 19 + 22 20 36 20 20 o- a 20 o- a 45 45 to
+C,6 | 19 a+ 27 go~ oo to a 11 r 16 a

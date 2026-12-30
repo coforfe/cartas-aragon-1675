@@ -1,0 +1,199 @@
+# Acuerdo entre copias de los signos (analisis/comparar_copias_trece.py). «g = y»: contando go/yo, ga/ya, ge/ye, gi/yi y gu/yu como la misma forma.
+
+## Ff. 182r-183r
+L1 con L2  g o y, la misma letra: 18 de 33
+L1 con L2  exacta 389 de 416 (93.5 %)   g = y 404 de 416 (97.1 %)
+1 con L2   g o y, la misma letra: 18 de 31
+1 con L2   exacta 378 de 416 (90.9 %)   g = y 391 de 416 (94.0 %)
+1 con L1   g o y, la misma letra: 31 de 32
+1 con L1   exacta 398 de 415 (95.9 %)   g = y 399 de 415 (96.1 %)
+Diferencias L1 / L2, con g = y:
+  182r,1   31  /  21
+  182r,4   a 27  /  oo 37
+  182r,5   cu  /  ce|cu
+  182r,5   to  /  ti
+  182r,8   oo  /  oo|go
+  182v,6   ga  /  gu|ge
+  182v,10  —  /  16
+  182v,14  de  /  de|du
+  183r,2   a  /  r
+  183r,4   15  /  45
+  183r,5   10  /  20
+Diferencias 1 / L1:
+  182r,4   ce  /  ca
+  182r,5   ye  /  yo
+  182r,5   45  /  34
+  182r,8   ce  /  ca
+  182r,8   45  /  36
+  182v,1   316  /  916
+  182v,3   ga  /  ya
+  182v,5   12  /  14
+  182v,5   19  /  39
+  182v,6   45  /  35
+  182v,8   ye  /  yo
+  182v,9   19 12  /  10 11
+  182v,13  33  /  39
+  182v,14  di  /  de
+  183r,1   29  /  299
+  183r,4   45  /  15
+
+## Ff. 185v-186r
+L1 con L2  g o y, la misma letra: 19 de 20
+L1 con L2  exacta 196 de 207 (94.7 %)   g = y 197 de 207 (95.2 %)
+1 con L2   g o y, la misma letra: 19 de 20
+1 con L2   exacta 195 de 206 (94.7 %)   g = y 196 de 206 (95.1 %)
+1 con L1   g o y, la misma letra: 22 de 22
+1 con L1   exacta 203 de 206 (98.5 %)   g = y 203 de 206 (98.5 %)
+Diferencias L1 / L2, con g = y:
+  185v,2   oo  /  g|y
+  185v,3   96  /  26|96|296
+  185v,7   yo  /  —
+  185v,8   +  /  +~
+  185v,8   r  /  r|1
+  185v,9   cu  /  ce|cu
+  185v,10  2  /  —
+  185v,12  go~  /  go
+  185v,13  33  /  33|35
+  186r,1   —  /  r
+Diferencias 1 / L1:
+  185v,3   316  /  96
+  185v,8   316  /  916
+  185v,10  —  /  2
+
+## Ff. 79r-80v, 169r-170v, 171r-172r y 179r-v
+1 con L3   exacta 1533 de 1602 (95.7 %)   g = y 1535 de 1602 (95.8 %)
+Donde las dos ven una sílaba con g o con y, eligen la misma letra 82 de 84 veces
+Renglones que solo tiene el lector: 170v,1, 170v,2, 80v,8
+Diferencias 1 / L3, con g = y:
+  79r,1    r  /  r|a
+  79r,2    r  /  r|a
+  79v,2    o-  /  o-|+
+  79v,4    37  /  33|37
+  79v,6    xe  /  —
+  79v,8    23  /  23|27
+  79v,9    19  /  19|29
+  79v,12   16  /  18|13
+  79v,13   316  /  310
+  79v,13   r  /  a
+  80r,1    oo  /  gi
+  80r,2    316  /  910
+  80r,4    316  /  910|916
+  80r,5    27  /  go
+  80r,12   xe  /  —
+  80v,1    27 te  /  23|27|25 to
+  80v,1    oo  /  y
+  80v,3    15  /  15|13
+  80v,5    ye  /  xe
+  169r,3   —  /  15
+  169r,6   29 oo  /  24 ti
+  169r,6   19  /  14|19
+  169v,2   316  /  916
+  169v,3   18  /  18|15
+  169v,3   28  /  38
+  169v,4   ya  /  ya|ga
+  169v,5   16  /  —
+  169v,6   291  /  291|281
+  169v,10  27  /  27|23
+  169v,11  37  /  37|33
+  169v,12  r  /  a
+  169v,12  29  /  —
+  169v,13  316  /  916|316
+  169v,14  9  /  —
+  170r,2   37  /  37|33
+  170r,5   oo  /  16|y
+  170r,5   oo  /  y
+  170r,6   oo  /  y
+  170r,7   oo  /  —
+  170r,9   ce oo 361  /  cu y 361|961
+  171r,1   yi  /  yi~|gi~
+  171r,2   oo  /  y
+  171r,3   15  /  45|15
+  171r,4   31  /  31|21
+  171r,6   +  /  ti|+
+  171v,1   316  /  36|30
+  171v,1   r  /  a
+  171v,4   oo  /  —
+  171v,5   21  /  31|21
+  171v,7   39  /  34|39
+  171v,7   ge  /  —
+  171v,13  45  /  48
+  171v,15  45  /  48
+  172r,1   o-  /  o-|+
+  172r,2   gi  /  gi~
+  172r,6   37  /  33|37
+  179r,3   45  /  44
+  179v,3   —  /  y
+  179v,4   yi  /  yi|gi
+  179v,5   6  /  16
+  179v,6   yi  /  yi|gi
+  179v,7   yo  /  yo|go
+  179v,12  xe  /  —
+
+## Ff. 587r-589r, 614r-615r, 656r-660r y 675r-v
+1 con L4   exacta 1929 de 2004 (96.3 %)   g = y 1937 de 2004 (96.7 %)
+Donde las dos ven una sílaba con g o con y, eligen la misma letra 151 de 159 veces
+Renglones que solo tiene el lector: 656r,9
+Diferencias 1 / L4, con g = y:
+  587r,6   ge~  /  ge
+  587r,8   19  /  12|19
+  588r,3   yi  /  yi|gi
+  588v,1   916  /  410|910
+  588v,2   12  /  42
+  588v,10  xe  /  —
+  588v,11  a  /  oo
+  588v,14  —  /  a
+  589r,1   ti  /  18
+  589r,2   +  /  +|o-
+  589r,3   16  /  26
+  589r,9   to  /  to.
+  614r,5   oo  /  oo|a
+  614r,8   a  /  oo|a
+  614r,9   15  /  20
+  614v,2   co  /  oo|co
+  614v,4   27  /  26
+  614v,6   38  /  28
+  614v,6   10  /  10|6
+  614v,7   —  /  go
+  614v,9   10  /  20
+  614v,12  yi  /  ye~|yi~
+  614v,14  to  /  te
+  614v,14  gu  /  ge
+  614v,14  23  /  27
+  614v,14  20  /  —
+  615r,1   31  /  11|31
+  656r,4   16  /  10 36
+  656r,5   19  /  29
+  656r,6   ce  /  ca
+  656r,6   10  /  10|20
+  656r,8   19  /  19|12
+  656r,8   oo xe  /  —
+  656r,8   27  /  25|29
+  656v,2   ti  /  —
+  656v,5   19  /  —
+  656v,10  39  /  —
+  656v,14  yi  /  yi~
+  656v,15  45  /  44
+  656v,15  o-  /  —
+  657r,1   12  /  82|32
+  675r,1   —  /  ce
+  675r,3   o oo 16  /  —
+  675r,8   o-  /  +
+  675r,8   —  /  +
+  675v,2   —  /  to
+  675v,3   27  /  25
+  658r,h1  a+  /  +
+  658r,h2  a+  /  +
+  658r,h2  45  /  44
+  658r,1   45  /  44
+  658r,1   391  /  441|221
+  658r,3   13  /  13|23
+  658r,4   16  /  26
+  658r,5   10  /  10|20
+  658r,5   16  /  16|26
+  658r,7   23  /  83
+  660r,h1  45  /  44
+  660r,5   33  /  33|39
+  660r,7   cu  /  cu|ve
+  660r,10  gi  /  gi~|gi
+  660r,14  —  /  -
+  660r,16  o-  /  +|o-

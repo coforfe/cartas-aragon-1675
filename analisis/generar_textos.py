@@ -5,7 +5,7 @@ from pathlib import Path
 from collections import Counter
 R = Path(sys.argv[1])
 def mod(n): s = importlib.util.spec_from_file_location(n, R/f"analisis/{n}.py"); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
-T, L = mod("tabla_1675_v3"), mod("texto_lectura")
+T, L = mod("tabla_1675_v4"), mod("texto_lectura")
 # 1. la lectura contra la edición
 def let(x): x = unicodedata.normalize("NFD", x.lower().replace("ñ", "~")); return "".join(c for c in x if c.isalpha() or c == "~").replace("v", "u").replace("y", "i").replace("j", "i")
 ed = re.split(r"# Papel \d\n", (R/"resultados/edicion_v2.txt").read_text(encoding="utf8"))[1:]
@@ -23,7 +23,7 @@ FORMA = {"r": ("una u baja y tendida", "a low, flat u"), "oo": ("un ocho tumbado
 LET = "16 13 20 7 19 14 12 cu 10 11 a+ 9 a o- 6 2 oo y + o r 15 18".split(); VAL = {"r": "u, v", "cu": "h; también bu", "20": "c, ç", "13": "b, v"}
 FIL = {"p": "21 22 23 24 25", "s": "26 27 28 29 30", "m": "31 32 33 34 35", "t": "36 37 38 39 40", "n": "ga ge gi go gu", "ñ": "ga~ ge~ - go~ -", "l": "ya ye yi yo yu", "d": "ta te ti to tu", "v, b": "ca ce ci co cu", "f": "da de di do du"}
 nov = [q for v in FIL.values() for q in v.split() if q != "-" and not N[q]]
-nul = [q for q in N if q in T.NULOS]; nuevos = len(set(nul)-set(T.v.NULOS)); nueve = N["9"]
+nul = [q for q in N if q in T.NULOS]; nuevos = len(set(nul)-set(T.v.v.NULOS)); nueve = N["9"]
 AST = "\\*"
 def clave(e):
     t = lambda a, b: a if e else b; mil = f"{tot:,}" if not e else f"{tot:,}".replace(",", ".")
@@ -55,7 +55,7 @@ def clave(e):
 
 | {t("Signo", "Sign")} | {t("Vale", "Stands for")} | {t("Veces", "Times")} |
 |:---:|:---|:---:|
-| `45` | que | {N["45"]} |
+| `45`, `44` | que | {N["45"]+N["44"]} |
 | `281` | V. E. ({t("vuestra excelencia", "Your Excellency")}) | {N["281"]} |
 | `278` | V. Em. ({t("vuestra eminencia", "Your Eminence")}) | {N["278"]} |
 | `910` | {t("fin de frase, como un punto", "end of a sentence, like a full stop")} | {N["910"]} |
@@ -66,7 +66,7 @@ def clave(e):
 
 *{t("Folio 28r: «He visto lo que V. E. me dice, y yo he ovedecido a V. E. con haver dicho ayer como iva a Madrid». En rojo, lo que vale cada signo.", "Folio 28r: “I have seen what Your Excellency tells me, and I have obeyed you by saying yesterday that I was going to Madrid”. In red, the value of each sign.")} {t("Foto: Biblioteca Nacional de España, Mss/2043, CC BY 4.0; recortada y con los valores añadidos.", "Photo: Biblioteca Nacional de España, Mss/2043, CC BY 4.0; cropped, with the values added.")}*
 
-{t(f"**Cuánta seguridad hay.** La tabla se cerró con una página y acertó en la siguiente. Después se añadieron tres valores, ya con los papeles delante: `9` (m), que sale solo {nueve} veces, `278` y el «bu» de `cu`. Con las trece cartas se añadieron `ge~` (ñe) y {nuevos} números que no valen nada (inferido). Ningún valor anterior ha cambiado.", f"**How certain it is.** The table was closed with one page and worked on the next. Three values were added later, with the papers in view: `9` (m), which occurs only {nueve} times, `278`, and the “bu” of `cu`. The thirteen letters added `ge~` (ñe) and {nuevos} numbers that mean nothing (inferred). No earlier value has changed.")}
+{t(f"**Cuánta seguridad hay.** La tabla se cerró con una página y acertó en la siguiente. Después se añadieron tres valores, ya con los papeles delante: `9` (m), que sale solo {nueve} {'vez' if nueve == 1 else 'veces'}, `278` y el «bu» de `cu`. Con las trece cartas se añadieron `44`, un segundo signo para «que», y {nuevos} números que no valen nada (inferido). Ningún valor anterior ha cambiado.", f"**How certain it is.** The table was closed with one page and worked on the next. Three values were added later, with the papers in view: `9` (m), which occurs only {nueve} {'time' if nueve == 1 else 'times'}, `278`, and the “bu” of `cu`. The thirteen letters added `ge~` (ñe) and {nuevos} numbers that mean nothing (inferred). No earlier value has changed.")}
 '''
 def texto(e):
     f = []

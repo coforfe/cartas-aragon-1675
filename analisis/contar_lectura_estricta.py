@@ -5,7 +5,7 @@ import importlib.util, re, sys, unicodedata
 from functools import lru_cache
 from pathlib import Path
 R = Path(sys.argv[1]); sys.setrecursionlimit(20000)
-s = importlib.util.spec_from_file_location("v3", R/"analisis/tabla_1675_v3.py"); v = importlib.util.module_from_spec(s); s.loader.exec_module(v)
+s = importlib.util.spec_from_file_location("v4", R/"analisis/tabla_1675_v4.py"); v = importlib.util.module_from_spec(s); s.loader.exec_module(v)
 def f(x): return re.sub("[^a-z1]", "", unicodedata.normalize("NFD", x.lower().replace("ñ", "1"))).replace("v", "u")
 T = [[x.strip() for x in l.split("|")] for l in (R/"resultados/trece_cartas_transcripcion_v2.txt").read_text(encoding="utf8").splitlines() if l and l[0] != "#"]
 INI = [79, 169, 171, 179, 182, 185, 587, 588, 614, 656, 675, 658, 660]

@@ -1,0 +1,17 @@
+# Ff. 185v-186r, segunda copia de los signos, 2026-12-30. Lector 1 (Claude): conoce la tabla y la primera copia; no es ciega.
+# Hecha en el visor de la BNE (Mss/2043, imagen 189, al 198 %). Mismas señas que trece_cartas_transcripcion_v2.txt.
+185v,1 | ci 19 a 20 oo 19 o- 19 a+ 20 19 yo te 281 […]
+185v,2 | o oo 16 ca 11 16 oo 16 19 a ya 16 oo 38 a+ […]
+185v,3 | oo 10 16 96? o- 11 16 ya 16 15 r te a 16 […]
+185v,4 | 21 oo 16 45 yo 12 oo 19 19 a+ ta oo do […]
+185v,5 | 16 yo 45 28 19 a 6 oo 19 cu 19 20 o- a […]
+185v,6 | oo 16 to go ya 37 gi 16 15 ya + gu 19 ca + […]
+185v,7 | 10 36 yi 16 24 20 o- 20 o- a 30 19 yo […]
+185v,8 | 28 go go + 16 15 r ta 34 + 916 2 r? […]
+185v,9 | 39 + cu 16 13 oo 16 45 16 16 a+ cu oo […]
+185v,10 | 45 ye te 396 27 19 a go ci ca 19 + 2? […]
+185v,11 | a to 19 a+ yo 12 oo o- te 30 16 a ci […]
+185v,12 | o- a 15 go 19 a+ te 27 a 12 16 go~ 15 19 a […]
+185v,13 | 37 38 19 a 24 27 go~ oo 45 go 27 33 te […]
+185v,14 | oo 16 18 o- a 28 19 a 6 oo 19 27 25 19 […]
+186r,1 | 37 32 oo te go 20 16 19 oo 19 a 22 o- oo

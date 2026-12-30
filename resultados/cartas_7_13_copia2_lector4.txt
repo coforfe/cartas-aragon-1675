@@ -1,0 +1,147 @@
+# Ff. 587r-589r, 614r-615r, 656r-658r, 660r y 675r-v, segunda copia de los signos, 2026-12-30. Lector 4: un subagente a ciegas, en el visor de la BNE. No conoce la tabla, ni la lectura, ni la otra copia.
+# Copiado de su informe sin corregir nada. No se cambia nunca. «…» = letra corriente; «x|y» = duda; […] = cortado.
+# Su nota: g = forma cerrada, con gancho, como una p; y = forma lisa.
+587r,1 | … 45 go 21 oo 19 20 19 27
+587r,2 | te 27 a 12 16 ga~ 45 30 cu 10 11 o- go 45 oo
+587r,3 | oo 16 36 a 14 oo 19 45 a 37 20 o- oo 19 +
+587r,4 | 24 a te a 20 10 16 15 37 ge oo 45 19 + 20
+587r,5 | oo 10 ci oo r ga 20 16 oo 36 20 16 ta ti 16
+587r,6 | 15 19 + ya + 38 31 go 27 te 27 a 12 16 ge
+587r,7 | te a+ 19 + 36 to 19 a 45 27 cu 16 a+ ya 15
+587r,8 | 16 27 12 r oo o- 16 281 12|19? + 12 oo 16 a
+587v,1 | 22 ga yi ta 7 16 a ta oo 20 o- a 19 […?]
+587v,2 | + 27 go~ oo 16 + …
+588r,1 | 45 go 45 16 2 r 10 27 21 26 go 26 ce ti o- +
+588r,2 | 15 16 o- oo 16 16 a to 16 6 ye 15 39 21 oo 16
+588r,3 | 45 27 27 ga~ ye ti 16 21 oo 16 26 yi|gi oo 15
+588r,4 | … ya 20 16 31 oo 19 oo 16
+588r,5 | ye 21 oo 19 20 19 cu 16 te oo 19 30 20 10 36
+588r,6 | oo te + te 16 2 r 10 …
+588r,7 | … 15 ya oo 19 15 ga 38 19 ge 31 ya 12 16 ga te
+588v,1 | 26 yi oo 410|910? te 16 2 r 10 …
+588v,2 | … 2 r 10 19 oo 19 16 42? r 16 oo t[…]
+588v,3 | ya oo 19 + 25 19 + 36 te 30 20 o- oo 19 +[…]
+588v,4 | 19 a+ 12 16 + 39 45 cu 16 20 19 a 16 2 r 1[…]
+588v,5 | + 20 o- a 28 te oo 16 13? ye 15 15 o- 23
+588v,6 | 29 45 ya oo 19 15 ga go 27 te 27 a 12 16 […]
+588v,7 | te a+ 19 + 36 to 19 a 45 27 cu 16 a+ ya […]
+588v,8 | 35 20 cu o- + te go + 45 ya 16 20 o- a 1[…]
+588v,9 | ga~ a xe
+588v,10 | to a 16 12? r + 38 [«tt» tachado; encima: xe] a 19 + 23 go ya […]
+588v,11 | 10 19 oo 39 go 27 45 yo 25 19 ta cu 16 […]
+588v,12 | o- 20 16 28 o- ga to 2 r 16 a to 26 ce
+588v,13 | 45 32 ti to 19 + 19 a+ 15 45 27 cu 16 1[…]
+588v,14 | oo 19 + 12 r 16 oo ta to 22 oo o- 20 o- a […?]
+588v,15 | 29 16 281 19 a yo + 20 cu 10 + 32 + 4|1[…]
+589r,1 | ce a te 16 a ta oo 19 + 36 oo 16 a 32 18?
+589r,2 | to + 39 to + . … te +|o-?
+589r,3 | 21 20 cu 16 oo 26 34 a 37 26 oo 20 cu o-
+589r,4 | 25 19 + ce 281 19 a 45 31 ge 11 o- ci go 20
+589r,5 | o- a 30 16 a+ 37 18 16 15 2 r 16 a 16 a
+589r,6 | 38 12 r o- 19 + yo 45 34 a 37 26 oo 20 cu
+589r,7 | o- cu 10 18 o- xe
+589r,8 | … gu a 20 16 20 oo 19 15 cu 19
+589r,9 | 20 cu 16 oo 16 24 oo 19 + 37 ya to. …
+614r,1 | … 16 ci
+614r,2 | 29 45 32 ta te cu 16 ce oo 27 45 ta to 19 a+
+614r,3 | 27 go~ oo to a 11 r 16 a 20 o- a 33 20 16
+614r,4 | oo 36 45 28 19 a 6 oo 19 32 25 te 6 oo o-
+614r,5 | 32 37 oo|a? yo 32 + 34 24 oo 45 gu a 20 16
+614r,6 | 20 oo 19 15 19 a+ te 32 ti ga cu r ci 19 oo
+614r,7 | 16 cu 16 13 ya to 21 ya 13 oo 16 28 go 19
+614r,8 | + 20 o- a o- oo|a? te a+ te 30 16 a+ 37 18 16
+614r,9 | 24 oo 45 ye cu 19 20 o- go 20 10 to 35 20
+614v,1 | 19 + o oo 19 20 cu o- te go 19 20 20
+614v,2 | te oo te 16 45 a+ ya oo|co? yu a 36 7 1[…]
+614v,3 | go 27 20 o- 34 19 a+ 27 go~ oo to a 1[…]
+614v,4 | r 16 a 24 7 oo 16 cu 16 a+ ya oo 26 […]
+614v,5 | ta 16 36 a 39 20 o- 34 27 ye ti
+614v,6 | 19 15 28 19 a to te 11 r + 38 20 10|6?
+614v,7 | … go 19 a 38 19 a 1[…]
+614v,8 | 19 + 36 + 20 o- 26 + 15 45 30 16 a+ 37
+614v,9 | 18 16 go 27 20 o- a 2 r 20 19 a 20 […]
+614v,10 | a di 19 oo 19 15 19 a ya 11 o- oo ga […]
+614v,11 | te 16 oo 16 12 o- a 24 oo yo 45 16 25 o|a[…]
+614v,12 | 36 32 ti ga 20 19 ye~|yi~ te ce te 45 oo 19
+614v,13 | 32 29 yo 21 oo 16 45 15 o- 21 27 16 y|4[…]
+614v,14 | te 39 ta + 31 ge oo 16 + 27 21 te 20[…?]
+614v,15 | 15 16 20 r 19 oo to 32 yo 45 281 32 ti 1[…]
+615r,1 | 32 cu 16 ci 16 te 30 20 19 te oo 19 a 11|31?
+615r,2 | 7 oo 10 7 15 28 19 a 6 oo 19 24 oo 19 29
+615r,3 | 32 cu 16 te ci to 24 20 o- ya 20 o- oo 37
+656r,1 | [abreviatura grande inicial] 20 o- 26 oo 16 oo 16 19 + 20 o- 34 27 o oo 16
+656r,2 | 36 16 ya oo 19 15 ga 15 2 r 16 a 28 a 16 37 a te
+656r,3 | oo 16 30 te 20 19 a 20 10 16 15 16 33 16 r a+ o oo
+656r,4 | 16 11 16 oo 32 45 ya + 21 ya 13 oo 10 36 + te a+
+656r,5 | 27 go~ oo to a 11 r 16 a 29 a 21 oo 16 oo 19 tu 20
+656r,6 | 10 oo 32 16 ya 21 28 ca 15 20 10|20? 19 oo 39 45 ye
+656r,7 | cu 10 20 10 19 oo 16 to yo oo 16 281 ya oo 19 15
+656r,8 | ga 45 19|12? a yo 10 a 37 oo 10 oo[encima: xe] o- oo go 27 45 25|29?
+656r,9 | 37 a 7 oo 16 22 oo o- 19 a yo 19 + 37 oo 10 o- oo
+656v,1 | go cu 16 15 24 13 oo 19 31 + oo 19 a ti
+656v,2 | 15 20 o- 34 32 te 20 10 16 o- 15 32 24 t[…]
+656v,3 | a cu 16 ce oo a+ ya 31 to 36 a 39 + ti 1[…]
+656v,4 | 20 o- 34 cu 19 19 + 36 to 19 a 16 oo 16
+656v,5 | 11 r 19 18 15 16 o- oo 16 2 r 10 19 oo 1[…]
+656v,6 | ya cu 16 12 16 da a+ 36 2 r 16 a to 3|1[…]
+656v,7 | ge 20 19 28 36 te 33 16 28 + 37 a 20 10
+656v,8 | 21 oo 16 20 o- a 24 ge oo 30 + 20 o- 26
+656v,9 | 15 19 a o oo 16 oo 20 o- a 16 a+ 12 r ga te
+656v,10 | 19 a 20 10 16 19 a 39 ye to . oo 19 33 39|37[…]
+656v,11 | 281 20 o- 23 16 te yo 45? 32 19 + 20 oo
+656v,12 | 19 12 r 10 16 15 ye oo 19 + 24 a to 15
+656v,13 | a ci 19 a 19 a+ 27 go~ oo to a 11 r 16 a
+656v,14 | yo 33 + 34 te 32 ti ga 20 19 yi~ 15 281 2|0[…]
+656v,15 | 22 oo 30 16 ta 44 39 to 27 yo cu 16 20 +|o-[…]
+656v,16 | 35 gi 20 16 to 30 16 a+ 37? 18 16 xe 28 19 +|t[…]
+657r,1 | 36 + oo 19 + 25 19 + 36 + 16 82|32? oo 16 ta 27
+657r,2 | a 16 281 20 o- 34 19 29 o oo 16 + 32 du 19
+657r,3 | oo 16 te 12 oo 16 a 20 o- a 30 19 yo . 15 cu
+657r,4 | 19 go 19 + yo te 32 ti ga 28 to gi 16 xe 39 to
+657r,5 | 19 + 19 a 6 ya + 36 oo 15 20 oo 19 16 32 281
+657r,6 | go cu 16 15 te 2 r 10 19 a di 16 oo . …
+658r,1 | […]+ 20 16 oo te ga a+ 33 27 go~ oo
+658r,2 | […]+ 27 go~ oo tu 44 te 29 12 o- oo ce
+658r,3 | ce o- yo 44 281 32 ti 20 19 19 a 441|221? 2 r 16 a 39
+658r,4 | 16 ya 11 o- oo ga ta 15 go 27 45 ga ta 25 19 ta 27 oo
+658r,5 | 31 + 25 13|23? yi 20 o- 24 oo 45 go cu 16 15 te a+ 32 go
+658r,6 | oo 26 a+ 31 15 o- oo ga 10 te 45 go yo 27 21 yo 45
+658r,7 | 32 30 20 19 te 19 + 20 oo 10|20? co 16|26? 19 12 r
+658r,8 | 10 16 15 24 oo 45 316 281 yo 26 13 oo 16 go yo oo 19
+658r,9 | 83 39 xe go 27 19 a+ 19 a 6 ye o- 45 27 32 2
+658r,10 | r 10 19 oo 16 ta oo 15 2 r 16 a to yo o- 15 12
+658r,11 | 16 yo 22 a 26 oo 19 24 oo 45 te 27 o- 20 16
+658r,12 | 19 oo 19 a ya 45 a 36 te 20 o- 34 27 32 o oo
+658r,13 | 16 36 15 yo 45 27 2 r 10 19 oo 19 te 33 xe
+660r,1 | a+ 27 go~ oo tu 44 te 29 12 o- oo
+660r,2 | 16 a+ 20 16 oo te ga a+ 33 27 go~ oo
+660r,3 | yo 45 25 19 to oo 19 + 24 a te oo 16 278 19 a yo
+660r,4 | 45 39 20 16 16 ya 11 o- oo ga ta te 16 oo 16 12
+660r,5 | o- a 19 + 45 yu 19 12 o- 45 o- 15 cu 16 13 ya
+660r,6 | oo 19 a 19 a+ ya ti 45 a 36 16 278 19 a ya
+660r,7 | do oo 31 45 32 22 oo 33|39? 38 16 19 a+ 28 ye a
+660r,8 | 20 10 o- te 19 a 39 a 20 19 + 16 ga~ ti 19 a
+660r,9 | to cu|ve? 16 ci 16 19 a 37 a ti to 19 a+ 45 278 27
+660r,10 | oo 10 16 r go te yo + 45 du 19 27 a 16 19
+660r,11 | a+ ya xe o- 15 go 19 + 36 25 13 yi 20 16 16 r
+660r,12 | a 45 cu 16 15 o- oo te a te 10 oo 6 oo 19 ci gi~|gi?
+660r,13 | 19 a to yo 45 39 20 16 16 20 oo 10 16 to + xe
+660r,14 | 22 oo 30 16 to 32 45 16 + 36 45 278 19 + 37
+660r,15 | 16 20 16 go 27 25 13 yi 20 16 oo 16 21 oo 16 yo
+660r,16 | 2 r 16 a+ 27 10 a + 36 19 a 45 ce a 12 16 -
+660r,17 | 278 28 2? r 10 19 oo 16 24 oo o oo 19 + o-
+660r,18 | 2 r 16 o oo +|o-? ti 16 + xe
+675r,1 | ce 15 28 16 281 21 oo 19 20 10 19 oo 19 a ci 19
+675r,2 | a 27 oo 16 a 33 31 15 o- oo 20 o- a 30 19 yo
+675r,3 | 19 a+ 27 go~ oo to a 11 r 16 a 32 [o? muy gruesa] [«fa|ga?» corregido; encima: xe; más arriba: oo 16] 36 20 o-
+675r,4 | 34 281 20 o- a 28 te oo 16 oo 16 15 cu 16 te
+675r,5 | 27 oo 10 a 24 28 13 ye 31? a 37 ge oo 32 20 o-
+675r,6 | a 19 a+ 15 33 oo 19 281 28 32 32 38 20 o- a
+675r,7 | ya + 20 o- 26 + te ya oo 19 15 ga o- 32
+675r,8 | 32 38 + 15 20 o- 34 gi + 32 2 r 10 19 oo 19 cu
+675r,9 | 16 20 19 oo o- 13 oo 16 oo 15 o oo 16 19 oo 32
+675r,10 | 20 o- 34 20 o- oo? 19 o- 15 45 12 oo 16 20 10 o-
+675v,1 | 26 20 o- 26 19 + 22 a 26 oo 45 21 27 16 1[…]
+675v,2 | oo 16 12 o- a 15 31 + 20 o- go 20 10 19 a to
+675v,3 | yo 45 25 38 19 ge 19 a 19 a+ 27 go~ oo to
+675v,4 | a 11 r 16 a . …

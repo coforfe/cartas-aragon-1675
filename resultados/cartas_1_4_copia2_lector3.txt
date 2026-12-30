@@ -1,0 +1,119 @@
+# Ff. 79r-80v, 169r-170v, 171r-172r y 179r-179v, segunda copia de los signos, 2026-12-30. Lector 3: un subagente a ciegas, en el visor de la BNE. No conoce la tabla, ni la lectura, ni la otra copia.
+# Copiado de su informe sin corregir nada. No se cambia nunca. «…» = letra corriente; «x|y» = duda; ?[…] = trozo cortado.
+# Su nota: g = forma cerrada, como una p; y = forma abierta. En los ff. 79-80 casi todas le parecen cerradas.
+79r,1 | … 16 a+ r|a 10 20 19 20 16 a 20 10 a+ a+ 19
+79r,2 | oo 45 du 19 2 r|a 10 19 a 38 19 ge o- 13 a+ 10 12 16
+79r,3 | 20 10 o- a te da co oo 19 20 19 oo a+ 19
+79v,1 | 45 oo 16 18 o- a 38 19 ge 281 19 a a+ o- 45
+79v,2 | 20 19 te 34 a 37 oo 19 15 35 15 31 a+ 16 20 o-|+ […]
+79v,3 | 27 11 16 to 19 + 28 go 19 + 45 11 r 18 12 […]
+79v,4 | 19 cu 16 te 33|37 ge oo 33 19 to r 16 a+ 19 a 18
+79v,5 | 19 a+ 16 15 a+ 19 cu 16 te 26 38 + da 20 19 ?[…]
+79v,6 | 45 39 to 19 + 36 36 a 28 + a 20 o- a 20 1?[…]
+79v,7 | oo 39 45 go cu 16 15 45 ti + 20 r oo? oo 10
+79v,8 | 19 a ci 16 oo 19 16 281 a+ 16 20 o- 23|27 16 t?[…]
+79v,9 | o- 45 oo 19 + 24 a ti 19 oo 19|29 16 a+ oo 1?[…]
+79v,10 | 19 a a+ 16 22 ti tu oo 16 45 16 r a 45 go 1?[…]
+79v,11 | a+ 19 19 oo 16 20 r a 6 a+ o- 20 o- a 33
+79v,12 | 13 a+ 10 12 16 20 . 10 o- a . 19 a oo 18|13 oo
+79v,13 | 19 + 20 a+ 16 ci 310 40 . 7 38 19 ge a
+80r,1 | 16 a+ oo 19 15 15 19 a+ 45 cu 16 te 21 oo 16 gi?
+80r,2 | 32 ti ga 20 19 a+ 10 910? 15 20 10 19 oo 39
+80r,3 | 20 o- a 12 oo 16 20 10 16 ti 20 19 281 a+ o-
+80r,4 | te 16 + 39 oo 12 16 910|916 a+ 16 r 19 oo ta 7
+80r,5 | 19 + 45 21 oo 19 20 19 go te 11 16 te 37
+80r,6 | ge oo 11 r + 38 20 10 16 28 19 a to 20 o- a
+80r,7 | a+ o- 45 27 12 oo 16 a 12 19 16 19 a+ o- 13
+80r,8 | oo 16 oo 31 a+ … a+ 16 27
+80r,9 | oo 19 gi ta 7 20 o- a 45 19 + 36 a a+ o- + 45
+80r,10 | o- 13 oo 16 a 16 28 25 19 + to a ti 19 12 o-
+80r,11 | te r 19 a+ 16 + 20 o- te + 21 20 cu? o- 20 . o-
+80r,12 | oo 19 o- a 16 a+ 12 o- 21 26 oo 10 16 19 a 19 a+
+80r,13 | 20 o- a 27 11 o- 15 da a+ 36 cu 16 oo 10 16 281
+80r,14 | … 28 19 a+ 27 10 a 2 r 10 19 36 oo 16
+80v,1 | go 23|27|25 to a te cu 16 ci 16 34 + te ta y? 391
+80v,2 | r 16 a+ 19 a 18 r 19 a+ 16 27 45 ta oo 16
+80v,3 | 15|13 16 33 r 19 oo …
+80v,4 | 45 go 32 cu 16 21 oo 19 20 10 to 12 oo 16 a
+80v,5 | o- 26 xe? 16 33 32 32 37 a 19 a ta a 18
+80v,6 | 19 a r go te a+ o- + r 19 oo 29 + 19 a 45
+80v,7 | a+ 16 32 16 a+ 27 go~ oo to a 11 r 16 a
+80v,8 | … 32 te . a+ a+ 10? . a […]
+169r,1 | … cu 19 37 gi to 22 26 tu a 13
+169r,2 | oo 19 te 45 281 25 ti 19 27 19 a 37 a te oo
+169r,3 | te 45 15 o- 11 r 15 12 16 ca 16 a+ te 32 ti ga
+169r,4 | 20 19 yi 34 ci 16 16 281 16 ga ta 45 go du
+169r,5 | 19 27 26 yi 19 a to te a+ 25 19 + 2 r 10 19
+169r,6 | a 20 o- go 20 19 16 281 20 o- 34 24 ti? 16 14|19 a
+169v,1 | yo + 38 19 a 24 + 6 oo 19 27 a 37 + 2?[…]
+169v,2 | 30 16 ti oo 27 16 o- o oo 16 20 o- 26 916 45 […]
+169v,3 | 20 o- go 18|15 20 o- 16 33 15 yo 45 281 38 19 g|y?[…]
+169v,4 | ti 28 35 ya oo 32 24 oo ya|ga cu o- a oo 16 […]
+169v,5 | cu 16 20 19 15 16 28 cu 16 a+ a+ o- 2 r 16?[…]
+169v,6 | 24 20 o- 16 6 oo o- 24 28 39 291|281 29 15
+169v,7 | 16 ga ta 15 281 39 20 16 oo 16 2 r 16 a
+169v,8 | 20 o- 27 cu 16 35 ta to 39 to 19 a yo
+169v,9 | 36 a 20 10 16 a+ 15 19 a 19 a+ 19 + 36 to […]
+169v,10 | 27|23 31 ge 11 o- cu 16 a+ ya oo 16 281 2 r […]
+169v,11 | 39 25 19 te 37|33 32 oo 27 cu 19 a+ ca ca g|y?[…]
+169v,12 | 18 a 19 ya 15 ya + 31 28 31 + te a+ 29?[…]
+169v,13 | oo 16 oo 16 + 916|316 ya 16 oo 38 a+ ye oo 10?
+169v,14 | 19 a oo 19 20 o- go 20 10 to 37 a 12 o- 4?[…]
+169v,15 | + 36 oo 16 16 30 20 19 yo te 281 15 27 g|y?[…]
+169v,16 | yo 45 27 31 a+ ca oo 16 36 te 16 oo 31? […]
+170r,1 | 19 a yo + 19 12 19 oo 20 10 39 + 15 19 a
+170r,2 | 39 ta + 21 oo 37|33 + cu 16 a+ ya oo 16 281 12
+170r,3 | oo 16 a ya + 38 31 22 oo o- 19 a 31 go te 281
+170r,4 | 27 oo 16 a 16 oo 39 32 go + 296 15 19 + 35 15
+170r,5 | te 281 21 26 16?|y? 24 y 19 a+ o oo 16 ca 11 o-
+170r,6 | te 10 y 16 a+ 20 o- a 27 11 o- te 12 r 19
+170r,7 | oo 16 25 19 + 2 r 10 36 oo 16 281 20 o- a
+170r,8 | 19 29 yo + 2 r 19 a 39 + 45 30 19 ye
+170r,9 | cu 16 cu? y 361|961
+170v,1 | a+ . y1? . a . …
+170v,2 | 38 . oo . 16 . to .
+171r,1 | … yo 45 281 ti 11 o- 16 32 ti ga 20 19 yi~?|gi~ 396
+171r,2 | 19 a+ te ce te 19 + 36 y 20 o- a 12 oo 16 a 33 19 to
+171r,3 | 45|15 33 oo 19 281 20 o- a 36 a 39 20 o- 34 ti o- +
+171r,4 | ye ti o- 15 2 r 16 a to 281 go 20 o- a 28 12 16 31?|21 +
+171r,5 | 45 19 a+ 20 . 16 26 oo 16 a+ oo 19 15 20 o- a ya te
+171r,6 | ca ci 19 oo 16 28 19 a to te 36 ye + 6 oo 19 a ta ti?|+ […]
+171v,1 | 36|30 cu 16 20 19 a a 12 oo 16 a 27 oo ci 1?[…]
+171v,2 | o- 16 ti o- + 19 a 33 19 a 37 a te oo ?[…]
+171v,3 | 21 oo 36 oo 19 a+ te 26 38 go 16 28 te ya
+171v,4 | 20 cu 10 tu 45 26 20 o- 34 te ya cu 19 ?[…]
+171v,5 | ga te ya oo 19 15 ga 15 31|21 + 19 a yo 45 cu?[…]
+171v,6 | te + 20 r ci 19 oo 39 19 a+ oo 19 15 45 27
+171v,7 | 16 37 a te oo 24 oo 34|39 ta + oo 16 18 o- ge?[…]
+171v,8 | 20 16 26 oo ye 20 o- a 2 r 10 19 a 19 +
+171v,9 | ci 19 a cu 16 a+ ya to 15 go 20 o- a 2 r
+171v,10 | a 16 co oo 19 18 20 16 15 281 27 16 ?[…]
+171v,11 | r oo 19 19 + 32 ge + 37 oo 12 oo 16 a ?[…]
+171v,12 | 32 ti o- 19 a yo + 16 28 19 a 39 + 24
+171v,13 | go 19 + 20 oo 19 10 13 ye yo 48? ye 2?[…]
+171v,14 | + 36 a 16 a+ oo 19 15 15 32 24 a 12 ?[…]
+171v,15 | yo + 23 19 + te 281 24 oo yo 48? ?[…]
+171v,16 | co oo 19 20 10 o- 16 33 20 o- a yo 4?[…]
+172r,1 | ti 11 o- 19 a+ 19 + go 36 13 ye 15 27 20 o-|+ go
+172r,2 | 20 19 te 39 to 2 r 16 a 28 a 23 19 + gi~
+172r,3 | 20 16 ce 18 16 16 a ta 19 29 15 cu 19 a 19 a
+172r,4 | 26 a 20 cu 19 te 20 o- a 20 10 19 a 20 10 16
+172r,5 | 19 + 19 a+ te 16 a+ cu oo 45 oo 45 15 16 a+ 33 oo
+172r,6 | 16 a 33|37 19 a 45 oo 19 oo co a+ ce oo 16 ca ye
+172r,7 | a 18 r 19 ya .
+179r,1 | … 15
+179r,2 | ci 19 a oo 16 oo 16 20 o- 26 19 + 19 a 36 a+ 20 16
+179r,3 | ya 33 ta 7 32 ti ga 20 19 yi 16 6 oo 10 19 37
+179r,4 | 16 16 44? a+ yo + 24? 13 oo 19 + o- a 13 oo 19 +
+179v,1 | … 16 o- 30 ga 6 oo 19 37 a […]
+179v,2 | 19 a 37 te ya 31 15 o- oo to 33 16 31 ?[…]
+179v,3 | y 15 32 16 20 r 19 oo to te yo 45 go + […]
+179v,4 | 11 o- 32 te a+ yi?|gi a 21 29 ya 20 o- a ?[…]
+179v,5 | oo 16 20 10 o- a 16 a+ cu 19 a 16 gi 34 ?[…]
+179v,6 | a 45 ya 29 yi?|gi 20 10 36 oo 16 20 10 19 oo?[…]
+179v,7 | 19 + 20 o- 26 22 oo ti ta yo?|go 45 21 26
+179v,8 | r 10 oo o- + 13 oo 16 ca 32 a 37 27 16
+179v,9 | ta 15 45 20 10 19 oo 39 19 + 20 o- 34 ?[…]
+179v,10 | 16 oo 10 16 281 19 + 36 + 20 o- 26 + ?[…]
+179v,11 | 16 a to 27 ti ce oo 38 16 281 19 a
+179v,12 | 16 oo ti a …

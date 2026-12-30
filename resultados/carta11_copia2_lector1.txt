@@ -1,0 +1,31 @@
+# Ff. 182r-183r, segunda copia de los signos, 2026-12-30. Lector 1 (Claude): conoce la tabla y la primera copia; no es ciega.
+# Hecha en el visor de la BNE (Mss/2043, imágenes 185 y 186, al 198 %). Mismas señas que trece_cartas_transcripcion_v2.txt.
+182r,1 | «hacer» a+ 16 te a+ 19 oo 31 27 du 19 20 o- a
+182r,2 | yo 45 24 ge 19 a te 27 a 12 16 go~ 20 16 ta ti
+182r,3 | 16 15 281 oo 19 21 oo 19 20 o- 34 29 a yo +
+182r,4 | 20 o- a 27 11 o- + 15 yo 45 27 21 12 16 ca te
+182r,5 | a+ yo + 20 o- 34 cu 16 22 oo 33 38 to ti o- +
+182r,6 | yo 45 281 32 ti 20 19 32 ti ga 20 19 yi 20
+182r,7 | o- a 36 a 39 20 o- 34 oo 19 20 16 19 19 a
+182r,8 | 19 a+ go ye ca + 36 21 oo 16 o oo 16 19 oo
+182r,9 | r ga ci ta 20 o- a 32 go + 18 o- 18 o- 13 oo 16
+182v,1 | te ya 45 20 o- a 19 a+ 21 26 916 yo te […]
+182v,2 | ye 616 a 18 r 19 ya 19 + 20 o- 26 oo […]
+182v,3 | 20 r ya 19 + 20 16 a ta yi 18 16 a to […]
+182v,4 | 35 a to 15 16 oo 39 ci 19 a 10 a 621 6 oo […]
+182v,5 | o- 19 + 15 go 27 45 14 oo r 39 25 19 te […]
+182v,6 | oo 19 a+ 45 30 35 12 19 oo 12 o- ci 19 oo ga? […]
+182v,7 | co + 45 + 316? cu 16 32 cu 19 20 cu o- […]
+182v,8 | ta 6? yo 45 281 32 ti 20 19 te ya co ta […]
+182v,9 | cu 10 11 16 te to a yu 10 + 24 a 20 […]
+182v,10 | ga + 20 16 oo 36 + te 34 a 37 oo o- a […]
+182v,11 | 19 15 15 ye cu 10 20 10 19 27 a du 19 […]
+182v,12 | 16 15 19 a+ 21 22 a+ te a+ 27 go~ oo to a […]
+182v,13 | 16 a 20 o- a 29 13 oo 19 + 20 oo 10 39 […]
+182v,14 | cu 16 a ce gi to 19 + 36 19 + 36 de? […]
+183r,1 | 299 15 go 11 r 18 12 16 oo 16 15 o- 19 a+ 38
+183r,2 | 19 a 24 19 oo 16 21 oo 16 19 + 39 2 r 16 a
+183r,3 | to 19 a+ 35 a to 26 ce yo 45 cu 16 21 26 to
+183r,4 | 15 go 24 ti 16 ga ta 32 11 o- oo 16 oo te ya
+183r,5 | 19 + 22 20 36 20 10 o- a 20 o- a 45 45 to
+183r,6 | 19 a+ 27 go~ oo to a 11 r 16 a

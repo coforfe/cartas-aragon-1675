@@ -68,6 +68,16 @@ Nueve fotos nuevas (imágenes 74-77, 496 y 662-665), con permiso de la persona u
 - **Corrección del papel 5.** Cyphersolver copió el f. 75v, que nosotros no habíamos mirado: la carta acaba en «obligacion de Juramento». Habíamos leído «obligado con juramento». Corregido en la lectura, con aviso.
 - **Lecturas anteriores.** Tres búsquedas en internet no dieron ninguna edición de estas cartas. NO VERIFICADO: la biografía del cardenal de Estenaga y los libros de Maura.
 
+## Cuarta tanda (2026-12-30): segunda copia de los signos de las trece cartas
+
+- **Quién copió.** Cuatro lectores automáticos (sesiones de Claude), en el visor y sin descargar nada. El lector 1 (ff. 182r-183r y 185v-186r) conocía la tabla. Los lectores 2 (las mismas), 3 (ff. 79r-80v, 169r-170v, 171r-172r y 179r-v) y 4 (las siete de 1677) no vieron la tabla, la lectura ni la primera copia. Los lectores 3 y 4 avisaron de que las instrucciones de otro proyecto traen valores de una clave distinta, que no usaron. Sus copias no se corrigen.
+- **Acuerdo** (`analisis/comparar_copias_trece.py`, `resultados/copias_trece_acuerdo.txt`). **Comprobado:** la primera copia y las copias a ciegas dan el mismo signo en 4.035 de 4.228 sitios (95,4 %); contando `g` e `y` como una sola forma, 4.059 (96,0 %). Donde las dos ven una sílaba con `g` o con `y`, eligen la misma letra 270 de 294 veces; el lector 2 decía no poder separarlas bien en el f. 182-183 (18 de 31) y los otros dos sí (82 de 84 y 151 de 159).
+- **Decisiones.** Las diferencias se miraron en las capturas, con más aumento, por quien ya conocía la clave. Van con su motivo en `resultados/trece_cartas_decisiones.tsv` (129 en total). La versión 2 tiene ahora 304 renglones y 4.260 signos, 42 de ellos dudosos.
+- **Tabla v4** (`analisis/tabla_1675_v4.py`, inferido). `44` = que, segundo signo, en cuatro sitios; y sin valor, 96, 299 y 441. `ge~` (ñe), añadido en la v3, ya no se ve en ninguna carta: era una rayita mal copiada en el f. 587r. Ningún valor anterior cambia.
+- **Lo que cambia de sentido.** Un renglón entero que faltaba (656r,9), «Toledo» por «todo» (656v,10), «no entiendo» por «yo entiendo» (614v,7), «salida» (614v,4), «palabritas» (656r,4), «cierto» (588v,11), «también» (656v,13) y varias de los ff. 79 a 183.
+- **Cuenta estricta.** 1.379 de 1.554 palabras (88,7 %); antes, 1.351 de 1.547 (87,3 %). De las 175 que faltan, 39 llevan un signo dudoso; a casi todas las demás las corta el pliegue, y unas pocas están corregidas («desengañe», sin rayita en la cifra).
+- **Límite.** Lectores automáticos, no personas; y el control con claves barajadas sigue hecho sobre la transcripción v1.
+
 ## Decisiones
 
 - La tabla v1 no se ha tocado. Lo aprendido después está en `tabla_1675_v2.py`: `9` = m, `278` = V. Em., `cu` = h y también bu, y los números de tres cifras sin valor.
